@@ -1,0 +1,8 @@
+Statement of the reporter, 17 Dec 2026
+
+At 12:20 pm I received an SMS saying my debit card would be stopped today because my KYC was pending.
+The SMS had a link, kyc-update-bank.example. I opened it on my phone and it looked like my bank's page.
+I entered my card details there at about 12:27 pm.
+At 12:31 pm a man called me from +91 90000 55123. He said he was from the bank's KYC team and asked for the number sent to my phone. I read it out to him.
+At 12:36 pm I got a message that Rs 36,750 had been paid from my account 502100346071 to the UPI ID kyc.verify@okbank.
+I did not make or approve this payment. I called my bank at 12:48 pm and they blocked my card.

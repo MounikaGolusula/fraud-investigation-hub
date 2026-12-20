@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xml>
+<x_snc_financial_0_deadline_rule>
+<active>true</active>
+<escalate_to>compliance_lead</escalate_to>
+<escalation_window_hours>6</escalation_window_hours>
+<fraud_type>phishing</fraud_type>
+<hours_to_deadline>24</hours_to_deadline>
+<severity>critical</severity>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 10:07:45</sys_created_on>
+<sys_id>7656d397f8b413107f44828bec429c58</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-02 10:07:45</sys_updated_on>
+</x_snc_financial_0_deadline_rule>
+<x_snc_financial_0_deadline_rule>
+<active>true</active>
+<escalate_to>investigator_lead</escalate_to>
+<escalation_window_hours>42</escalation_window_hours>
+<fraud_type>phishing</fraud_type>
+<hours_to_deadline>72</hours_to_deadline>
+<severity>medium</severity>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 10:11:53</sys_created_on>
+<sys_id>238697d7f8b413107f44828bec429c94</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-02 10:11:53</sys_updated_on>
+</x_snc_financial_0_deadline_rule>
+<x_snc_financial_0_deadline_rule>
+<active>true</active>
+<escalate_to>investigator_lead</escalate_to>
+<escalation_window_hours>24</escalation_window_hours>
+<fraud_type>phishing</fraud_type>
+<hours_to_deadline>120</hours_to_deadline>
+<severity>low</severity>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 10:12:15</sys_created_on>
+<sys_id>7e67df1ff8b413107f44828bec429c12</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-02 10:12:15</sys_updated_on>
+</x_snc_financial_0_deadline_rule>
+<x_snc_financial_0_deadline_rule>
+<active>true</active>
+<escalate_to>compliance_lead</escalate_to>
+<escalation_window_hours>6</escalation_window_hours>
+<fraud_type>account_takeover</fraud_type>
+<hours_to_deadline>24</hours_to_deadline>
+<severity>critical</severity>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 10:12:38</sys_created_on>
+<sys_id>7b77575ff8b413107f44828bec429cf0</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-02 10:12:38</sys_updated_on>
+</x_snc_financial_0_deadline_rule>
+<x_snc_financial_0_deadline_rule>
+<active>true</active>
+<escalate_to>investigator_lead</escalate_to>
+<escalation_window_hours>24</escalation_window_hours>
+<fraud_type>account_takeover</fraud_type>
+<hours_to_deadline>72</hours_to_deadline>
+<severity>medium</severity>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 10:14:31</sys_created_on>
+<sys_id>6be7539ff8b413107f44828bec429ca5</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-02 10:14:31</sys_updated_on>
+</x_snc_financial_0_deadline_rule>
+<x_snc_financial_0_deadline_rule>
+<active>true</active>
+<escalate_to>investigator_lead</escalate_to>
+<escalation_window_hours>24</escalation_window_hours>
+<fraud_type>account_takeover</fraud_type>
+<hours_to_deadline>120</hours_to_deadline>
+<severity>low</severity>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 10:15:09</sys_created_on>
+<sys_id>8918df13f8f413107f44828bec429c17</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-02 10:15:09</sys_updated_on>
+</x_snc_financial_0_deadline_rule>
+<x_snc_financial_0_deadline_rule>
+<active>true</active>
+<escalate_to>compliance_lead</escalate_to>
+<escalation_window_hours>12</escalation_window_hours>
+<fraud_type>phishing</fraud_type>
+<hours_to_deadline>48</hours_to_deadline>
+<severity>high</severity>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 10:08:07</sys_created_on>
+<sys_id>42765397f8b413107f44828bec429c25</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 15:41:01</sys_updated_on>
+</x_snc_financial_0_deadline_rule>
+<x_snc_financial_0_deadline_rule>
+<active>true</active>
+<escalate_to>compliance_lead</escalate_to>
+<escalation_window_hours>12</escalation_window_hours>
+<fraud_type>account_takeover</fraud_type>
+<hours_to_deadline>48</hours_to_deadline>
+<severity>high</severity>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 10:12:56</sys_created_on>
+<sys_id>5197139ff8b413107f44828bec429c35</sys_id>
+<sys_mod_count>4</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 15:57:13</sys_updated_on>
+</x_snc_financial_0_deadline_rule>
+</xml>

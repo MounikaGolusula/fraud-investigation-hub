@@ -1,0 +1,5 @@
+Link in the SMS: kyc-update-bank.example
+SMS sender shown on phone: VK-BNKKYC
+Caller number: +91 90000 55123
+SMS received: 17 Dec 2026, 12:20 pm
+Call received: 17 Dec 2026, 12:31 pm

@@ -1,0 +1,2055 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xml>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Ask the bank to freeze the receiving UPI ID and confirm in writing.</action_text>
+<created_task>96346360b44913107f44f976e20fb48b</created_task>
+<decided_by>6816f79cc0a8016401c5a33be04be441</decided_by>
+<decided_on>2026-12-06 08:20:19</decided_on>
+<fraud_case>38468ec308f413107f44bf5ada87c3a9</fraud_case>
+<guidance_rule/>
+<modified_text/>
+<rank>1</rank>
+<reason_text>Phishing case with a UPI payment. Money can still be held if the bank is told early.</reason_text>
+<status>accepted</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 08:18:47</sys_created_on>
+<sys_id>1863ab6cb40913107f44f976e20fb470</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 08:20:19</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>	Collect the full SMS with sender number and time from the reporter.</action_text>
+<created_task>6684a3a0b44913107f44f976e20fb438</created_task>
+<decided_by>6816f79cc0a8016401c5a33be04be441</decided_by>
+<decided_on>2026-12-06 08:21:42</decided_on>
+<fraud_case>38468ec308f413107f44bf5ada87c3a9</fraud_case>
+<guidance_rule/>
+<modified_text>Collect the SMS screenshot and the sender number.</modified_text>
+<rank>2</rank>
+<reason_text>	The original message is needed as evidence of the phishing attempt.</reason_text>
+<status>modified</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 08:19:31</sys_created_on>
+<sys_id>acf3efacb40913107f44f976e20fb420</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 08:21:42</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review pending tasks and escalate if required</action_text>
+<created_task/>
+<decided_by>6816f79cc0a8016401c5a33be04be441</decided_by>
+<decided_on>2026-12-10 11:41:24</decided_on>
+<fraud_case>3d022d77d9f053107f4420aeb7aaa9f7</fraud_case>
+<guidance_rule>df32e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>Investigation deadline is approaching.</reason_text>
+<status>dismissed</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 11:36:25</sys_created_on>
+<sys_id>7d77340a89c513107f44f06b37d1659e</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 11:41:24</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review the related fraud case</action_text>
+<created_task>9c6ab80a890913107f44f06b37d1652d</created_task>
+<decided_by>6816f79cc0a8016401c5a33be04be441</decided_by>
+<decided_on>2026-12-10 11:49:09</decided_on>
+<fraud_case>3d022d77d9f053107f4420aeb7aaa9f7</fraud_case>
+<guidance_rule>5f32e1b7d9f053107f4420aeb7aaa9f6</guidance_rule>
+<modified_text>Compare the shared phone with the matched case and confirm or reject the link</modified_text>
+<rank>2</rank>
+<reason_text>A common entity may connect two fraud cases.</reason_text>
+<status>modified</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 11:36:25</sys_created_on>
+<sys_id>7d77340a89c513107f44f06b37d1659f</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 11:49:09</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review pending tasks and escalate if required</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>2ae9e364b48913107f44f976e20fb4e7</fraud_case>
+<guidance_rule>df32e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>2</rank>
+<reason_text>The deadline is within 24 hours or has passed, and tasks are still open.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 14:12:00</sys_created_on>
+<sys_id>451bd58a898d13107f44f06b37d16592</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 14:12:00</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Contact reporter for additional evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>2ae9e364b48913107f44f976e20fb4e7</fraud_case>
+<guidance_rule>1f32e1b7d9f053107f4420aeb7aaa9f7</guidance_rule>
+<modified_text/>
+<rank>3</rank>
+<reason_text>The reporter may hold the missing documents, so ask them to upload them.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 14:12:00</sys_created_on>
+<sys_id>cd1bd58a898d13107f44f06b37d16592</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 14:12:00</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Collect missing critical evidence</action_text>
+<created_task>b49b59ca898d13107f44f06b37d1658c</created_task>
+<decided_by>6816f79cc0a8016401c5a33be04be441</decided_by>
+<decided_on>2026-12-10 14:14:10</decided_on>
+<fraud_case>2ae9e364b48913107f44f976e20fb4e7</fraud_case>
+<guidance_rule>1332e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>Required evidence is still missing, so the case can't go for approval until it is added.</reason_text>
+<status>accepted</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 14:12:00</sys_created_on>
+<sys_id>c91bd58a898d13107f44f06b37d16591</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 14:14:10</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Prioritize the investigation</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>b9c9e64b08b053107f44bf5ada87c3e2</fraud_case>
+<guidance_rule>9f32e1b7d9f053107f4420aeb7aaa9f5</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>Severity is High or Critical, so this case should be worked first</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 14:28:37</sys_created_on>
+<sys_id>18ee558289cd13107f44f06b37d1659c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 14:28:37</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review the related fraud case</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>b9c9e64b08b053107f44bf5ada87c3e2</fraud_case>
+<guidance_rule>5f32e1b7d9f053107f4420aeb7aaa9f6</guidance_rule>
+<modified_text/>
+<rank>2</rank>
+<reason_text>The same phone, email or account appears in another case. Confirm or reject the link.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 14:28:37</sys_created_on>
+<sys_id>d8ee558289cd13107f44f06b37d1659d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 14:28:37</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Notify the investigation lead</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>b9c9e64b08b053107f44bf5ada87c3e2</fraud_case>
+<guidance_rule>d73225b7d9f053107f4420aeb7aaa92a</guidance_rule>
+<modified_text/>
+<rank>3</rank>
+<reason_text>High-severity cases need the investigation lead's oversight.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 14:28:37</sys_created_on>
+<sys_id>50ee558289cd13107f44f06b37d1659e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 14:28:37</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review pending tasks and escalate if required</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>534343def14113107f44308c5daff52b</fraud_case>
+<guidance_rule>df32e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>The deadline is within 24 hours or has passed, and tasks are still open.</reason_text>
+<status>suggested</status>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-11 16:28:13</sys_created_on>
+<sys_id>b1d34712f18113107f44308c5daff501</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-11 16:28:13</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Collect missing critical evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>174f2f900d4553107f44f6128aab7ac6</fraud_case>
+<guidance_rule>1332e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>Required evidence is still missing, so the case can't go for approval until it is added.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-11 17:44:41</sys_created_on>
+<sys_id>8255df52f10513107f44308c5daff51c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-11 17:44:41</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review pending tasks and escalate if required</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>174f2f900d4553107f44f6128aab7ac6</fraud_case>
+<guidance_rule>df32e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>2</rank>
+<reason_text>The deadline is within 24 hours or has passed, and tasks are still open.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-11 17:44:41</sys_created_on>
+<sys_id>4655df52f10513107f44308c5daff51d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-11 17:44:41</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Contact reporter for additional evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>174f2f900d4553107f44f6128aab7ac6</fraud_case>
+<guidance_rule>1f32e1b7d9f053107f4420aeb7aaa9f7</guidance_rule>
+<modified_text/>
+<rank>3</rank>
+<reason_text>The reporter may hold the missing documents, so ask them to upload them.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-11 17:44:41</sys_created_on>
+<sys_id>8a55df52f10513107f44308c5daff51d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-11 17:44:41</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Collect missing critical evidence</action_text>
+<created_task>fd2163aa144153107f443b2c52e23c36</created_task>
+<decided_by>6ce269f685bc13107f448282eb41ac0f</decided_by>
+<decided_on>2026-12-12 13:14:44</decided_on>
+<fraud_case>da0ccfea144d13107f443b2c52e23c81</fraud_case>
+<guidance_rule>1332e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>Required evidence is still missing, so the case can't go for approval until it is added.</reason_text>
+<status>accepted</status>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-12 13:11:48</sys_created_on>
+<sys_id>ea706f2a144153107f443b2c52e23c15</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-12 13:14:44</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review pending tasks and escalate if required</action_text>
+<created_task>664634c0805913107f4443f8a947bfb1</created_task>
+<decided_by>6ce269f685bc13107f448282eb41ac0f</decided_by>
+<decided_on>2026-12-16 16:39:07</decided_on>
+<fraud_case>d4622400805113107f4443f8a947bfa6</fraud_case>
+<guidance_rule>df32e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>The deadline is within 24 hours or has passed, and tasks are still open.</reason_text>
+<status>accepted</status>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-16 16:36:05</sys_created_on>
+<sys_id>ca9570cc801913107f4443f8a947bf04</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-16 16:39:07</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Collect missing critical evidence</action_text>
+<created_task>9250d143108113107f44055e6f93912b</created_task>
+<decided_by>6ce269f685bc13107f448282eb41ac0f</decided_by>
+<decided_on>2026-12-13 15:59:03</decided_on>
+<fraud_case>7fee054f104113107f44055e6f939196</fraud_case>
+<guidance_rule>1332e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>Required evidence is still missing, so the case can't go for approval until it is added.</reason_text>
+<status>accepted</status>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-13 15:56:31</sys_created_on>
+<sys_id>11cf4103108113107f44055e6f93919a</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-13 15:59:03</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Collect missing critical evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>aff5a507104513107f44055e6f9391b2</fraud_case>
+<guidance_rule>1332e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>Required evidence is still missing, so the case can't go for approval until it is added.</reason_text>
+<status>suggested</status>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-13 18:40:17</sys_created_on>
+<sys_id>1445750b10c513107f44055e6f9391ad</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-13 18:40:17</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review pending tasks and escalate if required</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>aff5a507104513107f44055e6f9391b2</fraud_case>
+<guidance_rule>df32e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>2</rank>
+<reason_text>The deadline is within 24 hours or has passed, and tasks are still open.</reason_text>
+<status>suggested</status>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-13 18:40:17</sys_created_on>
+<sys_id>5845750b10c513107f44055e6f9391ad</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-13 18:40:17</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Contact reporter for additional evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>aff5a507104513107f44055e6f9391b2</fraud_case>
+<guidance_rule>1f32e1b7d9f053107f4420aeb7aaa9f7</guidance_rule>
+<modified_text/>
+<rank>3</rank>
+<reason_text>The reporter may hold the missing documents, so ask them to upload them.</reason_text>
+<status>suggested</status>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-13 18:40:17</sys_created_on>
+<sys_id>9c45750b10c513107f44055e6f9391ad</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-13 18:40:17</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Investigate evidence tampering</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>7feea60708f053107f44bf5ada87c34f</fraud_case>
+<guidance_rule>db32e1b7d9f053107f4420aeb7aaa9f1</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>A file's SHA-256 digest no longer matches the one saved at upload, so it may have been changed</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:07</sys_created_on>
+<sys_id>69377ca4c91113107f44555e2a9b1028</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:07</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review custody history and preserve original evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>7feea60708f053107f44bf5ada87c34f</fraud_case>
+<guidance_rule>5332e1b7d9f053107f4420aeb7aaa9f3</guidance_rule>
+<modified_text/>
+<rank>2</rank>
+<reason_text>A file failed its integrity check. Check who handled it before the case relies on it. Click Update.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:08</sys_created_on>
+<sys_id>ad377ca4c91113107f44555e2a9b1028</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:08</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Prioritize the investigation</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>7feea60708f053107f44bf5ada87c34f</fraud_case>
+<guidance_rule>9f32e1b7d9f053107f4420aeb7aaa9f5</guidance_rule>
+<modified_text/>
+<rank>3</rank>
+<reason_text>Severity is High or Critical, so this case should be worked first</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:08</sys_created_on>
+<sys_id>e1377ca4c91113107f44555e2a9b1029</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:08</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review pending tasks and escalate if required</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>4c2165f3d9f053107f4420aeb7aaa9f7</fraud_case>
+<guidance_rule>df32e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>The deadline is within 24 hours or has passed, and tasks are still open.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:15</sys_created_on>
+<sys_id>a737fca4c91113107f44555e2a9b10b4</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:15</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Investigate evidence tampering</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>df77bb900d8553107f44f6128aab7a8c</fraud_case>
+<guidance_rule>db32e1b7d9f053107f4420aeb7aaa9f1</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>A file's SHA-256 digest no longer matches the one saved at upload, so it may have been changed</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:17</sys_created_on>
+<sys_id>ff3730e4c91113107f44555e2a9b106d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:17</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review custody history and preserve original evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>df77bb900d8553107f44f6128aab7a8c</fraud_case>
+<guidance_rule>5332e1b7d9f053107f4420aeb7aaa9f3</guidance_rule>
+<modified_text/>
+<rank>2</rank>
+<reason_text>A file failed its integrity check. Check who handled it before the case relies on it. Click Update.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:17</sys_created_on>
+<sys_id>373730e4c91113107f44555e2a9b106e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:17</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Collect missing critical evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>082165f3d9f053107f4420aeb7aaa9ca</fraud_case>
+<guidance_rule>1332e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>Required evidence is still missing, so the case can't go for approval until it is added.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:18</sys_created_on>
+<sys_id>8c4730e4c91113107f44555e2a9b10f0</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:18</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review pending tasks and escalate if required</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>082165f3d9f053107f4420aeb7aaa9ca</fraud_case>
+<guidance_rule>df32e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>2</rank>
+<reason_text>The deadline is within 24 hours or has passed, and tasks are still open.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:18</sys_created_on>
+<sys_id>c04730e4c91113107f44555e2a9b10f1</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:18</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Contact reporter for additional evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>082165f3d9f053107f4420aeb7aaa9ca</fraud_case>
+<guidance_rule>1f32e1b7d9f053107f4420aeb7aaa9f7</guidance_rule>
+<modified_text/>
+<rank>3</rank>
+<reason_text>The reporter may hold the missing documents, so ask them to upload them.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:18</sys_created_on>
+<sys_id>084730e4c91113107f44555e2a9b10f1</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:18</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Collect missing critical evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>182165f3d9f053107f4420aeb7aaa9fe</fraud_case>
+<guidance_rule>1332e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>Required evidence is still missing, so the case can't go for approval until it is added.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:19</sys_created_on>
+<sys_id>a84770e4c91113107f44555e2a9b10c2</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:19</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review pending tasks and escalate if required</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>182165f3d9f053107f4420aeb7aaa9fe</fraud_case>
+<guidance_rule>df32e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>2</rank>
+<reason_text>The deadline is within 24 hours or has passed, and tasks are still open.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:19</sys_created_on>
+<sys_id>ec4770e4c91113107f44555e2a9b10c2</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:19</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Contact reporter for additional evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>182165f3d9f053107f4420aeb7aaa9fe</fraud_case>
+<guidance_rule>1f32e1b7d9f053107f4420aeb7aaa9f7</guidance_rule>
+<modified_text/>
+<rank>3</rank>
+<reason_text>The reporter may hold the missing documents, so ask them to upload them.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:19</sys_created_on>
+<sys_id>244770e4c91113107f44555e2a9b10c3</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:19</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Collect missing critical evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>dc21a5f3d9f053107f4420aeb7aaa935</fraud_case>
+<guidance_rule>1332e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>Required evidence is still missing, so the case can't go for approval until it is added.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:21</sys_created_on>
+<sys_id>3847b0e4c91113107f44555e2a9b1096</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:21</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review pending tasks and escalate if required</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>dc21a5f3d9f053107f4420aeb7aaa935</fraud_case>
+<guidance_rule>df32e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>2</rank>
+<reason_text>The deadline is within 24 hours or has passed, and tasks are still open.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:21</sys_created_on>
+<sys_id>7c47b0e4c91113107f44555e2a9b1096</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:21</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Contact reporter for additional evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>dc21a5f3d9f053107f4420aeb7aaa935</fraud_case>
+<guidance_rule>1f32e1b7d9f053107f4420aeb7aaa9f7</guidance_rule>
+<modified_text/>
+<rank>3</rank>
+<reason_text>The reporter may hold the missing documents, so ask them to upload them.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:21</sys_created_on>
+<sys_id>b047b0e4c91113107f44555e2a9b1097</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:21</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Investigate evidence tampering</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>e5dbfea614c513107f443b2c52e23cb0</fraud_case>
+<guidance_rule>db32e1b7d9f053107f4420aeb7aaa9f1</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>A file's SHA-256 digest no longer matches the one saved at upload, so it may have been changed</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:22</sys_created_on>
+<sys_id>0947f0e4c91113107f44555e2a9b101f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:22</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review custody history and preserve original evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>e5dbfea614c513107f443b2c52e23cb0</fraud_case>
+<guidance_rule>5332e1b7d9f053107f4420aeb7aaa9f3</guidance_rule>
+<modified_text/>
+<rank>2</rank>
+<reason_text>A file failed its integrity check. Check who handled it before the case relies on it. Click Update.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:22</sys_created_on>
+<sys_id>4d47f0e4c91113107f44555e2a9b101f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:22</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Collect missing critical evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>e75bb2cf083453107f44bf5ada87c33d</fraud_case>
+<guidance_rule>1332e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>Required evidence is still missing, so the case can't go for approval until it is added.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:18</sys_created_on>
+<sys_id>c44730e4c91113107f44555e2a9b10d9</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:18</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Prioritize the investigation</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>e75bb2cf083453107f44bf5ada87c33d</fraud_case>
+<guidance_rule>9f32e1b7d9f053107f4420aeb7aaa9f5</guidance_rule>
+<modified_text/>
+<rank>2</rank>
+<reason_text>Severity is High or Critical, so this case should be worked first</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:18</sys_created_on>
+<sys_id>0c4730e4c91113107f44555e2a9b10d9</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:18</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Contact reporter for additional evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>e75bb2cf083453107f44bf5ada87c33d</fraud_case>
+<guidance_rule>1f32e1b7d9f053107f4420aeb7aaa9f7</guidance_rule>
+<modified_text/>
+<rank>3</rank>
+<reason_text>The reporter may hold the missing documents, so ask them to upload them.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:18</sys_created_on>
+<sys_id>404730e4c91113107f44555e2a9b10da</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:18</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Collect missing critical evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>9821a5f3d9f053107f4420aeb7aaa93b</fraud_case>
+<guidance_rule>1332e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>Required evidence is still missing, so the case can't go for approval until it is added.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:21</sys_created_on>
+<sys_id>7447b0e4c91113107f44555e2a9b108a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:21</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review pending tasks and escalate if required</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>9821a5f3d9f053107f4420aeb7aaa93b</fraud_case>
+<guidance_rule>df32e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>2</rank>
+<reason_text>The deadline is within 24 hours or has passed, and tasks are still open.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:21</sys_created_on>
+<sys_id>b847b0e4c91113107f44555e2a9b108a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:21</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Contact reporter for additional evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>9821a5f3d9f053107f4420aeb7aaa93b</fraud_case>
+<guidance_rule>1f32e1b7d9f053107f4420aeb7aaa9f7</guidance_rule>
+<modified_text/>
+<rank>3</rank>
+<reason_text>The reporter may hold the missing documents, so ask them to upload them.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:21</sys_created_on>
+<sys_id>fc47b0e4c91113107f44555e2a9b108a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:21</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Investigate evidence tampering</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>842165f3d9f053107f4420aeb7aaa99e</fraud_case>
+<guidance_rule>db32e1b7d9f053107f4420aeb7aaa9f1</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>A file's SHA-256 digest no longer matches the one saved at upload, so it may have been changed</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:21</sys_created_on>
+<sys_id>cd47b0e4c91113107f44555e2a9b10cb</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:21</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review custody history and preserve original evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>842165f3d9f053107f4420aeb7aaa99e</fraud_case>
+<guidance_rule>5332e1b7d9f053107f4420aeb7aaa9f3</guidance_rule>
+<modified_text/>
+<rank>2</rank>
+<reason_text>A file failed its integrity check. Check who handled it before the case relies on it. Click Update.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:21</sys_created_on>
+<sys_id>0547b0e4c91113107f44555e2a9b10cc</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:21</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Collect missing critical evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>842165f3d9f053107f4420aeb7aaa99e</fraud_case>
+<guidance_rule>1332e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>3</rank>
+<reason_text>Required evidence is still missing, so the case can't go for approval until it is added.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:21</sys_created_on>
+<sys_id>4947b0e4c91113107f44555e2a9b10cc</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:21</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Collect missing critical evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>7d1cdbdef10513107f44308c5daff50e</fraud_case>
+<guidance_rule>1332e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>Required evidence is still missing, so the case can't go for approval until it is added.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:22</sys_created_on>
+<sys_id>5947b0e4c91113107f44555e2a9b10fd</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:22</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review pending tasks and escalate if required</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>7d1cdbdef10513107f44308c5daff50e</fraud_case>
+<guidance_rule>df32e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>2</rank>
+<reason_text>The deadline is within 24 hours or has passed, and tasks are still open.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:22</sys_created_on>
+<sys_id>9d47b0e4c91113107f44555e2a9b10fd</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:22</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Contact reporter for additional evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>7d1cdbdef10513107f44308c5daff50e</fraud_case>
+<guidance_rule>1f32e1b7d9f053107f4420aeb7aaa9f7</guidance_rule>
+<modified_text/>
+<rank>3</rank>
+<reason_text>The reporter may hold the missing documents, so ask them to upload them.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:22</sys_created_on>
+<sys_id>d147b0e4c91113107f44555e2a9b10fe</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:22</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review the related fraud case</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>7fee054f104113107f44055e6f939196</fraud_case>
+<guidance_rule>5f32e1b7d9f053107f4420aeb7aaa9f6</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>The same phone, email or account appears in another case. Confirm or reject the link.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:24</sys_created_on>
+<sys_id>a94734e4c91113107f44555e2a9b1022</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:24</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Collect missing critical evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>df77bb900d8553107f44f6128aab7a8c</fraud_case>
+<guidance_rule>1332e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>3</rank>
+<reason_text>Required evidence is still missing, so the case can't go for approval until it is added.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:17</sys_created_on>
+<sys_id>7b3730e4c91113107f44555e2a9b106e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:17</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review pending tasks and escalate if required</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>442165f3d9f053107f4420aeb7aaa9d1</fraud_case>
+<guidance_rule>df32e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>The deadline is within 24 hours or has passed, and tasks are still open.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:18</sys_created_on>
+<sys_id>d04770e4c91113107f44555e2a9b1059</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:18</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Investigate evidence tampering</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>9b43d79bf87413107f44828bec429c6e</fraud_case>
+<guidance_rule>db32e1b7d9f053107f4420aeb7aaa9f1</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>A file's SHA-256 digest no longer matches the one saved at upload, so it may have been changed</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:20</sys_created_on>
+<sys_id>7c47b0e4c91113107f44555e2a9b1022</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:20</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review custody history and preserve original evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>9b43d79bf87413107f44828bec429c6e</fraud_case>
+<guidance_rule>5332e1b7d9f053107f4420aeb7aaa9f3</guidance_rule>
+<modified_text/>
+<rank>2</rank>
+<reason_text>A file failed its integrity check. Check who handled it before the case relies on it. Click Update.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:20</sys_created_on>
+<sys_id>b047b0e4c91113107f44555e2a9b1023</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:20</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Collect missing critical evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>9b43d79bf87413107f44828bec429c6e</fraud_case>
+<guidance_rule>1332e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>3</rank>
+<reason_text>Required evidence is still missing, so the case can't go for approval until it is added.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:20</sys_created_on>
+<sys_id>f447b0e4c91113107f44555e2a9b1023</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:20</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Investigate evidence tampering</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>e5dbfea614c513107f443b2c52e23cb0</fraud_case>
+<guidance_rule>db32e1b7d9f053107f4420aeb7aaa9f1</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>A file's SHA-256 digest no longer matches the one saved at upload, so it may have been changed</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:22</sys_created_on>
+<sys_id>8947f0e4c91113107f44555e2a9b1035</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:22</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review custody history and preserve original evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>e5dbfea614c513107f443b2c52e23cb0</fraud_case>
+<guidance_rule>5332e1b7d9f053107f4420aeb7aaa9f3</guidance_rule>
+<modified_text/>
+<rank>2</rank>
+<reason_text>A file failed its integrity check. Check who handled it before the case relies on it. Click Update.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:22</sys_created_on>
+<sys_id>cd47f0e4c91113107f44555e2a9b1035</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:22</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Collect missing critical evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>e5dbfea614c513107f443b2c52e23cb0</fraud_case>
+<guidance_rule>1332e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>3</rank>
+<reason_text>Required evidence is still missing, so the case can't go for approval until it is added.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:22</sys_created_on>
+<sys_id>0547f0e4c91113107f44555e2a9b1036</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:22</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review the related fraud case</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>d4622400805113107f4443f8a947bfa6</fraud_case>
+<guidance_rule>5f32e1b7d9f053107f4420aeb7aaa9f6</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>The same phone, email or account appears in another case. Confirm or reject the link.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:26</sys_created_on>
+<sys_id>424774e4c91113107f44555e2a9b1009</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:26</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review the related fraud case</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>479d14d0e19113107f4467b41ed3a5ec</fraud_case>
+<guidance_rule>5f32e1b7d9f053107f4420aeb7aaa9f6</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>The same phone, email or account appears in another case. Confirm or reject the link.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:27</sys_created_on>
+<sys_id>2247b4e4c91113107f44555e2a9b1021</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:27</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review pending tasks and escalate if required</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>fb1165f3d9f053107f4420aeb7aaa996</fraud_case>
+<guidance_rule>df32e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>The deadline is within 24 hours or has passed, and tasks are still open.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:19</sys_created_on>
+<sys_id>104770e4c91113107f44555e2a9b103e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:19</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review pending tasks and escalate if required</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>a821a5f3d9f053107f4420aeb7aaa966</fraud_case>
+<guidance_rule>df32e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>The deadline is within 24 hours or has passed, and tasks are still open.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:21</sys_created_on>
+<sys_id>0947b0e4c91113107f44555e2a9b1075</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:21</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Investigate evidence tampering</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>668d2a578d4113107f44ecf1974f73ef</fraud_case>
+<guidance_rule>db32e1b7d9f053107f4420aeb7aaa9f1</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>A file's SHA-256 digest no longer matches the one saved at upload, so it may have been changed</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:26</sys_created_on>
+<sys_id>464774e4c91113107f44555e2a9b103f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:26</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review custody history and preserve original evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>668d2a578d4113107f44ecf1974f73ef</fraud_case>
+<guidance_rule>5332e1b7d9f053107f4420aeb7aaa9f3</guidance_rule>
+<modified_text/>
+<rank>2</rank>
+<reason_text>A file failed its integrity check. Check who handled it before the case relies on it. Click Update.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:26</sys_created_on>
+<sys_id>8a4774e4c91113107f44555e2a9b103f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:26</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review the related fraud case</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>668d2a578d4113107f44ecf1974f73ef</fraud_case>
+<guidance_rule>5f32e1b7d9f053107f4420aeb7aaa9f6</guidance_rule>
+<modified_text/>
+<rank>3</rank>
+<reason_text>The same phone, email or account appears in another case. Confirm or reject the link.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:26</sys_created_on>
+<sys_id>ce4774e4c91113107f44555e2a9b103f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:26</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review the related fraud case</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>d4622400805113107f4443f8a947bfa6</fraud_case>
+<guidance_rule>5f32e1b7d9f053107f4420aeb7aaa9f6</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>The same phone, email or account appears in another case. Confirm or reject the link.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:26</sys_created_on>
+<sys_id>064774e4c91113107f44555e2a9b1047</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:26</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review the related fraud case</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>479d14d0e19113107f4467b41ed3a5ec</fraud_case>
+<guidance_rule>5f32e1b7d9f053107f4420aeb7aaa9f6</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>The same phone, email or account appears in another case. Confirm or reject the link.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:27</sys_created_on>
+<sys_id>124774e4c91113107f44555e2a9b10f1</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:27</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Collect missing critical evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>082165f3d9f053107f4420aeb7aaa9ca</fraud_case>
+<guidance_rule>1332e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>Required evidence is still missing, so the case can't go for approval until it is added.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:18</sys_created_on>
+<sys_id>884730e4c91113107f44555e2a9b10cd</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:18</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review pending tasks and escalate if required</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>082165f3d9f053107f4420aeb7aaa9ca</fraud_case>
+<guidance_rule>df32e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>2</rank>
+<reason_text>The deadline is within 24 hours or has passed, and tasks are still open.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:18</sys_created_on>
+<sys_id>cc4730e4c91113107f44555e2a9b10cd</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:18</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Contact reporter for additional evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>082165f3d9f053107f4420aeb7aaa9ca</fraud_case>
+<guidance_rule>1f32e1b7d9f053107f4420aeb7aaa9f7</guidance_rule>
+<modified_text/>
+<rank>3</rank>
+<reason_text>The reporter may hold the missing documents, so ask them to upload them.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:18</sys_created_on>
+<sys_id>144730e4c91113107f44555e2a9b10ce</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:18</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Collect missing critical evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>802165f3d9f053107f4420aeb7aaa9d8</fraud_case>
+<guidance_rule>1332e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>Required evidence is still missing, so the case can't go for approval until it is added.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:22</sys_created_on>
+<sys_id>8147b0e4c91113107f44555e2a9b10d7</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:22</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review pending tasks and escalate if required</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>802165f3d9f053107f4420aeb7aaa9d8</fraud_case>
+<guidance_rule>df32e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>2</rank>
+<reason_text>The deadline is within 24 hours or has passed, and tasks are still open.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:22</sys_created_on>
+<sys_id>c547b0e4c91113107f44555e2a9b10d7</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:22</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Contact reporter for additional evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>802165f3d9f053107f4420aeb7aaa9d8</fraud_case>
+<guidance_rule>1f32e1b7d9f053107f4420aeb7aaa9f7</guidance_rule>
+<modified_text/>
+<rank>3</rank>
+<reason_text>The reporter may hold the missing documents, so ask them to upload them.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:22</sys_created_on>
+<sys_id>0d47b0e4c91113107f44555e2a9b10d7</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:22</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Prioritize the investigation</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>da0ccfea144d13107f443b2c52e23c81</fraud_case>
+<guidance_rule>9f32e1b7d9f053107f4420aeb7aaa9f5</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>Severity is High or Critical, so this case should be worked first</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:22</sys_created_on>
+<sys_id>5947f0e4c91113107f44555e2a9b102f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:22</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review the related fraud case</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>da0ccfea144d13107f443b2c52e23c81</fraud_case>
+<guidance_rule>5f32e1b7d9f053107f4420aeb7aaa9f6</guidance_rule>
+<modified_text/>
+<rank>2</rank>
+<reason_text>The same phone, email or account appears in another case. Confirm or reject the link.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:22</sys_created_on>
+<sys_id>9d47f0e4c91113107f44555e2a9b102f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:22</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Contact reporter for additional evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>da0ccfea144d13107f443b2c52e23c81</fraud_case>
+<guidance_rule>1f32e1b7d9f053107f4420aeb7aaa9f7</guidance_rule>
+<modified_text/>
+<rank>3</rank>
+<reason_text>The reporter may hold the missing documents, so ask them to upload them.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:22</sys_created_on>
+<sys_id>d147f0e4c91113107f44555e2a9b1030</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:22</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Investigate evidence tampering</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>b6db7722144553107f443b2c52e23c88</fraud_case>
+<guidance_rule>db32e1b7d9f053107f4420aeb7aaa9f1</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>A file's SHA-256 digest no longer matches the one saved at upload, so it may have been changed</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:24</sys_created_on>
+<sys_id>a94734e4c91113107f44555e2a9b1044</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:24</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review custody history and preserve original evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>b6db7722144553107f443b2c52e23c88</fraud_case>
+<guidance_rule>5332e1b7d9f053107f4420aeb7aaa9f3</guidance_rule>
+<modified_text/>
+<rank>2</rank>
+<reason_text>A file failed its integrity check. Check who handled it before the case relies on it. Click Update.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:24</sys_created_on>
+<sys_id>ed4734e4c91113107f44555e2a9b1044</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:24</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Collect missing critical evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>b6db7722144553107f443b2c52e23c88</fraud_case>
+<guidance_rule>1332e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>3</rank>
+<reason_text>Required evidence is still missing, so the case can't go for approval until it is added.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:24</sys_created_on>
+<sys_id>254734e4c91113107f44555e2a9b1045</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:24</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Collect missing critical evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>bc4e1d03100513107f44055e6f939185</fraud_case>
+<guidance_rule>1332e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>Required evidence is still missing, so the case can't go for approval until it is added.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:25</sys_created_on>
+<sys_id>714734e4c91113107f44555e2a9b109d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:25</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review pending tasks and escalate if required</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>bc4e1d03100513107f44055e6f939185</fraud_case>
+<guidance_rule>df32e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>2</rank>
+<reason_text>The deadline is within 24 hours or has passed, and tasks are still open.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:25</sys_created_on>
+<sys_id>b54734e4c91113107f44555e2a9b109d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:25</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Contact reporter for additional evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>bc4e1d03100513107f44055e6f939185</fraud_case>
+<guidance_rule>1f32e1b7d9f053107f4420aeb7aaa9f7</guidance_rule>
+<modified_text/>
+<rank>3</rank>
+<reason_text>The reporter may hold the missing documents, so ask them to upload them.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:25</sys_created_on>
+<sys_id>f94734e4c91113107f44555e2a9b109d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:25</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review the related fraud case</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>d4622400805113107f4443f8a947bfa6</fraud_case>
+<guidance_rule>5f32e1b7d9f053107f4420aeb7aaa9f6</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>The same phone, email or account appears in another case. Confirm or reject the link.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:26</sys_created_on>
+<sys_id>c64774e4c91113107f44555e2a9b1015</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:26</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review the related fraud case</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>479d14d0e19113107f4467b41ed3a5ec</fraud_case>
+<guidance_rule>5f32e1b7d9f053107f4420aeb7aaa9f6</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>The same phone, email or account appears in another case. Confirm or reject the link.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:27</sys_created_on>
+<sys_id>1e4774e4c91113107f44555e2a9b10d6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:27</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Collect missing critical evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>9821a5f3d9f053107f4420aeb7aaa93b</fraud_case>
+<guidance_rule>1332e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>Required evidence is still missing, so the case can't go for approval until it is added.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:21</sys_created_on>
+<sys_id>7847b0e4c91113107f44555e2a9b105a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:21</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review pending tasks and escalate if required</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>9821a5f3d9f053107f4420aeb7aaa93b</fraud_case>
+<guidance_rule>df32e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>2</rank>
+<reason_text>The deadline is within 24 hours or has passed, and tasks are still open.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:21</sys_created_on>
+<sys_id>bc47b0e4c91113107f44555e2a9b105a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:21</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Contact reporter for additional evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>9821a5f3d9f053107f4420aeb7aaa93b</fraud_case>
+<guidance_rule>1f32e1b7d9f053107f4420aeb7aaa9f7</guidance_rule>
+<modified_text/>
+<rank>3</rank>
+<reason_text>The reporter may hold the missing documents, so ask them to upload them.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:21</sys_created_on>
+<sys_id>f047b0e4c91113107f44555e2a9b105b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:21</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review pending tasks and escalate if required</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>a821a5f3d9f053107f4420aeb7aaa966</fraud_case>
+<guidance_rule>df32e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>The deadline is within 24 hours or has passed, and tasks are still open.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:21</sys_created_on>
+<sys_id>8d47b0e4c91113107f44555e2a9b10a2</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:21</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Collect missing critical evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>7d1cdbdef10513107f44308c5daff50e</fraud_case>
+<guidance_rule>1332e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>Required evidence is still missing, so the case can't go for approval until it is added.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:22</sys_created_on>
+<sys_id>9147f0e4c91113107f44555e2a9b1014</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:22</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review pending tasks and escalate if required</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>7d1cdbdef10513107f44308c5daff50e</fraud_case>
+<guidance_rule>df32e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>2</rank>
+<reason_text>The deadline is within 24 hours or has passed, and tasks are still open.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:22</sys_created_on>
+<sys_id>d547f0e4c91113107f44555e2a9b1014</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:22</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Contact reporter for additional evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>7d1cdbdef10513107f44308c5daff50e</fraud_case>
+<guidance_rule>1f32e1b7d9f053107f4420aeb7aaa9f7</guidance_rule>
+<modified_text/>
+<rank>3</rank>
+<reason_text>The reporter may hold the missing documents, so ask them to upload them.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:22</sys_created_on>
+<sys_id>1d47f0e4c91113107f44555e2a9b1014</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:22</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Investigate evidence tampering</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>b6db7722144553107f443b2c52e23c88</fraud_case>
+<guidance_rule>db32e1b7d9f053107f4420aeb7aaa9f1</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>A file's SHA-256 digest no longer matches the one saved at upload, so it may have been changed</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:24</sys_created_on>
+<sys_id>6947f0e4c91113107f44555e2a9b10de</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:24</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review custody history and preserve original evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>b6db7722144553107f443b2c52e23c88</fraud_case>
+<guidance_rule>5332e1b7d9f053107f4420aeb7aaa9f3</guidance_rule>
+<modified_text/>
+<rank>2</rank>
+<reason_text>A file failed its integrity check. Check who handled it before the case relies on it. Click Update.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:24</sys_created_on>
+<sys_id>ad47f0e4c91113107f44555e2a9b10de</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:24</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Collect missing critical evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>b6db7722144553107f443b2c52e23c88</fraud_case>
+<guidance_rule>1332e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>3</rank>
+<reason_text>Required evidence is still missing, so the case can't go for approval until it is added.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:24</sys_created_on>
+<sys_id>e147f0e4c91113107f44555e2a9b10df</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:24</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Investigate evidence tampering</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>668d2a578d4113107f44ecf1974f73ef</fraud_case>
+<guidance_rule>db32e1b7d9f053107f4420aeb7aaa9f1</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>A file's SHA-256 digest no longer matches the one saved at upload, so it may have been changed</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:26</sys_created_on>
+<sys_id>0a4774e4c91113107f44555e2a9b101b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:26</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review custody history and preserve original evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>668d2a578d4113107f44ecf1974f73ef</fraud_case>
+<guidance_rule>5332e1b7d9f053107f4420aeb7aaa9f3</guidance_rule>
+<modified_text/>
+<rank>2</rank>
+<reason_text>A file failed its integrity check. Check who handled it before the case relies on it. Click Update.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:26</sys_created_on>
+<sys_id>4e4774e4c91113107f44555e2a9b101b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:26</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review the related fraud case</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>668d2a578d4113107f44ecf1974f73ef</fraud_case>
+<guidance_rule>5f32e1b7d9f053107f4420aeb7aaa9f6</guidance_rule>
+<modified_text/>
+<rank>3</rank>
+<reason_text>The same phone, email or account appears in another case. Confirm or reject the link.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:26</sys_created_on>
+<sys_id>824774e4c91113107f44555e2a9b101c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:26</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Collect missing critical evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>6d0b5c9ce15113107f4467b41ed3a507</fraud_case>
+<guidance_rule>1332e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>Required evidence is still missing, so the case can't go for approval until it is added.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:27</sys_created_on>
+<sys_id>da4774e4c91113107f44555e2a9b10b0</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:27</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review pending tasks and escalate if required</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>6d0b5c9ce15113107f4467b41ed3a507</fraud_case>
+<guidance_rule>df32e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>2</rank>
+<reason_text>The deadline is within 24 hours or has passed, and tasks are still open.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:27</sys_created_on>
+<sys_id>124774e4c91113107f44555e2a9b10b1</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:27</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Contact reporter for additional evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>6d0b5c9ce15113107f4467b41ed3a507</fraud_case>
+<guidance_rule>1f32e1b7d9f053107f4420aeb7aaa9f7</guidance_rule>
+<modified_text/>
+<rank>3</rank>
+<reason_text>The reporter may hold the missing documents, so ask them to upload them.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:27</sys_created_on>
+<sys_id>564774e4c91113107f44555e2a9b10b1</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:27</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Collect missing critical evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>e5dbfea614c513107f443b2c52e23cb0</fraud_case>
+<guidance_rule>1332e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>3</rank>
+<reason_text>Required evidence is still missing, so the case can't go for approval until it is added.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:22</sys_created_on>
+<sys_id>8147f0e4c91113107f44555e2a9b1020</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:22</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Prioritize the investigation</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>da0ccfea144d13107f443b2c52e23c81</fraud_case>
+<guidance_rule>9f32e1b7d9f053107f4420aeb7aaa9f5</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>Severity is High or Critical, so this case should be worked first</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:22</sys_created_on>
+<sys_id>9d47f0e4c91113107f44555e2a9b1065</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:22</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review the related fraud case</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>da0ccfea144d13107f443b2c52e23c81</fraud_case>
+<guidance_rule>5f32e1b7d9f053107f4420aeb7aaa9f6</guidance_rule>
+<modified_text/>
+<rank>2</rank>
+<reason_text>The same phone, email or account appears in another case. Confirm or reject the link.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:22</sys_created_on>
+<sys_id>d147f0e4c91113107f44555e2a9b1066</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:22</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Contact reporter for additional evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>da0ccfea144d13107f443b2c52e23c81</fraud_case>
+<guidance_rule>1f32e1b7d9f053107f4420aeb7aaa9f7</guidance_rule>
+<modified_text/>
+<rank>3</rank>
+<reason_text>The reporter may hold the missing documents, so ask them to upload them.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:22</sys_created_on>
+<sys_id>1947f0e4c91113107f44555e2a9b1066</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:22</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Investigate evidence tampering</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>b6db7722144553107f443b2c52e23c88</fraud_case>
+<guidance_rule>db32e1b7d9f053107f4420aeb7aaa9f1</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>A file's SHA-256 digest no longer matches the one saved at upload, so it may have been changed</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:24</sys_created_on>
+<sys_id>e14734e4c91113107f44555e2a9b1039</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:24</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review custody history and preserve original evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>b6db7722144553107f443b2c52e23c88</fraud_case>
+<guidance_rule>5332e1b7d9f053107f4420aeb7aaa9f3</guidance_rule>
+<modified_text/>
+<rank>2</rank>
+<reason_text>A file failed its integrity check. Check who handled it before the case relies on it. Click Update.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:24</sys_created_on>
+<sys_id>294734e4c91113107f44555e2a9b1039</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:24</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Collect missing critical evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>b6db7722144553107f443b2c52e23c88</fraud_case>
+<guidance_rule>1332e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>3</rank>
+<reason_text>Required evidence is still missing, so the case can't go for approval until it is added.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:24</sys_created_on>
+<sys_id>6d4734e4c91113107f44555e2a9b1039</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:24</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Investigate evidence tampering</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>668d2a578d4113107f44ecf1974f73ef</fraud_case>
+<guidance_rule>db32e1b7d9f053107f4420aeb7aaa9f1</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>A file's SHA-256 digest no longer matches the one saved at upload, so it may have been changed</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:26</sys_created_on>
+<sys_id>4a4774e4c91113107f44555e2a9b102e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:26</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review custody history and preserve original evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>668d2a578d4113107f44ecf1974f73ef</fraud_case>
+<guidance_rule>5332e1b7d9f053107f4420aeb7aaa9f3</guidance_rule>
+<modified_text/>
+<rank>2</rank>
+<reason_text>A file failed its integrity check. Check who handled it before the case relies on it. Click Update.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:26</sys_created_on>
+<sys_id>8e4774e4c91113107f44555e2a9b102e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:26</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review the related fraud case</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>668d2a578d4113107f44ecf1974f73ef</fraud_case>
+<guidance_rule>5f32e1b7d9f053107f4420aeb7aaa9f6</guidance_rule>
+<modified_text/>
+<rank>3</rank>
+<reason_text>The same phone, email or account appears in another case. Confirm or reject the link.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:26</sys_created_on>
+<sys_id>c24774e4c91113107f44555e2a9b102f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:26</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Collect missing critical evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>a20685df314113107f44bb9e4e7f7bfd</fraud_case>
+<guidance_rule>1332e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>Required evidence is still missing, so the case can't go for approval until it is added.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:26</sys_created_on>
+<sys_id>024774e4c91113107f44555e2a9b1033</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:26</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review pending tasks and escalate if required</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>a20685df314113107f44bb9e4e7f7bfd</fraud_case>
+<guidance_rule>df32e1b7d9f053107f4420aeb7aaa9f4</guidance_rule>
+<modified_text/>
+<rank>2</rank>
+<reason_text>The deadline is within 24 hours or has passed, and tasks are still open.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:26</sys_created_on>
+<sys_id>464774e4c91113107f44555e2a9b1033</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:26</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Contact reporter for additional evidence</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>a20685df314113107f44bb9e4e7f7bfd</fraud_case>
+<guidance_rule>1f32e1b7d9f053107f4420aeb7aaa9f7</guidance_rule>
+<modified_text/>
+<rank>3</rank>
+<reason_text>The reporter may hold the missing documents, so ask them to upload them.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:26</sys_created_on>
+<sys_id>8a4774e4c91113107f44555e2a9b1033</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:26</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+<x_snc_financial_0_guidance_suggestion>
+<action_text>Review the related fraud case</action_text>
+<created_task/>
+<decided_by/>
+<decided_on/>
+<fraud_case>479d14d0e19113107f4467b41ed3a5ec</fraud_case>
+<guidance_rule>5f32e1b7d9f053107f4420aeb7aaa9f6</guidance_rule>
+<modified_text/>
+<rank>1</rank>
+<reason_text>The same phone, email or account appears in another case. Confirm or reject the link.</reason_text>
+<status>suggested</status>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-18 06:00:27</sys_created_on>
+<sys_id>5e47b4e4c91113107f44555e2a9b1002</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 06:00:27</sys_updated_on>
+</x_snc_financial_0_guidance_suggestion>
+</xml>

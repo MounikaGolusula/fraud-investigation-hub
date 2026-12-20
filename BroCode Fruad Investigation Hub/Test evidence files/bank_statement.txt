@@ -1,0 +1,5 @@
+Account,Date,Time,Description,Debit,Credit,Balance
+502100346071,17-Dec-2026,09:05,Opening balance,,,52310.40
+502100346071,17-Dec-2026,12:36,UPI transfer to kyc.verify@okbank,36750.00,,15560.40
+502100346071,17-Dec-2026,12:37,UPI transfer to kyc.verify@okbank (declined: daily limit),0.00,,15560.40
+502100346071,17-Dec-2026,12:50,Card blocked at customer request,,,15560.40

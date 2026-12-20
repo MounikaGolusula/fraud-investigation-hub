@@ -1,0 +1,2444 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xml>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>7fee054f104113107f44055e6f939196</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-13 16:36:28</sys_created_on>
+<sys_id>96e89dc310c113107f44055e6f939115</sys_id>
+<value>System Administrator approved the task by impersonating Test Approver</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>8172698b100513107f44055e6f9391f1</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-13 18:19:59</sys_created_on>
+<sys_id>3690718f108513107f44055e6f9391ae</sys_id>
+<value>Escalated automatically: deadline 2026-12-13 18:30:09 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>e204258f100513107f44055e6f9391ad</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-13 18:19:59</sys_created_on>
+<sys_id>ba90718f108513107f44055e6f9391b2</sys_id>
+<value>Escalated automatically: deadline 2026-12-13 18:37:05 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>bc4e1d03100513107f44055e6f939185</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-13 17:34:59</sys_created_on>
+<sys_id>2746e147104513107f44055e6f939116</sys_id>
+<value>Escalated automatically: deadline 2026-12-13 18:11:51 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>7fee054f104113107f44055e6f939196</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-13 16:35:00</sys_created_on>
+<sys_id>709851c310c113107f44055e6f93915b</sys_id>
+<value>Escalated automatically: deadline 2026-12-13 17:04:53 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>7fee054f104113107f44055e6f939196</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-13 16:36:29</sys_created_on>
+<sys_id>e2e89dc310c113107f44055e6f939102</sys_id>
+<value>Group approval for Fraud Approvers approved by user Test Approver.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>aff5a507104513107f44055e6f9391b2</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-13 18:04:59</sys_created_on>
+<sys_id>432d2587108513107f44055e6f93914d</sys_id>
+<value>Escalated automatically: deadline 2026-12-13 18:45:37 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>aff5a507104513107f44055e6f9391b2</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-13 19:12:50</sys_created_on>
+<sys_id>09bc7d4b100913107f44055e6f93911c</sys_id>
+<value>System Administrator rejected the task by impersonating Test Approver
+
+Approval comments:
+2026-12-13 19:12:50 - Test Approver (Comments)
+Reason for rejection: Please re-check the bank statement.
+
+</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>aff5a507104513107f44055e6f9391b2</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-13 19:25:23</sys_created_on>
+<sys_id>f89f3903104913107f44055e6f93911e</sys_id>
+<value>System Administrator rejected the task by impersonating Test Approver
+
+Approval comments:
+2026-12-13 19:25:23 - Test Approver (Comments)
+Reason for rejection: Second check.
+
+</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>0eed345f310113107f44bb9e4e7f7b24</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-14 10:05:01</sys_created_on>
+<sys_id>cae8451b318113107f44bb9e4e7f7bbe</sys_id>
+<value>Escalated automatically: deadline 2026-12-14 10:28:58 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>668d2a578d4113107f44ecf1974f73ef</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-14 18:04:59</sys_created_on>
+<sys_id>7cc6f2df8d8113107f44ecf1974f73ba</sys_id>
+<value>Escalated automatically: deadline 2026-12-14 18:36:41 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>comments</element>
+<element_id>668d2a578d4113107f44ecf1974f73ef</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-14 18:05:00</sys_created_on>
+<sys_id>c1c6f2df8d8113107f44ecf1974f73bc</sys_id>
+<value>Thank you for reporting this. Please tell us the exact time the money left your account, and whether the caller rang you again.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>comments</element>
+<element_id>668d2a578d4113107f44ecf1974f73ef</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-14 18:06:41</sys_created_on>
+<sys_id>7d27b2138dc113107f44ecf1974f73a2</sys_id>
+<value>The debit message came at 10:58 am. He called once more at 11:20 but I did not pick up.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>7fee054f104113107f44055e6f939196</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-13 16:34:57</sys_created_on>
+<sys_id>909851c310c113107f44055e6f93913f</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>7fee054f104113107f44055e6f939196</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-13 16:34:57</sys_created_on>
+<sys_id>149851c310c113107f44055e6f939147</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>da0ccfea144d13107f443b2c52e23c81</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-13 18:10:05</sys_created_on>
+<sys_id>695ee14b108513107f44055e6f9391da</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>da0ccfea144d13107f443b2c52e23c81</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-13 18:10:05</sys_created_on>
+<sys_id>395e254b108513107f44055e6f93913e</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>da0ccfea144d13107f443b2c52e23c81</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-13 18:14:00</sys_created_on>
+<sys_id>cf3fa5cb108513107f44055e6f939178</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>da0ccfea144d13107f443b2c52e23c81</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-13 18:14:00</sys_created_on>
+<sys_id>433fa5cb108513107f44055e6f939190</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>aff5a507104513107f44055e6f9391b2</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-13 19:12:51</sys_created_on>
+<sys_id>41bc7d4b100913107f44055e6f93917b</sys_id>
+<value>Group approval for Fraud Approvers rejected by user Test Approver.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>aff5a507104513107f44055e6f9391b2</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-13 19:23:11</sys_created_on>
+<sys_id>e01ff5cf100913107f44055e6f939100</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>aff5a507104513107f44055e6f9391b2</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-13 19:23:11</sys_created_on>
+<sys_id>601ff5cf100913107f44055e6f939177</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>aff5a507104513107f44055e6f9391b2</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-13 19:25:24</sys_created_on>
+<sys_id>059f3903104913107f44055e6f939130</sys_id>
+<value>Group approval for Fraud Approvers rejected by user Test Approver.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>aff5a507104513107f44055e6f9391b2</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-13 19:26:09</sys_created_on>
+<sys_id>b7bf3143104913107f44055e6f93917d</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>aff5a507104513107f44055e6f9391b2</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-13 19:26:09</sys_created_on>
+<sys_id>88cf3143104913107f44055e6f939183</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>aff5a507104513107f44055e6f9391b2</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-13 19:27:15</sys_created_on>
+<sys_id>08004a43104913107f44055e6f9391db</sys_id>
+<value>System Administrator approved the task by impersonating Test Approver</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>49f4811f314113107f44bb9e4e7f7b8f</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-14 10:20:02</sys_created_on>
+<sys_id>8a5c851f31c113107f44bb9e4e7f7b8c</sys_id>
+<value>Escalated automatically: deadline 2026-12-14 10:59:45 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>6635015f314113107f44bb9e4e7f7b03</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-14 10:20:03</sys_created_on>
+<sys_id>425c851f31c113107f44bb9e4e7f7b91</sys_id>
+<value>Escalated automatically: deadline 2026-12-14 11:00:57 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>comments</element>
+<element_id>bc4e1d03100513107f44055e6f939185</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-14 17:11:27</sys_created_on>
+<sys_id>e08aee938d4113107f44ecf1974f73d1</sys_id>
+<value>He asked for my OTP [MASKED]</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>comments</element>
+<element_id>668d2a578d4113107f44ecf1974f73ef</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-14 18:05:44</sys_created_on>
+<sys_id>a7e6fadf8d8113107f44ecf1974f7391</sys_id>
+<value>Thank you for reporting this. Please tell us the exact time the money left your account, and whether the caller rang you again.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>comments</element>
+<element_id>668d2a578d4113107f44ecf1974f73ef</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-14 18:08:06</sys_created_on>
+<sys_id>567772538dc113107f44ecf1974f7397</sys_id>
+<value>Noted, thank you. We are checking the payment now.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>668d2a578d4113107f44ecf1974f73ef</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-14 18:11:20</sys_created_on>
+<sys_id>f1387e938dc113107f44ecf1974f7336</sys_id>
+<value>Integrity alert: an evidence file no longer matches its stored SHA-256 fingerprint. Check the custody history.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>668d2a578d4113107f44ecf1974f73ef</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-14 18:17:21</sys_created_on>
+<sys_id>0e99be578dc113107f44ecf1974f73bc</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>668d2a578d4113107f44ecf1974f73ef</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-14 18:17:21</sys_created_on>
+<sys_id>ce99be578dc113107f44ecf1974f73c4</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>668d2a578d4113107f44ecf1974f73ef</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-14 18:18:15</sys_created_on>
+<sys_id>c7c976978dc113107f44ecf1974f738c</sys_id>
+<value>System Administrator approved the task by impersonating Test Approver</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>668d2a578d4113107f44ecf1974f73ef</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-14 18:18:17</sys_created_on>
+<sys_id>ebc9b6978dc113107f44ecf1974f73ef</sys_id>
+<value>Group approval for Fraud Approvers approved by user Test Approver.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>comments</element>
+<element_id>a20685df314113107f44bb9e4e7f7bfd</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-14 18:43:28</sys_created_on>
+<sys_id>e49f36d38d0513107f44ecf1974f7307</sys_id>
+<value>This is a test message from the fraud team.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>d4622400805113107f4443f8a947bfa6</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-16 15:50:00</sys_created_on>
+<sys_id>cf0be80c801513107f4443f8a947bff4</sys_id>
+<value>Escalated automatically: deadline 2026-12-16 16:24:08 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>da0ccfea144d13107f443b2c52e23c81</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-13 18:15:08</sys_created_on>
+<sys_id>3f7fedcb108513107f44055e6f939128</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>da0ccfea144d13107f443b2c52e23c81</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-13 18:15:08</sys_created_on>
+<sys_id>7f7fedcb108513107f44055e6f939195</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>aff5a507104513107f44055e6f9391b2</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-13 18:43:04</sys_created_on>
+<sys_id>34e5f18b10c513107f44055e6f939108</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>aff5a507104513107f44055e6f9391b2</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-13 18:43:04</sys_created_on>
+<sys_id>7ce5f18b10c513107f44055e6f93910e</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>4ba6b9cb10c513107f44055e6f939134</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-13 19:19:59</sys_created_on>
+<sys_id>b55e394f100913107f44055e6f93917c</sys_id>
+<value>Escalated automatically: deadline 2026-12-13 19:58:29 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>aff5a507104513107f44055e6f9391b2</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-13 19:27:15</sys_created_on>
+<sys_id>0c004a43104913107f44055e6f9391b2</sys_id>
+<value>Group approval for Fraud Approvers approved by user Test Approver.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>a20685df314113107f44bb9e4e7f7bfd</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-14 10:35:00</sys_created_on>
+<sys_id>0dcf0913314513107f44bb9e4e7f7b18</sys_id>
+<value>Escalated automatically: deadline 2026-12-14 11:04:30 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>d63ed39bf87813107f44828bec429ccc</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 13:55:16</sys_created_on>
+<sys_id>1414c351c00d13107f447498018018b0</sys_id>
+<value>Immediate</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>4c477653f8b013107f44828bec429ca3</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 11:05:47</sys_created_on>
+<sys_id>03b367d7f8f813107f44828bec429cb5</sys_id>
+<value>Escalated automatically: deadline 2026-12-02 08:44:20 is within the escalation window. Escalated to Compliance lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>deacfa9ff8b013107f44828bec429c62</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 11:05:47</sys_created_on>
+<sys_id>1bb367d7f8f813107f44828bec429cb8</sys_id>
+<value>Escalated automatically: deadline 2026-12-02 09:27:21 is within the escalation window. Escalated to null.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>af115b57f87413107f44828bec429ce0</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 11:05:47</sys_created_on>
+<sys_id>93b367d7f8f813107f44828bec429cbb</sys_id>
+<value>Escalated automatically: deadline 2026-12-02 10:32:45 is within the escalation window. Escalated to Compliance lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>9b43d79bf87413107f44828bec429c6e</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 11:05:47</sys_created_on>
+<sys_id>9bb367d7f8f813107f44828bec429cbd</sys_id>
+<value>Escalated automatically: deadline 2026-12-02 11:05:59 is within the escalation window. Escalated to null.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>eb43d79bf87413107f44828bec429c73</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 11:05:48</sys_created_on>
+<sys_id>93b367d7f8f813107f44828bec429cc0</sys_id>
+<value>Escalated automatically: deadline 2026-12-02 11:06:00 is within the escalation window. Escalated to null.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>d63ed39bf87813107f44828bec429ccc</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 11:18:59</sys_created_on>
+<sys_id>24c6275ff8f813107f44828bec429ced</sys_id>
+<value>Escalated automatically: deadline 2026-12-02 11:30:13 is within the escalation window. Escalated to Compliance lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>1e46a71ff8f813107f44828bec429c41</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 11:20:59</sys_created_on>
+<sys_id>bd37e39ff8f813107f44828bec429cc1</sys_id>
+<value>Escalated automatically: deadline 2026-12-02 09:00:00 is within the escalation window. Escalated to Compliance lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>8480631bf8b813107f44828bec429c8b</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 11:22:59</sys_created_on>
+<sys_id>47a7a3dff8f813107f44828bec429cd9</sys_id>
+<value>Escalated automatically: deadline 2026-12-02 12:04:11 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>bc81e39ff8b813107f44828bec429ce5</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 11:32:59</sys_created_on>
+<sys_id>a1f92317f83c13107f44828bec429cff</sys_id>
+<value>Escalated automatically: deadline 2026-12-02 11:44:30 is within the escalation window. Escalated to Compliance lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>dd23a397f8f813107f44828bec429c30</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 11:36:59</sys_created_on>
+<sys_id>08ea6797f83c13107f44828bec429c93</sys_id>
+<value>Escalated automatically: deadline 2026-12-02 12:18:24 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>c89323d7f8f813107f44828bec429c2b</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 11:38:59</sys_created_on>
+<sys_id>ad5be3d7f83c13107f44828bec429c28</sys_id>
+<value>Escalated automatically: deadline 2026-12-02 12:19:25 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>21306797f8b813107f44828bec429c2d</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 11:41:00</sys_created_on>
+<sys_id>fecba31bf83c13107f44828bec429c05</sys_id>
+<value>Escalated automatically: deadline 2026-12-02 12:03:24 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>1e46a71ff8f813107f44828bec429c41</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-02 11:49:19</sys_created_on>
+<sys_id>30bd631ff83c13107f44828bec429c19</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>1e46a71ff8f813107f44828bec429c41</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-02 11:49:20</sys_created_on>
+<sys_id>89bd631ff83c13107f44828bec429c22</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>1e46a71ff8f813107f44828bec429c41</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-02 11:54:07</sys_created_on>
+<sys_id>5bce6f9ff83c13107f44828bec429cc7</sys_id>
+<value>System Administrator approved the task by impersonating Test Approver</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>1e46a71ff8f813107f44828bec429c41</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-02 11:54:10</sys_created_on>
+<sys_id>ffce63dff83c13107f44828bec429c03</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>1e46a71ff8f813107f44828bec429c41</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-02 11:54:10</sys_created_on>
+<sys_id>33ce63dff83c13107f44828bec429c31</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>1e46a71ff8f813107f44828bec429c41</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-02 11:54:10</sys_created_on>
+<sys_id>7fce63dff83c13107f44828bec429c40</sys_id>
+<value>Group approval for Fraud Approvers approved by user Test Approver.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>c89323d7f8f813107f44828bec429c2b</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-02 11:58:46</sys_created_on>
+<sys_id>c7dfe753f87c13107f44828bec429c2c</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>c89323d7f8f813107f44828bec429c2b</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-02 11:58:46</sys_created_on>
+<sys_id>57dfe753f87c13107f44828bec429cca</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>c89323d7f8f813107f44828bec429c2b</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-02 12:03:31</sys_created_on>
+<sys_id>81f0b7d3f87c13107f44828bec429ce4</sys_id>
+<value>System Administrator rejected the task by impersonating Test Approver</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>c89323d7f8f813107f44828bec429c2b</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-02 12:03:32</sys_created_on>
+<sys_id>49f03bd3f87c13107f44828bec429cfc</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>c89323d7f8f813107f44828bec429c2b</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-02 12:03:32</sys_created_on>
+<sys_id>09f07bd3f87c13107f44828bec429c74</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>c89323d7f8f813107f44828bec429c2b</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-02 12:03:32</sys_created_on>
+<sys_id>85f07bd3f87c13107f44828bec429c87</sys_id>
+<value>Group approval for Fraud Approvers rejected by user Test Approver.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>b1e13f57f87c13107f44828bec429c0c</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 12:40:59</sys_created_on>
+<sys_id>7989bb17f8bc13107f44828bec429c87</sys_id>
+<value>Escalated automatically: deadline 2026-12-02 13:21:08 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>b1e13f57f87c13107f44828bec429c0c</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-02 12:45:42</sys_created_on>
+<sys_id>f69afb97f8bc13107f44828bec429ccd</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>b1e13f57f87c13107f44828bec429c0c</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-02 12:45:42</sys_created_on>
+<sys_id>b69afb97f8bc13107f44828bec429cd5</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>b1e13f57f87c13107f44828bec429c0c</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-02 12:46:14</sys_created_on>
+<sys_id>e6ba33d7f8bc13107f44828bec429c40</sys_id>
+<value>System Administrator approved the task by impersonating Test Approver</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>b1e13f57f87c13107f44828bec429c0c</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-02 12:46:14</sys_created_on>
+<sys_id>62ba33d7f8bc13107f44828bec429c72</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>b1e13f57f87c13107f44828bec429c0c</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-02 12:46:14</sys_created_on>
+<sys_id>eaba33d7f8bc13107f44828bec429cf4</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>b1e13f57f87c13107f44828bec429c0c</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-02 12:46:14</sys_created_on>
+<sys_id>6aba73d7f8bc13107f44828bec429c12</sys_id>
+<value>Group approval for Fraud Approvers approved by user Test Approver.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>4206412ff8f453107f44828bec429c47</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 19:05:00</sys_created_on>
+<sys_id>f661d1a7f87853107f44828bec429c14</sys_id>
+<value>Escalated automatically: deadline 2026-12-02 19:27:51 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>d2ff3763d93413107f4420aeb7aaa970</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-03 08:05:58</sys_created_on>
+<sys_id>3224c8fbd93413107f4420aeb7aaa9bb</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>d2ff3763d93413107f4420aeb7aaa970</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-03 08:05:58</sys_created_on>
+<sys_id>72240cfbd93413107f4420aeb7aaa903</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>d2ff3763d93413107f4420aeb7aaa970</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 08:30:59</sys_created_on>
+<sys_id>91e948b7d97413107f4420aeb7aaa93c</sys_id>
+<value>Escalated automatically: deadline 2026-12-03 08:42:01 is within the escalation window. Escalated to Compliance lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>d2ff3763d93413107f4420aeb7aaa970</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-03 08:31:01</sys_created_on>
+<sys_id>f1e948b7d97413107f4420aeb7aaa935</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>d2ff3763d93413107f4420aeb7aaa970</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-03 08:31:01</sys_created_on>
+<sys_id>b1e948b7d97413107f4420aeb7aaa96f</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>4206412ff8f453107f44828bec429c47</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 11:42:32</sys_created_on>
+<sys_id>1bb574bfd97c13107f4420aeb7aaa97d</sys_id>
+<value>Integrity alert: an evidence file no longer matches its stored SHA-256 fingerprint. Check the custody history.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>2edabcf7d9bc13107f4420aeb7aaa9eb</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 12:06:59</sys_created_on>
+<sys_id>d15bb47bd9bc13107f4420aeb7aaa9b6</sys_id>
+<value>Escalated automatically: deadline 2026-12-03 09:00:00 is within the escalation window. Escalated to Compliance lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>d2ff3763d93413107f4420aeb7aaa970</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-03 12:26:35</sys_created_on>
+<sys_id>ecdfb873d9fc13107f4420aeb7aaa98c</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>d2ff3763d93413107f4420aeb7aaa970</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-03 12:26:35</sys_created_on>
+<sys_id>a0dff873d9fc13107f4420aeb7aaa912</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>2edabcf7d9bc13107f4420aeb7aaa9eb</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 12:26:59</sys_created_on>
+<sys_id>92efbc73d9fc13107f4420aeb7aaa994</sys_id>
+<value>Escalated automatically: deadline 2026-12-03 09:00:00 is within the escalation window. Escalated to Compliance lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>d2ff3763d93413107f4420aeb7aaa970</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-03 12:27:03</sys_created_on>
+<sys_id>dbeffc73d9fc13107f4420aeb7aaa959</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>d2ff3763d93413107f4420aeb7aaa970</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-03 12:27:03</sys_created_on>
+<sys_id>d7ef30b3d9fc13107f4420aeb7aaa902</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>d2ff3763d93413107f4420aeb7aaa970</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 12:28:59</sys_created_on>
+<sys_id>635001f3d9fc13107f4420aeb7aaa95c</sys_id>
+<value>Escalated automatically: deadline 2026-12-03 09:00:00 is within the escalation window. Escalated to Compliance lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>d2ff3763d93413107f4420aeb7aaa970</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-03 12:29:00</sys_created_on>
+<sys_id>335001f3d9fc13107f4420aeb7aaa9de</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>d2ff3763d93413107f4420aeb7aaa970</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-03 12:29:00</sys_created_on>
+<sys_id>406001f3d9fc13107f4420aeb7aaa9e5</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>454bf07bd9bc13107f4420aeb7aaa91b</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 12:40:59</sys_created_on>
+<sys_id>6713413bd9fc13107f4420aeb7aaa9cd</sys_id>
+<value>Escalated automatically: deadline 2026-12-03 13:22:22 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>1535cd73d9fc13107f4420aeb7aaa9e6</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 12:58:59</sys_created_on>
+<sys_id>cf370533d93053107f4420aeb7aaa93c</sys_id>
+<value>Escalated automatically: deadline 2026-12-03 09:00:00 is within the escalation window. Escalated to Compliance lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>fb1165f3d9f053107f4420aeb7aaa996</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 15:22:59</sys_created_on>
+<sys_id>20382d77d93453107f4420aeb7aaa917</sys_id>
+<value>Escalated automatically: deadline 2026-12-03 16:04:05 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>842165f3d9f053107f4420aeb7aaa99e</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 15:22:59</sys_created_on>
+<sys_id>e0382d77d93453107f4420aeb7aaa91c</sys_id>
+<value>Escalated automatically: deadline 2026-12-03 16:04:05 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>082165f3d9f053107f4420aeb7aaa9ca</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 15:22:59</sys_created_on>
+<sys_id>2c382d77d93453107f4420aeb7aaa91f</sys_id>
+<value>Escalated automatically: deadline 2026-12-03 16:04:05 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>442165f3d9f053107f4420aeb7aaa9d1</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 15:22:59</sys_created_on>
+<sys_id>64382d77d93453107f4420aeb7aaa923</sys_id>
+<value>Escalated automatically: deadline 2026-12-03 16:04:06 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>802165f3d9f053107f4420aeb7aaa9d8</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 15:22:59</sys_created_on>
+<sys_id>ac382d77d93453107f4420aeb7aaa926</sys_id>
+<value>Escalated automatically: deadline 2026-12-03 16:04:06 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>3d022d77d9f053107f4420aeb7aaa9f7</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 15:26:59</sys_created_on>
+<sys_id>9f19253bd93453107f4420aeb7aaa926</sys_id>
+<value>Escalated automatically: deadline 2026-12-03 16:08:29 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>4c2165f3d9f053107f4420aeb7aaa9f7</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 15:40:59</sys_created_on>
+<sys_id>805c21ffd93453107f4420aeb7aaa915</sys_id>
+<value>Escalated automatically: deadline 2026-12-03 16:04:06 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>182165f3d9f053107f4420aeb7aaa9fe</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 15:40:59</sys_created_on>
+<sys_id>845c21ffd93453107f4420aeb7aaa919</sys_id>
+<value>Escalated automatically: deadline 2026-12-03 16:04:07 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>dc21a5f3d9f053107f4420aeb7aaa935</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 15:40:59</sys_created_on>
+<sys_id>cc5c21ffd93453107f4420aeb7aaa91c</sys_id>
+<value>Escalated automatically: deadline 2026-12-03 16:04:07 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>9821a5f3d9f053107f4420aeb7aaa93b</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 15:40:59</sys_created_on>
+<sys_id>dc5c21ffd93453107f4420aeb7aaa92c</sys_id>
+<value>Escalated automatically: deadline 2026-12-03 16:04:07 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>a821a5f3d9f053107f4420aeb7aaa966</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 15:40:59</sys_created_on>
+<sys_id>185c21ffd93453107f4420aeb7aaa930</sys_id>
+<value>Escalated automatically: deadline 2026-12-03 16:04:07 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>0377fdb7d9b453107f4420aeb7aaa91d</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-03 16:37:24</sys_created_on>
+<sys_id>6e39b5bbd9b453107f4420aeb7aaa972</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>0377fdb7d9b453107f4420aeb7aaa91d</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-03 16:37:24</sys_created_on>
+<sys_id>6639b5bbd9b453107f4420aeb7aaa97b</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>0377fdb7d9b453107f4420aeb7aaa91d</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-03 16:41:12</sys_created_on>
+<sys_id>961a313fd9b453107f4420aeb7aaa9d6</sys_id>
+<value>System Administrator approved the task by impersonating Test Approver</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>0377fdb7d9b453107f4420aeb7aaa91d</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-03 16:41:13</sys_created_on>
+<sys_id>ae1a313fd9b453107f4420aeb7aaa9cf</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>0377fdb7d9b453107f4420aeb7aaa91d</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-03 16:41:13</sys_created_on>
+<sys_id>6e1a713fd9b453107f4420aeb7aaa908</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>0377fdb7d9b453107f4420aeb7aaa91d</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-03 16:41:13</sys_created_on>
+<sys_id>661a713fd9b453107f4420aeb7aaa914</sys_id>
+<value>Group approval for Fraud Approvers approved by user Test Approver.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>0377fdb7d9b453107f4420aeb7aaa91d</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-03 16:41:14</sys_created_on>
+<sys_id>a61a713fd9b453107f4420aeb7aaa94b</sys_id>
+<value>Group approval for Compliance Leads is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>0377fdb7d9b453107f4420aeb7aaa91d</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-03 16:41:14</sys_created_on>
+<sys_id>361a713fd9b453107f4420aeb7aaa95f</sys_id>
+<value>Test Compliance requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>0377fdb7d9b453107f4420aeb7aaa91d</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-03 16:41:14</sys_created_on>
+<sys_id>b21a713fd9b453107f4420aeb7aaa96d</sys_id>
+<value>Group approval for Compliance Leads is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>0377fdb7d9b453107f4420aeb7aaa91d</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-03 16:41:15</sys_created_on>
+<sys_id>3a1a713fd9b453107f4420aeb7aaa972</sys_id>
+<value>Test Compliance requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>0377fdb7d9b453107f4420aeb7aaa91d</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-03 16:53:26</sys_created_on>
+<sys_id>d1ec71b3d9f453107f4420aeb7aaa957</sys_id>
+<value>System Administrator approved the task by impersonating Test Compliance</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>0377fdb7d9b453107f4420aeb7aaa91d</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-03 16:53:27</sys_created_on>
+<sys_id>fdec71b3d9f453107f4420aeb7aaa998</sys_id>
+<value>Group approval for Compliance Leads approved by user Test Compliance.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>0377fdb7d9b453107f4420aeb7aaa91d</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-03 16:53:27</sys_created_on>
+<sys_id>b9ecb1b3d9f453107f4420aeb7aaa904</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>0377fdb7d9b453107f4420aeb7aaa91d</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-03 16:53:28</sys_created_on>
+<sys_id>b1ecb1b3d9f453107f4420aeb7aaa91a</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>11a08e7bd9f453107f4420aeb7aaa9c9</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-03 17:14:23</sys_created_on>
+<sys_id>d4b1cefbd9f453107f4420aeb7aaa989</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>11a08e7bd9f453107f4420aeb7aaa9c9</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-03 17:14:23</sys_created_on>
+<sys_id>18b1cefbd9f453107f4420aeb7aaa99c</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>11a08e7bd9f453107f4420aeb7aaa9c9</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-03 17:14:46</sys_created_on>
+<sys_id>31c1823fd9f453107f4420aeb7aaa9c8</sys_id>
+<value>System Administrator approved the task by impersonating Test Approver</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>11a08e7bd9f453107f4420aeb7aaa9c9</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-03 17:14:46</sys_created_on>
+<sys_id>02c1823fd9f453107f4420aeb7aaa9f6</sys_id>
+<value>Group approval for Fraud Approvers approved by user Test Approver.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>11a08e7bd9f453107f4420aeb7aaa9c9</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-03 17:14:46</sys_created_on>
+<sys_id>82c1c23fd9f453107f4420aeb7aaa90f</sys_id>
+<value>Group approval for Compliance Leads is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>11a08e7bd9f453107f4420aeb7aaa9c9</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-03 17:14:46</sys_created_on>
+<sys_id>cac1c23fd9f453107f4420aeb7aaa913</sys_id>
+<value>Test Compliance requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>11a08e7bd9f453107f4420aeb7aaa9c9</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-03 17:15:27</sys_created_on>
+<sys_id>80f18a3fd9f453107f4420aeb7aaa923</sys_id>
+<value>System Administrator rejected the task by impersonating Test Compliance</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>11a08e7bd9f453107f4420aeb7aaa9c9</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-03 17:15:28</sys_created_on>
+<sys_id>c8f10e3fd9f453107f4420aeb7aaa917</sys_id>
+<value>Group approval for Compliance Leads rejected by user Test Compliance.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>11a08e7bd9f453107f4420aeb7aaa9c9</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 17:46:59</sys_created_on>
+<sys_id>c22986fbd93853107f4420aeb7aaa97b</sys_id>
+<value>Escalated automatically: deadline 2026-12-03 17:58:02 is within the escalation window. Escalated to Compliance lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>5f79cdc0058113107f446fcf72ae1ee8</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-04 07:57:45</sys_created_on>
+<sys_id>d0eb4908058113107f446fcf72ae1e5c</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>5f79cdc0058113107f446fcf72ae1ee8</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-04 07:57:45</sys_created_on>
+<sys_id>5ceb4908058113107f446fcf72ae1e70</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>5f79cdc0058113107f446fcf72ae1ee8</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-04 07:58:33</sys_created_on>
+<sys_id>c41ccd08058113107f446fcf72ae1ed7</sys_id>
+<value>System Administrator approved the task by impersonating Test Approver</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>5f79cdc0058113107f446fcf72ae1ee8</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-04 07:58:33</sys_created_on>
+<sys_id>c41c0148058113107f446fcf72ae1e01</sys_id>
+<value>Group approval for Fraud Approvers approved by user Test Approver.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>9b43d79bf87413107f44828bec429c6e</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-04 11:07:06</sys_created_on>
+<sys_id>c637710405c913107f446fcf72ae1eca</sys_id>
+<value>Integrity alert: an evidence file no longer matches its stored SHA-256 fingerprint. Check the custody history.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>15c3424c050d13107f446fcf72ae1e57</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-04 12:38:59</sys_created_on>
+<sys_id>733c024c054d13107f446fcf72ae1e35</sys_id>
+<value>Escalated automatically: deadline 2026-12-04 12:50:27 is within the escalation window. Escalated to Compliance lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>15c3424c050d13107f446fcf72ae1e57</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-04 12:46:09</sys_created_on>
+<sys_id>4ded8200058d13107f446fcf72ae1e2a</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>15c3424c050d13107f446fcf72ae1e57</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-04 12:46:09</sys_created_on>
+<sys_id>41edc200058d13107f446fcf72ae1e44</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>15c3424c050d13107f446fcf72ae1e57</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-04 12:55:36</sys_created_on>
+<sys_id>9b009644058d13107f446fcf72ae1ee3</sys_id>
+<value>System Administrator approved the task by impersonating Test Approver</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>15c3424c050d13107f446fcf72ae1e57</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-04 12:55:37</sys_created_on>
+<sys_id>ab00d644058d13107f446fcf72ae1e38</sys_id>
+<value>Group approval for Fraud Approvers approved by user Test Approver.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>15c3424c050d13107f446fcf72ae1e57</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-04 12:55:37</sys_created_on>
+<sys_id>6700d644058d13107f446fcf72ae1e61</sys_id>
+<value>Group approval for Compliance Leads is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>15c3424c050d13107f446fcf72ae1e57</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-04 12:55:37</sys_created_on>
+<sys_id>ab00d644058d13107f446fcf72ae1e66</sys_id>
+<value>Test Compliance requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>15c3424c050d13107f446fcf72ae1e57</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-04 13:15:12</sys_created_on>
+<sys_id>ea84da8c058d13107f446fcf72ae1e75</sys_id>
+<value>System Administrator approved the task by impersonating Test Compliance</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>15c3424c050d13107f446fcf72ae1e57</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-04 13:15:13</sys_created_on>
+<sys_id>6684da8c058d13107f446fcf72ae1e96</sys_id>
+<value>Group approval for Compliance Leads approved by user Test Compliance.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>ad45560005cd13107f446fcf72ae1e47</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-04 13:35:52</sys_created_on>
+<sys_id>5d49920805cd13107f446fcf72ae1e4f</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>ad45560005cd13107f446fcf72ae1e47</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-04 13:35:52</sys_created_on>
+<sys_id>1d49920805cd13107f446fcf72ae1ea1</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>ad45560005cd13107f446fcf72ae1e47</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-04 13:36:16</sys_created_on>
+<sys_id>8b59960805cd13107f446fcf72ae1ef8</sys_id>
+<value>System Administrator approved the task by impersonating Test Approver</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>ad45560005cd13107f446fcf72ae1e47</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-04 13:36:16</sys_created_on>
+<sys_id>0359d60805cd13107f446fcf72ae1e18</sys_id>
+<value>Group approval for Fraud Approvers approved by user Test Approver.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>ad45560005cd13107f446fcf72ae1e47</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-04 13:36:16</sys_created_on>
+<sys_id>c759d60805cd13107f446fcf72ae1e24</sys_id>
+<value>Group approval for Compliance Leads is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>ad45560005cd13107f446fcf72ae1e47</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-04 13:36:16</sys_created_on>
+<sys_id>8b59d60805cd13107f446fcf72ae1e29</sys_id>
+<value>Test Compliance requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>ad45560005cd13107f446fcf72ae1e47</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-04 13:41:46</sys_created_on>
+<sys_id>2f9a1e8805cd13107f446fcf72ae1eda</sys_id>
+<value>System Administrator rejected the task by impersonating Test Compliance</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>ad45560005cd13107f446fcf72ae1e47</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-04 13:41:47</sys_created_on>
+<sys_id>f39a1e8805cd13107f446fcf72ae1ef5</sys_id>
+<value>Group approval for Compliance Leads rejected by user Test Compliance.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>ad45560005cd13107f446fcf72ae1e47</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-04 14:00:59</sys_created_on>
+<sys_id>0d0f9e04050153107f446fcf72ae1e42</sys_id>
+<value>Escalated automatically: deadline 2026-12-04 14:11:14 is within the escalation window. Escalated to Compliance lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>842165f3d9f053107f4420aeb7aaa99e</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:25:25</sys_created_on>
+<sys_id>09473a9c0d0913107f44f6128aab7a2a</sys_id>
+<value>Priority escalated from 3 to 2 because a case relationship was confirmed.
+Confirmed by: System Administrator
+Relationship ID: ea7e4240058d13107f446fcf72ae1ec3</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>842165f3d9f053107f4420aeb7aaa99e</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 12:50:53</sys_created_on>
+<sys_id>0098d3540d8153107f44f6128aab7a18</sys_id>
+<value>Integrity alert: an evidence file no longer matches its stored SHA-256 fingerprint. Check the custody history.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>174f2f900d4553107f44f6128aab7ac6</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 15:02:59</sys_created_on>
+<sys_id>7ec677500d8553107f44f6128aab7ab3</sys_id>
+<value>Escalated automatically: deadline 2026-12-05 15:43:06 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>174f2f900d4553107f44f6128aab7ac6</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-05 15:10:41</sys_created_on>
+<sys_id>eb88bf140d8553107f44f6128aab7a48</sys_id>
+<value>Priority escalated from 3 to 2 because a case relationship was confirmed.
+Confirmed by: Test Investigator
+Relationship ID: f82873140d8553107f44f6128aab7a1b</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>7feea60708f053107f44bf5ada87c34f</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 15:15:38</sys_created_on>
+<sys_id>d0b9f3d40d8553107f44f6128aab7aee</sys_id>
+<value>Priority escalated from 4 to 3 because a case relationship was confirmed.
+Confirmed by: System Administrator
+Relationship ID: 4029ff540d8553107f44f6128aab7a80</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>e75bb2cf083453107f44bf5ada87c33d</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 15:17:27</sys_created_on>
+<sys_id>3e1a73180d8553107f44f6128aab7ad7</sys_id>
+<value>Priority escalated from 4 to 3 because a case relationship was confirmed.
+Confirmed by: System Administrator
+Relationship ID: 41597f540d8553107f44f6128aab7a11</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>df77bb900d8553107f44f6128aab7a8c</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 15:36:59</sys_created_on>
+<sys_id>419ef3500dc553107f44f6128aab7a39</sys_id>
+<value>Escalated automatically: deadline 2026-12-05 16:18:54 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>d2378f2cb48113107f44f976e20fb4b9</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 06:46:59</sys_created_on>
+<sys_id>8fde8b6cb4c113107f44f976e20fb462</sys_id>
+<value>Escalated automatically: deadline 2026-12-06 07:27:49 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>df77bb900d8553107f44f6128aab7a8c</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 07:06:25</sys_created_on>
+<sys_id>33435f68b40513107f44f976e20fb4c8</sys_id>
+<value>Integrity alert: an evidence file no longer matches its stored SHA-256 fingerprint. Check the custody history.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>e75bb2cf083453107f44bf5ada87c33d</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 07:34:41</sys_created_on>
+<sys_id>c6c913a0b48513107f44f976e20fb481</sys_id>
+<value>Priority escalated from 3 to 2 because a case relationship was confirmed.
+Confirmed by: System Administrator
+Relationship ID: 7f3a80f7d97413107f4420aeb7aaa9f8</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>44591320b48513107f44f976e20fb4e4</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-06 07:37:31</sys_created_on>
+<sys_id>e76a1764b48513107f44f976e20fb4b1</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>44591320b48513107f44f976e20fb4e4</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-06 07:37:32</sys_created_on>
+<sys_id>6b6a5764b48513107f44f976e20fb408</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>b9c9e64b08b053107f44bf5ada87c3e2</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-06 07:37:38</sys_created_on>
+<sys_id>cd7a1b64b48513107f44f976e20fb41e</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>b9c9e64b08b053107f44bf5ada87c3e2</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-06 07:37:38</sys_created_on>
+<sys_id>c97a1b64b48513107f44f976e20fb425</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>b9c9e64b08b053107f44bf5ada87c3e2</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-06 07:38:08</sys_created_on>
+<sys_id>a49adfa4b48513107f44f976e20fb4dc</sys_id>
+<value>System Administrator approved the task by impersonating Test Approver</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>b9c9e64b08b053107f44bf5ada87c3e2</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-06 07:38:09</sys_created_on>
+<sys_id>ac9a13e4b48513107f44f976e20fb4cc</sys_id>
+<value>Group approval for Fraud Approvers approved by user Test Approver.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>b9c9e64b08b053107f44bf5ada87c3e2</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-06 07:38:09</sys_created_on>
+<sys_id>3c9a53e4b48513107f44f976e20fb430</sys_id>
+<value>Group approval for Compliance Leads is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>b9c9e64b08b053107f44bf5ada87c3e2</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-06 07:38:09</sys_created_on>
+<sys_id>7c9a53e4b48513107f44f976e20fb435</sys_id>
+<value>Test Compliance requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>44591320b48513107f44f976e20fb4e4</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-06 07:39:20</sys_created_on>
+<sys_id>8ada9f28b48513107f44f976e20fb456</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>44591320b48513107f44f976e20fb4e4</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-06 07:39:20</sys_created_on>
+<sys_id>c6da9f28b48513107f44f976e20fb45f</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>44591320b48513107f44f976e20fb4e4</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-06 07:41:15</sys_created_on>
+<sys_id>4e4bd3e8b48513107f44f976e20fb467</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>44591320b48513107f44f976e20fb4e4</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-06 07:41:15</sys_created_on>
+<sys_id>424bd3e8b48513107f44f976e20fb471</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>b9c9e64b08b053107f44bf5ada87c3e2</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-06 07:45:20</sys_created_on>
+<sys_id>f93c5f20b4c513107f44f976e20fb4ec</sys_id>
+<value>System Administrator approved the task by impersonating Test Compliance</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>b9c9e64b08b053107f44bf5ada87c3e2</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-06 07:45:21</sys_created_on>
+<sys_id>923cdf20b4c513107f44f976e20fb42f</sys_id>
+<value>Group approval for Compliance Leads approved by user Test Compliance.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>44591320b48513107f44f976e20fb4e4</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-06 07:54:55</sys_created_on>
+<sys_id>ce6e5f68b4c513107f44f976e20fb47c</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>44591320b48513107f44f976e20fb4e4</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-06 07:54:55</sys_created_on>
+<sys_id>d66e5f68b4c513107f44f976e20fb486</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>0ef02724b40913107f44f976e20fb46a</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-06 08:08:56</sys_created_on>
+<sys_id>ef91a3e4b40913107f44f976e20fb475</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>0ef02724b40913107f44f976e20fb46a</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-06 08:08:56</sys_created_on>
+<sys_id>e391e3e4b40913107f44f976e20fb45c</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>0ef02724b40913107f44f976e20fb46a</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-06 08:10:25</sys_created_on>
+<sys_id>d5f1eb28b40913107f44f976e20fb485</sys_id>
+<value>System Administrator approved the task by impersonating Test Approver</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>0ef02724b40913107f44f976e20fb46a</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-06 08:10:26</sys_created_on>
+<sys_id>a5f12f28b40913107f44f976e20fb4ec</sys_id>
+<value>Group approval for Fraud Approvers approved by user Test Approver.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>99052b24b44913107f44f976e20fb4e0</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-06 08:25:32</sys_created_on>
+<sys_id>7665a7a4b44913107f44f976e20fb4d0</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>99052b24b44913107f44f976e20fb4e0</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-06 08:25:33</sys_created_on>
+<sys_id>7265a7a4b44913107f44f976e20fb4d7</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>99052b24b44913107f44f976e20fb4e0</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 08:54:59</sys_created_on>
+<sys_id>ce2c23e8b48913107f44f976e20fb4c6</sys_id>
+<value>Escalated automatically: deadline 2026-12-06 09:36:10 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>2ae9e364b48913107f44f976e20fb4e7</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 09:16:59</sys_created_on>
+<sys_id>5c31f3a4b4c913107f44f976e20fb440</sys_id>
+<value>Escalated automatically: deadline 2026-12-06 09:57:47 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>0f60bb24b4c913107f44f976e20fb416</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-06 09:17:43</sys_created_on>
+<sys_id>43513ba4b4c913107f44f976e20fb4fd</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>0f60bb24b4c913107f44f976e20fb416</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-06 09:17:43</sys_created_on>
+<sys_id>cb517ba4b4c913107f44f976e20fb403</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>0f60bb24b4c913107f44f976e20fb416</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 09:45:00</sys_created_on>
+<sys_id>f6973fa0b40d13107f44f976e20fb42f</sys_id>
+<value>Escalated automatically: deadline 2026-12-06 10:26:13 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>7688bb24b40d13107f44f976e20fb479</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-06 09:53:52</sys_created_on>
+<sys_id>30a97fa4b40d13107f44f976e20fb4bc</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>7688bb24b40d13107f44f976e20fb479</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-06 09:53:52</sys_created_on>
+<sys_id>b0a97fa4b40d13107f44f976e20fb4c3</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>7688bb24b40d13107f44f976e20fb479</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-06 09:55:03</sys_created_on>
+<sys_id>8ee9f7e4b40d13107f44f976e20fb40e</sys_id>
+<value>System Administrator approved the task by impersonating Test Approver</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>7688bb24b40d13107f44f976e20fb479</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-06 09:55:03</sys_created_on>
+<sys_id>cae9f7e4b40d13107f44f976e20fb42a</sys_id>
+<value>Group approval for Fraud Approvers approved by user Test Approver.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>0f60bb24b4c913107f44f976e20fb416</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-06 09:55:10</sys_created_on>
+<sys_id>33e93be4b40d13107f44f976e20fb42a</sys_id>
+<value>System Administrator approved the task by impersonating Test Approver</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>0f60bb24b4c913107f44f976e20fb416</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-06 09:55:11</sys_created_on>
+<sys_id>c4f93be4b40d13107f44f976e20fb426</sys_id>
+<value>Group approval for Fraud Approvers approved by user Test Approver.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>99052b24b44913107f44f976e20fb4e0</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-06 09:55:17</sys_created_on>
+<sys_id>d9f93be4b40d13107f44f976e20fb4d9</sys_id>
+<value>System Administrator approved the task by impersonating Test Approver</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>99052b24b44913107f44f976e20fb4e0</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-06 09:55:17</sys_created_on>
+<sys_id>61f93be4b40d13107f44f976e20fb4d7</sys_id>
+<value>Group approval for Fraud Approvers approved by user Test Approver.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>726a2e99c0c113107f44749801801838</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-08 12:06:34</sys_created_on>
+<sys_id>483b2addc0c113107f44749801801830</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>726a2e99c0c113107f44749801801838</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-08 12:06:35</sys_created_on>
+<sys_id>103b2addc0c113107f44749801801839</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>726a2e99c0c113107f44749801801838</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-08 12:09:06</sys_created_on>
+<sys_id>49cbee91c00513107f4474980180182d</sys_id>
+<value>System Administrator approved the task by impersonating Test Approver</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>726a2e99c0c113107f44749801801838</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-08 12:09:06</sys_created_on>
+<sys_id>d1cb62d1c00513107f44749801801870</sys_id>
+<value>Group approval for Fraud Approvers approved by user Test Approver.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>comments</element>
+<element_id>726a2e99c0c113107f44749801801838</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 13:54:36</sys_created_on>
+<sys_id>bee3cf11c00d13107f44749801801819</sys_id>
+<value>Immediate requirement</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>370b8f9dc00d13107f447498018018c6</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 14:34:59</sys_created_on>
+<sys_id>5e2d83d1c04d13107f44749801801801</sys_id>
+<value>Escalated automatically: deadline 2026-12-08 14:16:50 is within the escalation window. Escalated to Compliance lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>7feea60708f053107f44bf5ada87c34f</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 15:07:16</sys_created_on>
+<sys_id>03849b51c08d13107f4474980180183e</sys_id>
+<value>Integrity alert: an evidence file no longer matches its stored SHA-256 fingerprint. Check the custody history.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>f65dd791c0cd13107f44749801801871</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-08 16:11:37</sys_created_on>
+<sys_id>ed432bddc0cd13107f4474980180186d</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>f65dd791c0cd13107f44749801801871</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-08 16:11:37</sys_created_on>
+<sys_id>f1432bddc0cd13107f447498018018cc</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>f65dd791c0cd13107f44749801801871</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-08 16:17:24</sys_created_on>
+<sys_id>6a94ef51c00153107f447498018018e3</sys_id>
+<value>System Administrator approved the task by impersonating Test Approver</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>f65dd791c0cd13107f44749801801871</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-08 16:17:25</sys_created_on>
+<sys_id>a694a391c00153107f447498018018ec</sys_id>
+<value>Group approval for Fraud Approvers approved by user Test Approver.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>174f2f900d4553107f44f6128aab7ac6</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-08 16:48:45</sys_created_on>
+<sys_id>35cb6bddc00153107f4474980180189e</sys_id>
+<value>Priority escalated from 2 to 1 because a case relationship was confirmed.
+Confirmed by: Test Investigator
+Relationship ID: 7428ffd00d8553107f44f6128aab7a1c</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>f65dd791c0cd13107f44749801801871</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-08 16:57:26</sys_created_on>
+<sys_id>3ccdabd1c04153107f44749801801886</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>f65dd791c0cd13107f44749801801871</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-08 16:57:26</sys_created_on>
+<sys_id>74cdabd1c04153107f447498018018d0</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>f65dd791c0cd13107f44749801801871</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-08 16:58:48</sys_created_on>
+<sys_id>381e2715c04153107f447498018018df</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>f65dd791c0cd13107f44749801801871</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-08 16:58:48</sys_created_on>
+<sys_id>091e6715c04153107f4474980180181a</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>eb43d79bf87413107f44828bec429c73</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-08 17:05:54</sys_created_on>
+<sys_id>b8bf6319c04153107f447498018018ba</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>eb43d79bf87413107f44828bec429c73</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-08 17:05:54</sys_created_on>
+<sys_id>f0bf6319c04153107f447498018018c0</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>eb43d79bf87413107f44828bec429c73</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-08 17:07:30</sys_created_on>
+<sys_id>5010bf19c04153107f4474980180180a</sys_id>
+<value>System Administrator approved, permission granted by role</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>eb43d79bf87413107f44828bec429c73</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-08 17:07:31</sys_created_on>
+<sys_id>68107f19c04153107f447498018018f4</sys_id>
+<value>Group approval for Fraud Approvers approved by user Test Approver.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>b021f26da84513107f4466951a39027f</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-09 07:49:59</sys_created_on>
+<sys_id>9f0a32ada88513107f4466951a39022a</sys_id>
+<value>Escalated automatically: deadline 2026-12-09 08:23:38 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>3d022d77d9f053107f4420aeb7aaa9f7</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-10 10:38:56</sys_created_on>
+<sys_id>005aac46898113107f44f06b37d16572</sys_id>
+<value>Priority escalated from 3 to 2 because a case relationship was confirmed.
+Confirmed by: Test Investigator
+Relationship ID: 43e2a9f7d9f053107f4420aeb7aaa977</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>a821a5f3d9f053107f4420aeb7aaa966</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 12:53:26</sys_created_on>
+<sys_id>02190d0a890d13107f44f06b37d165b2</sys_id>
+<value>Priority escalated from 3 to 2 because a case relationship was confirmed.
+Confirmed by: System Administrator
+Relationship ID: edf2014e89c913107f44f06b37d165a0</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>b832a14a89cd13107f44f06b37d165ce</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 15:34:59</sys_created_on>
+<sys_id>ac1ea502894153107f44f06b37d1655c</sys_id>
+<value>Escalated automatically: deadline 2026-12-10 15:55:31 is within the escalation window. Escalated to null.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>df77bb900d8553107f44f6128aab7a8c</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-11 16:10:26</sys_created_on>
+<sys_id>61cf36d6f14113107f44308c5daff59f</sys_id>
+<value>Priority escalated from 3 to 2 because a case relationship was confirmed.
+Confirmed by: Test Investigator
+Relationship ID: a63837140d8553107f44f6128aab7a76</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>534343def14113107f44308c5daff52b</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-11 16:31:13</sys_created_on>
+<sys_id>3184cf52f18113107f44308c5daff5be</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>534343def14113107f44308c5daff52b</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-11 16:31:13</sys_created_on>
+<sys_id>35840392f18113107f44308c5daff504</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>534343def14113107f44308c5daff52b</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-11 16:32:53</sys_created_on>
+<sys_id>9ee44f92f18113107f44308c5daff52f</sys_id>
+<value>System Administrator approved the task by impersonating Test Approver</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>534343def14113107f44308c5daff52b</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-11 16:32:54</sys_created_on>
+<sys_id>66e44f92f18113107f44308c5daff57a</sys_id>
+<value>Group approval for Fraud Approvers approved by user Test Approver.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>df77bb900d8553107f44f6128aab7a8c</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-11 17:44:40</sys_created_on>
+<sys_id>3d555b16f1c113107f44308c5daff55d</sys_id>
+<value>Priority escalated from 2 to 1 because a case relationship was confirmed.
+Confirmed by: System Administrator
+Relationship ID: 66387fd00d8553107f44f6128aab7afd</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>5e1b9b5ef10513107f44308c5daff505</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-11 18:49:59</sys_created_on>
+<sys_id>b244a352f18513107f44308c5daff5c9</sys_id>
+<value>Escalated automatically: deadline 2026-12-11 19:22:12 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>7d1cdbdef10513107f44308c5daff50e</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-11 18:49:59</sys_created_on>
+<sys_id>fa44a352f18513107f44308c5daff5cd</sys_id>
+<value>Escalated automatically: deadline 2026-12-11 19:26:29 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>03c1631ef14513107f44308c5daff51b</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-11 19:19:59</sys_created_on>
+<sys_id>ca2b2bdef18513107f44308c5daff5bf</sys_id>
+<value>Escalated automatically: deadline 2026-12-11 19:51:27 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>e5dbfea614c513107f443b2c52e23cb0</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 11:19:59</sys_created_on>
+<sys_id>78e643ea14c913107f443b2c52e23c56</sys_id>
+<value>Escalated automatically: deadline 2026-12-12 11:48:29 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>e5dbfea614c513107f443b2c52e23cb0</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-12 11:26:04</sys_created_on>
+<sys_id>7548cbe2140d13107f443b2c52e23c98</sys_id>
+<value>Integrity alert: an evidence file no longer matches its stored SHA-256 fingerprint. Check the custody history.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>da0ccfea144d13107f443b2c52e23c81</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 12:19:59</sys_created_on>
+<sys_id>b79417a2140153107f443b2c52e23c84</sys_id>
+<value>Escalated automatically: deadline 2026-12-12 12:56:06 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>da0ccfea144d13107f443b2c52e23c81</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-12 13:11:47</sys_created_on>
+<sys_id>12702f2a144153107f443b2c52e23c9b</sys_id>
+<value>Priority escalated from 3 to 2 because a case relationship was confirmed.
+Confirmed by: Test Investigator
+Relationship ID: 78efdbe6144153107f443b2c52e23c28</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>da0ccfea144d13107f443b2c52e23c81</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-12 13:59:52</sys_created_on>
+<sys_id>3e7b6fae148153107f443b2c52e23cfd</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>da0ccfea144d13107f443b2c52e23c81</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-12 13:59:52</sys_created_on>
+<sys_id>767bafae148153107f443b2c52e23c07</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>c42c632214c153107f443b2c52e23cfd</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 14:34:59</sys_created_on>
+<sys_id>c583ffae14c153107f443b2c52e23c7b</sys_id>
+<value>Escalated automatically: deadline 2026-12-12 15:14:42 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>b6db7722144553107f443b2c52e23c88</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 15:18:38</sys_created_on>
+<sys_id>e08dfbe2144553107f443b2c52e23cfb</sys_id>
+<value>Integrity alert: an evidence file no longer matches its stored SHA-256 fingerprint. Check the custody history.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>38143722140553107f443b2c52e23cc0</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 15:19:59</sys_created_on>
+<sys_id>5cddbb26144553107f443b2c52e23c43</sys_id>
+<value>Escalated automatically: deadline 2026-12-12 15:49:25 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>da0ccfea144d13107f443b2c52e23c81</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-12 15:33:10</sys_created_on>
+<sys_id>19d040fa144553107f443b2c52e23c76</sys_id>
+<value>System Administrator approved the task by impersonating Test Approver</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>da0ccfea144d13107f443b2c52e23c81</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-12 15:33:11</sys_created_on>
+<sys_id>21d040fa144553107f443b2c52e23ca2</sys_id>
+<value>Group approval for Fraud Approvers approved by user Test Approver.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>da0ccfea144d13107f443b2c52e23c81</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-12 15:33:11</sys_created_on>
+<sys_id>61d040fa144553107f443b2c52e23cd9</sys_id>
+<value>Group approval for Compliance Leads is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>da0ccfea144d13107f443b2c52e23c81</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-12 15:33:11</sys_created_on>
+<sys_id>a5d040fa144553107f443b2c52e23cdf</sys_id>
+<value>Test Compliance requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>b6db7722144553107f443b2c52e23c88</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 15:50:00</sys_created_on>
+<sys_id>b7a400f2148553107f443b2c52e23c3b</sys_id>
+<value>Escalated automatically: deadline 2026-12-12 16:23:47 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>b23f323e740113107f447eb033cf8c09</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-13 06:04:59</sys_created_on>
+<sys_id>0c684b32748113107f447eb033cf8c39</sys_id>
+<value>Escalated automatically: deadline 2026-12-13 06:37:02 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>5194073a744113107f447eb033cf8c07</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-13 06:19:59</sys_created_on>
+<sys_id>f3cb4ff6748113107f447eb033cf8c66</sys_id>
+<value>Escalated automatically: deadline 2026-12-13 07:00:24 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>da0ccfea144d13107f443b2c52e23c81</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-13 08:40:27</sys_created_on>
+<sys_id>adfb6b3674c513107f447eb033cf8c44</sys_id>
+<value>System Administrator approved the task by impersonating Test Compliance</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>da0ccfea144d13107f443b2c52e23c81</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-13 08:40:29</sys_created_on>
+<sys_id>75fb6b3674c513107f447eb033cf8cb3</sys_id>
+<value>Group approval for Compliance Leads approved by user Test Compliance.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>d4622400805113107f4443f8a947bfa6</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-16 16:36:01</sys_created_on>
+<sys_id>d59530cc801913107f4443f8a947bf50</sys_id>
+<value>Priority escalated from 3 to 2 because a case relationship was confirmed.
+Confirmed by: Test Investigator
+Relationship ID: 35c0f00080d513107f4443f8a947bf6f</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>comments</element>
+<element_id>d4622400805113107f4443f8a947bfa6</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-16 16:42:52</sys_created_on>
+<sys_id>ad277808805913107f4443f8a947bfbf</sys_id>
+<value>Thank you for reporting this. Please tell us the exact time the money left your account, and whether the caller rang you again.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>0e85cd84805d13107f4443f8a947bfa6</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-16 18:19:59</sys_created_on>
+<sys_id>446dcd44809d13107f4443f8a947bf83</sys_id>
+<value>Escalated automatically: deadline 2026-12-16 18:57:43 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>comments</element>
+<element_id>d4622400805113107f4443f8a947bfa6</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-17 08:48:55</sys_created_on>
+<sys_id>6444d4dce11113107f4467b41ed3a5dc</sys_id>
+<value>The debit message came at 10:58 am. He called once more at 11:20 but I did not pick up.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>d4622400805113107f4443f8a947bfa6</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-17 08:55:41</sys_created_on>
+<sys_id>e3c5d8d0e15113107f4467b41ed3a57c</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>d4622400805113107f4443f8a947bfa6</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-17 08:55:41</sys_created_on>
+<sys_id>f7c5d8d0e15113107f4467b41ed3a585</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>d4622400805113107f4443f8a947bfa6</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-17 09:01:38</sys_created_on>
+<sys_id>7e27d494e15113107f4467b41ed3a57e</sys_id>
+<value>System Administrator approved the task by impersonating Test Approver</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>d4622400805113107f4443f8a947bfa6</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-17 09:01:39</sys_created_on>
+<sys_id>4f27d494e15113107f4467b41ed3a5be</sys_id>
+<value>Group approval for Fraud Approvers approved by user Test Approver.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>18d998d8e15113107f4467b41ed3a5ca</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 09:49:59</sys_created_on>
+<sys_id>4732a05ce19113107f4467b41ed3a588</sys_id>
+<value>Escalated automatically: deadline 2026-12-17 10:25:12 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>0a5adc1ce15113107f4467b41ed3a5ae</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 09:49:59</sys_created_on>
+<sys_id>8332a05ce19113107f4467b41ed3a5d7</sys_id>
+<value>Escalated automatically: deadline 2026-12-17 10:27:30 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>6d0b5c9ce15113107f4467b41ed3a507</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 09:49:59</sys_created_on>
+<sys_id>8b32a05ce19113107f4467b41ed3a5da</sys_id>
+<value>Escalated automatically: deadline 2026-12-17 10:30:29 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>479d14d0e19113107f4467b41ed3a5ec</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-17 09:54:04</sys_created_on>
+<sys_id>b22360dce19113107f4467b41ed3a5a5</sys_id>
+<value>Priority escalated from 3 to 2 because a case relationship was confirmed.
+Confirmed by: Test Investigator
+Relationship ID: dc02e81ce19113107f4467b41ed3a553</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>comments</element>
+<element_id>479d14d0e19113107f4467b41ed3a5ec</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-17 09:55:02</sys_created_on>
+<sys_id>05636454e19113107f4467b41ed3a586</sys_id>
+<value>Thank you for reporting this. Please tell us whether you opened the link on your phone or on a computer, and whether the caller rang you again.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>comments</element>
+<element_id>479d14d0e19113107f4467b41ed3a5ec</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-17 09:56:43</sys_created_on>
+<sys_id>39c3a010e1d113107f4467b41ed3a585</sys_id>
+<value>I opened the link on my phone. He called again at 12:55 pm but I did not pick up.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>work_notes</element>
+<element_id>479d14d0e19113107f4467b41ed3a5ec</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 10:04:59</sys_created_on>
+<sys_id>f6a5e418e1d113107f4467b41ed3a5d2</sys_id>
+<value>Escalated automatically: deadline 2026-12-17 10:41:46 is within the escalation window. Escalated to Investigator lead.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>479d14d0e19113107f4467b41ed3a5ec</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-17 10:30:17</sys_created_on>
+<sys_id>e97ba05ce15513107f4467b41ed3a560</sys_id>
+<value>Group approval for Fraud Approvers is requested.</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>479d14d0e19113107f4467b41ed3a5ec</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-17 10:30:18</sys_created_on>
+<sys_id>e57ba05ce15513107f4467b41ed3a568</sys_id>
+<value>Test Approver requested to approve task</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>479d14d0e19113107f4467b41ed3a5ec</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-17 10:31:50</sys_created_on>
+<sys_id>8cdb68dce15513107f4467b41ed3a524</sys_id>
+<value>System Administrator approved the task by impersonating Test Approver</value>
+</sys_journal_field>
+<sys_journal_field>
+<element>approval_history</element>
+<element_id>479d14d0e19113107f4467b41ed3a5ec</element_id>
+<name>x_snc_financial_0_fraud_case</name>
+<sys_created_by>system</sys_created_by>
+<sys_created_on>2026-12-17 10:31:51</sys_created_on>
+<sys_id>58db68dce15513107f4467b41ed3a56e</sys_id>
+<value>Group approval for Fraud Approvers approved by user Test Approver.</value>
+</sys_journal_field>
+</xml>

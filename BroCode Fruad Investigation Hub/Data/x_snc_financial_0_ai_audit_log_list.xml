@@ -1,0 +1,2948 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xml>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>9054</duration_ms>
+<fraud_case>479d14d0e19113107f4467b41ed3a5ec</fraud_case>
+<masked_count>0</masked_count>
+<message>8 sentence(s), 0 without a valid evidence tag. 5 text file(s) read, 3 cross-case record(s)</message>
+<number>AI0001155</number>
+<prompt_template>case_brief_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>case_brief</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-17 09:49:48</sys_created_on>
+<sys_id>2c32605ce19113107f4467b41ed3a5b8</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-17 09:49:48</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>4004</duration_ms>
+<fraud_case>479d14d0e19113107f4467b41ed3a5ec</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001154</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-17 09:46:05</sys_created_on>
+<sys_id>4e51a4d8e19113107f4467b41ed3a507</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-17 09:46:05</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>3131</duration_ms>
+<fraud_case>479d14d0e19113107f4467b41ed3a5ec</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001153</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-17 09:46:04</sys_created_on>
+<sys_id>355164d8e19113107f4467b41ed3a586</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-17 09:46:04</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>3088</duration_ms>
+<fraud_case>479d14d0e19113107f4467b41ed3a5ec</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001152</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-17 09:46:04</sys_created_on>
+<sys_id>bd5164d8e19113107f4467b41ed3a560</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-17 09:46:04</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>3923</duration_ms>
+<fraud_case>479d14d0e19113107f4467b41ed3a5ec</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001151</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-17 09:46:04</sys_created_on>
+<sys_id>bd5164d8e19113107f4467b41ed3a553</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-17 09:46:04</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>3392</duration_ms>
+<fraud_case>479d14d0e19113107f4467b41ed3a5ec</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001150</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-17 09:46:04</sys_created_on>
+<sys_id>695164d8e19113107f4467b41ed3a548</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-17 09:46:04</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>1905</duration_ms>
+<fraud_case>479d14d0e19113107f4467b41ed3a5ec</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001149</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>d38a1d3a857c13107f448282eb41ac35</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-17 09:29:49</sys_created_on>
+<sys_id>a39d1cd0e19113107f4467b41ed3a541</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.reporter</sys_updated_by>
+<sys_updated_on>2026-12-17 09:29:49</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>1879</duration_ms>
+<fraud_case>6d0b5c9ce15113107f4467b41ed3a507</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001148</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>d38a1d3a857c13107f448282eb41ac35</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-17 09:18:31</sys_created_on>
+<sys_id>560b9c9ce15113107f4467b41ed3a57d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.reporter</sys_updated_by>
+<sys_updated_on>2026-12-17 09:18:31</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2293</duration_ms>
+<fraud_case>0a5adc1ce15113107f4467b41ed3a5ae</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001147</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>d38a1d3a857c13107f448282eb41ac35</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-17 09:15:33</sys_created_on>
+<sys_id>be5a585ce15113107f4467b41ed3a5b8</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.reporter</sys_updated_by>
+<sys_updated_on>2026-12-17 09:15:33</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>6197</duration_ms>
+<fraud_case>18d998d8e15113107f4467b41ed3a5ca</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001146</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>d38a1d3a857c13107f448282eb41ac35</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-17 09:13:19</sys_created_on>
+<sys_id>02d9581ce15113107f4467b41ed3a515</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.reporter</sys_updated_by>
+<sys_updated_on>2026-12-17 09:13:19</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2359</duration_ms>
+<fraud_case>0e85cd84805d13107f4443f8a947bfa6</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001145</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-16 17:45:46</sys_created_on>
+<sys_id>ba8541c4805d13107f4443f8a947bf02</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-16 17:45:46</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>7367</duration_ms>
+<fraud_case>d4622400805113107f4443f8a947bfa6</fraud_case>
+<masked_count>2</masked_count>
+<message>7 sentence(s), 0 without a valid evidence tag. 6 text file(s) read, 3 cross-case record(s)</message>
+<number>AI0001144</number>
+<prompt_template>case_brief_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>case_brief</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-16 16:20:42</sys_created_on>
+<sys_id>3412bcc480d513107f4443f8a947bf67</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-16 16:20:42</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2275</duration_ms>
+<fraud_case>d4622400805113107f4443f8a947bfa6</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001143</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-16 15:59:54</sys_created_on>
+<sys_id>c45da0c8805513107f4443f8a947bf59</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-16 15:59:54</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>3434</duration_ms>
+<fraud_case>d4622400805113107f4443f8a947bfa6</fraud_case>
+<masked_count>2</masked_count>
+<message/>
+<number>AI0001142</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-16 15:59:38</sys_created_on>
+<sys_id>844de888805513107f4443f8a947bffc</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-16 15:59:38</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2818</duration_ms>
+<fraud_case>d4622400805113107f4443f8a947bfa6</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001141</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>d38a1d3a857c13107f448282eb41ac35</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-16 15:18:14</sys_created_on>
+<sys_id>3dc3ec4c805113107f4443f8a947bf1a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.reporter</sys_updated_by>
+<sys_updated_on>2026-12-16 15:18:14</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2452</duration_ms>
+<fraud_case>d4622400805113107f4443f8a947bfa6</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001140</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>d38a1d3a857c13107f448282eb41ac35</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-16 15:18:05</sys_created_on>
+<sys_id>a3b3e84c805113107f4443f8a947bfeb</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.reporter</sys_updated_by>
+<sys_updated_on>2026-12-16 15:18:05</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>3090</duration_ms>
+<fraud_case>d4622400805113107f4443f8a947bfa6</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001139</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>d38a1d3a857c13107f448282eb41ac35</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-16 15:17:56</sys_created_on>
+<sys_id>15b3684c805113107f4443f8a947bf17</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.reporter</sys_updated_by>
+<sys_updated_on>2026-12-16 15:17:56</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>4360</duration_ms>
+<fraud_case>d4622400805113107f4443f8a947bfa6</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001138</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>d38a1d3a857c13107f448282eb41ac35</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-16 15:17:46</sys_created_on>
+<sys_id>87a3a44c805113107f4443f8a947bf5b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.reporter</sys_updated_by>
+<sys_updated_on>2026-12-16 15:17:46</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>10402</duration_ms>
+<fraud_case>d4622400805113107f4443f8a947bfa6</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001137</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>d38a1d3a857c13107f448282eb41ac35</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-16 15:12:19</sys_created_on>
+<sys_id>03622044805113107f4443f8a947bf8d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.reporter</sys_updated_by>
+<sys_updated_on>2026-12-16 15:12:19</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>7581</duration_ms>
+<fraud_case>668d2a578d4113107f44ecf1974f73ef</fraud_case>
+<masked_count>1</masked_count>
+<message>9 sentence(s), 0 without a valid evidence tag. 5 text file(s) read, 2 cross-case record(s)</message>
+<number>AI0001136</number>
+<prompt_template>case_brief_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>case_brief</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-15 10:30:01</sys_created_on>
+<sys_id>3d38162ff58113107f447b443e4841ce</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-15 10:30:01</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>199</duration_ms>
+<fraud_case>668d2a578d4113107f44ecf1974f73ef</fraud_case>
+<masked_count>1</masked_count>
+<message>AI switched off. 28 sentence(s), 0 without a valid evidence tag. 5 text file(s) read, 2 cross-case record(s)</message>
+<number>AI0001135</number>
+<prompt_template>case_brief_v1</prompt_template>
+<provider/>
+<purpose>case_brief</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>fallback_used</result_status>
+<source>fallback</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-15 10:27:32</sys_created_on>
+<sys_id>a1a79a2bf58113107f447b443e4841e6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-15 10:27:32</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>5399</duration_ms>
+<fraud_case>668d2a578d4113107f44ecf1974f73ef</fraud_case>
+<masked_count>1</masked_count>
+<message>8 sentence(s), 0 without a valid evidence tag. 5 text file(s) read, 2 cross-case record(s)</message>
+<number>AI0001134</number>
+<prompt_template>case_brief_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>case_brief</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-15 10:20:23</sys_created_on>
+<sys_id>e806de6ff54113107f447b443e48417d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-15 10:20:23</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>161</duration_ms>
+<fraud_case>668d2a578d4113107f44ecf1974f73ef</fraud_case>
+<masked_count>1</masked_count>
+<message>AI switched off. 20 sentence(s), 10 without a valid evidence tag. 5 text file(s) read, 2 cross-case record(s)</message>
+<number>AI0001133</number>
+<prompt_template>case_brief_v1</prompt_template>
+<provider/>
+<purpose>case_brief</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>fallback_used</result_status>
+<source>fallback</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-15 10:18:22</sys_created_on>
+<sys_id>0385deabf54113107f447b443e48412b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-15 10:18:22</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>12765</duration_ms>
+<fraud_case>668d2a578d4113107f44ecf1974f73ef</fraud_case>
+<masked_count>1</masked_count>
+<message>9 sentence(s), 0 without a valid evidence tag. 5 text file(s) read, 2 cross-case record(s)</message>
+<number>AI0001132</number>
+<prompt_template>case_brief_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>case_brief</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-15 10:13:21</sys_created_on>
+<sys_id>fd641227f54113107f447b443e4841fe</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-15 10:13:21</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>6633</duration_ms>
+<fraud_case>668d2a578d4113107f44ecf1974f73ef</fraud_case>
+<masked_count>0</masked_count>
+<message>7 sentence(s), 0 without a valid evidence tag</message>
+<number>AI0001131</number>
+<prompt_template>case_brief_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>case_brief</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-14 18:16:22</sys_created_on>
+<sys_id>e75976578dc113107f44ecf1974f7332</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-14 18:16:22</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>1851</duration_ms>
+<fraud_case>668d2a578d4113107f44ecf1974f73ef</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001130</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-14 18:14:14</sys_created_on>
+<sys_id>94e8f2178dc113107f44ecf1974f7375</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-14 18:14:14</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2124</duration_ms>
+<fraud_case>668d2a578d4113107f44ecf1974f73ef</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001129</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-14 18:14:07</sys_created_on>
+<sys_id>22d8b2178dc113107f44ecf1974f7349</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-14 18:14:07</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2107</duration_ms>
+<fraud_case>668d2a578d4113107f44ecf1974f73ef</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001128</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-14 18:13:55</sys_created_on>
+<sys_id>37c832178dc113107f44ecf1974f738a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-14 18:13:55</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2177</duration_ms>
+<fraud_case>668d2a578d4113107f44ecf1974f73ef</fraud_case>
+<masked_count>1</masked_count>
+<message/>
+<number>AI0001127</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-14 18:13:39</sys_created_on>
+<sys_id>ffb8bed38dc113107f44ecf1974f737d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-14 18:13:39</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>3515</duration_ms>
+<fraud_case>668d2a578d4113107f44ecf1974f73ef</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001126</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-14 18:13:25</sys_created_on>
+<sys_id>d8b83ed38dc113107f44ecf1974f7312</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-14 18:13:25</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>8064</duration_ms>
+<fraud_case>668d2a578d4113107f44ecf1974f73ef</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001125</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>d38a1d3a857c13107f448282eb41ac35</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-14 17:24:50</sys_created_on>
+<sys_id>2c9d6e1b8d4113107f44ecf1974f73f2</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.reporter</sys_updated_by>
+<sys_updated_on>2026-12-14 17:24:50</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2354</duration_ms>
+<fraud_case>a20685df314113107f44bb9e4e7f7bfd</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001124</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>d38a1d3a857c13107f448282eb41ac35</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-14 09:52:33</sys_created_on>
+<sys_id>970689df314113107f44bb9e4e7f7b7f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.reporter</sys_updated_by>
+<sys_updated_on>2026-12-14 09:52:33</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2217</duration_ms>
+<fraud_case>6635015f314113107f44bb9e4e7f7b03</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001123</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>d38a1d3a857c13107f448282eb41ac35</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-14 09:48:59</sys_created_on>
+<sys_id>cb35c15f314113107f44bb9e4e7f7b0d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.reporter</sys_updated_by>
+<sys_updated_on>2026-12-14 09:48:59</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2494</duration_ms>
+<fraud_case>49f4811f314113107f44bb9e4e7f7b8f</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001122</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>d38a1d3a857c13107f448282eb41ac35</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-14 09:47:48</sys_created_on>
+<sys_id>71f4091f314113107f44bb9e4e7f7bc0</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.reporter</sys_updated_by>
+<sys_updated_on>2026-12-14 09:47:48</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>9152</duration_ms>
+<fraud_case>0eed345f310113107f44bb9e4e7f7b24</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001121</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>d38a1d3a857c13107f448282eb41ac35</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-14 09:17:08</sys_created_on>
+<sys_id>24fd3c5f310113107f44bb9e4e7f7b41</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.reporter</sys_updated_by>
+<sys_updated_on>2026-12-14 09:17:08</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2634</duration_ms>
+<fraud_case>4ba6b9cb10c513107f44055e6f939134</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001120</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-13 18:46:32</sys_created_on>
+<sys_id>7ba67dcb10c513107f44055e6f939127</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-13 18:46:32</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>3458</duration_ms>
+<fraud_case>aff5a507104513107f44055e6f9391b2</fraud_case>
+<masked_count>0</masked_count>
+<message>8 sentence(s), 0 without a valid evidence tag</message>
+<number>AI0001119</number>
+<prompt_template>case_brief_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>case_brief</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-13 18:42:16</sys_created_on>
+<sys_id>8db5b94b10c513107f44055e6f939145</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-13 18:42:16</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>1749</duration_ms>
+<fraud_case>aff5a507104513107f44055e6f9391b2</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001118</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-13 18:40:19</sys_created_on>
+<sys_id>2845750b10c513107f44055e6f9391ac</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-13 18:40:19</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>1741</duration_ms>
+<fraud_case>aff5a507104513107f44055e6f9391b2</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001117</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-13 18:40:11</sys_created_on>
+<sys_id>aa35350b10c513107f44055e6f9391bb</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-13 18:40:11</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>1942</duration_ms>
+<fraud_case>aff5a507104513107f44055e6f9391b2</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001116</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-13 18:40:03</sys_created_on>
+<sys_id>fc35f10b10c513107f44055e6f9391fb</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-13 18:40:03</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>1784</duration_ms>
+<fraud_case>aff5a507104513107f44055e6f9391b2</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001115</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-13 18:39:54</sys_created_on>
+<sys_id>ae25b10b10c513107f44055e6f93915c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-13 18:39:54</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>1774</duration_ms>
+<fraud_case>aff5a507104513107f44055e6f9391b2</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001114</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-13 18:39:40</sys_created_on>
+<sys_id>0315310b10c513107f44055e6f93916c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-13 18:39:40</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2176</duration_ms>
+<fraud_case>aff5a507104513107f44055e6f9391b2</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001113</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-13 18:39:26</sys_created_on>
+<sys_id>7705fdc710c513107f44055e6f93910d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-13 18:39:26</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2497</duration_ms>
+<fraud_case>aff5a507104513107f44055e6f9391b2</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001112</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>d38a1d3a857c13107f448282eb41ac35</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-13 17:33:41</sys_created_on>
+<sys_id>2006e507104513107f44055e6f93915d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.reporter</sys_updated_by>
+<sys_updated_on>2026-12-13 17:33:41</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2281</duration_ms>
+<fraud_case>e204258f100513107f44055e6f9391ad</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001111</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>d38a1d3a857c13107f448282eb41ac35</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-13 17:25:08</sys_created_on>
+<sys_id>db04e58f100513107f44055e6f9391f5</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.reporter</sys_updated_by>
+<sys_updated_on>2026-12-13 17:25:08</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2821</duration_ms>
+<fraud_case>8172698b100513107f44055e6f9391f1</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001110</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-13 17:18:13</sys_created_on>
+<sys_id>f572e98b100513107f44055e6f93914c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-13 17:18:13</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2003</duration_ms>
+<fraud_case>bc4e1d03100513107f44055e6f939185</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001109</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>d38a1d3a857c13107f448282eb41ac35</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-13 16:59:53</sys_created_on>
+<sys_id>1d4edd03100513107f44055e6f939110</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.reporter</sys_updated_by>
+<sys_updated_on>2026-12-13 16:59:53</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2001</duration_ms>
+<fraud_case>7fee054f104113107f44055e6f939196</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001108</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-13 16:29:21</sys_created_on>
+<sys_id>ca47ddcf108113107f44055e6f939115</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-13 16:29:21</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>1770</duration_ms>
+<fraud_case>7fee054f104113107f44055e6f939196</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001107</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-13 16:28:55</sys_created_on>
+<sys_id>3b27d9cf108113107f44055e6f939196</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-13 16:28:55</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>1764</duration_ms>
+<fraud_case>7fee054f104113107f44055e6f939196</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001106</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-13 16:25:53</sys_created_on>
+<sys_id>2376918f108113107f44055e6f9391d4</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-13 16:25:53</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2291</duration_ms>
+<fraud_case>7fee054f104113107f44055e6f939196</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001105</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-13 16:25:34</sys_created_on>
+<sys_id>b266118f108113107f44055e6f939196</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-13 16:25:34</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>4129</duration_ms>
+<fraud_case>7fee054f104113107f44055e6f939196</fraud_case>
+<masked_count>0</masked_count>
+<message>5 sentence(s), 0 without a valid evidence tag</message>
+<number>AI0001104</number>
+<prompt_template>case_brief_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>case_brief</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-13 16:00:27</sys_created_on>
+<sys_id>7aa09183108113107f44055e6f9391ae</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-13 16:00:27</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2917</duration_ms>
+<fraud_case>7fee054f104113107f44055e6f939196</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001103</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-13 15:56:33</sys_created_on>
+<sys_id>edcf8103108113107f44055e6f939108</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-13 15:56:33</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2382</duration_ms>
+<fraud_case>7fee054f104113107f44055e6f939196</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001102</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-13 15:56:32</sys_created_on>
+<sys_id>a9cf4103108113107f44055e6f9391fa</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-13 15:56:32</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>6251</duration_ms>
+<fraud_case>7fee054f104113107f44055e6f939196</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001101</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>d38a1d3a857c13107f448282eb41ac35</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-13 15:53:01</sys_created_on>
+<sys_id>f5fec94f104113107f44055e6f9391b6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.reporter</sys_updated_by>
+<sys_updated_on>2026-12-13 15:53:01</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2291</duration_ms>
+<fraud_case>5194073a744113107f447eb033cf8c07</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001100</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>d38a1d3a857c13107f448282eb41ac35</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-13 05:48:27</sys_created_on>
+<sys_id>bd948b3a744113107f447eb033cf8cac</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.reporter</sys_updated_by>
+<sys_updated_on>2026-12-13 05:48:27</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>6933</duration_ms>
+<fraud_case>b23f323e740113107f447eb033cf8c09</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001099</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>d38a1d3a857c13107f448282eb41ac35</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-13 05:25:10</sys_created_on>
+<sys_id>f44fb23e740113107f447eb033cf8c14</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.reporter</sys_updated_by>
+<sys_updated_on>2026-12-13 05:25:10</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>3096</duration_ms>
+<fraud_case>da0ccfea144d13107f443b2c52e23c81</fraud_case>
+<masked_count>0</masked_count>
+<message>7 sentence(s), 0 without a valid evidence tag</message>
+<number>AI0001098</number>
+<prompt_template>case_brief_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>case_brief</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:28:13</sys_created_on>
+<sys_id>376d44f614c553107f443b2c52e23c8f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:28:13</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>4383</duration_ms>
+<fraud_case>da0ccfea144d13107f443b2c52e23c81</fraud_case>
+<masked_count>0</masked_count>
+<message>6 sentence(s), 0 without a valid evidence tag</message>
+<number>AI0001097</number>
+<prompt_template>case_brief_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>case_brief</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-12 16:20:11</sys_created_on>
+<sys_id>d29bc8b214c553107f443b2c52e23c00</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-12 16:20:11</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2183</duration_ms>
+<fraud_case>b6db7722144553107f443b2c52e23c88</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001096</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 15:15:35</sys_created_on>
+<sys_id>33ccf7a2144553107f443b2c52e23c6d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 15:15:35</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2580</duration_ms>
+<fraud_case>b6db7722144553107f443b2c52e23c88</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001095</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 15:15:35</sys_created_on>
+<sys_id>fbccf7a2144553107f443b2c52e23c4a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 15:15:35</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2566</duration_ms>
+<fraud_case>b6db7722144553107f443b2c52e23c88</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001094</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 15:15:34</sys_created_on>
+<sys_id>afccb7a2144553107f443b2c52e23c3e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 15:15:34</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>3075</duration_ms>
+<fraud_case>b6db7722144553107f443b2c52e23c88</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001093</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 15:15:34</sys_created_on>
+<sys_id>27ccb7a2144553107f443b2c52e23cfd</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 15:15:34</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>3143</duration_ms>
+<fraud_case>b6db7722144553107f443b2c52e23c88</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001092</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 15:15:34</sys_created_on>
+<sys_id>efccb7a2144553107f443b2c52e23cc5</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 15:15:34</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2470</duration_ms>
+<fraud_case>b6db7722144553107f443b2c52e23c88</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001091</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>d38a1d3a857c13107f448282eb41ac35</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-12 15:11:50</sys_created_on>
+<sys_id>cdfb3b22144553107f443b2c52e23c76</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.reporter</sys_updated_by>
+<sys_updated_on>2026-12-12 15:11:50</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2294</duration_ms>
+<fraud_case>38143722140553107f443b2c52e23cc0</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001090</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 14:37:28</sys_created_on>
+<sys_id>6d147722140553107f443b2c52e23c9b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 14:37:28</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2500</duration_ms>
+<fraud_case>c42c632214c153107f443b2c52e23cfd</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001089</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 14:02:45</sys_created_on>
+<sys_id>092ce32214c153107f443b2c52e23c06</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 14:02:45</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2721</duration_ms>
+<fraud_case>da0ccfea144d13107f443b2c52e23c81</fraud_case>
+<masked_count>0</masked_count>
+<message>7 sentence(s), 0 without a valid evidence tag</message>
+<number>AI0001088</number>
+<prompt_template>case_brief_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>case_brief</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-12 13:28:16</sys_created_on>
+<sys_id>7f346bee144153107f443b2c52e23cc6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-12 13:28:16</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>3861</duration_ms>
+<fraud_case>da0ccfea144d13107f443b2c52e23c81</fraud_case>
+<masked_count>0</masked_count>
+<message>7 sentence(s), 0 without a valid evidence tag</message>
+<number>AI0001087</number>
+<prompt_template>case_brief_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>case_brief</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-12 13:28:13</sys_created_on>
+<sys_id>4b346bee144153107f443b2c52e23c64</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-12 13:28:13</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2405</duration_ms>
+<fraud_case>da0ccfea144d13107f443b2c52e23c81</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001086</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-12 11:49:41</sys_created_on>
+<sys_id>6fad43e6148d13107f443b2c52e23c10</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-12 11:49:41</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2753</duration_ms>
+<fraud_case>da0ccfea144d13107f443b2c52e23c81</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001085</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>d38a1d3a857c13107f448282eb41ac35</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-12 11:44:09</sys_created_on>
+<sys_id>ba6c4bae144d13107f443b2c52e23c55</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.reporter</sys_updated_by>
+<sys_updated_on>2026-12-12 11:44:09</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2683</duration_ms>
+<fraud_case>e5dbfea614c513107f443b2c52e23cb0</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001084</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-12 11:15:09</sys_created_on>
+<sys_id>0ec50fe214c913107f443b2c52e23c14</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-12 11:15:09</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>13257</duration_ms>
+<fraud_case>e5dbfea614c513107f443b2c52e23cb0</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001083</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>d38a1d3a857c13107f448282eb41ac35</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-12 10:36:43</sys_created_on>
+<sys_id>3efcf2ae14c513107f443b2c52e23c70</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.reporter</sys_updated_by>
+<sys_updated_on>2026-12-12 10:36:43</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2125</duration_ms>
+<fraud_case>03c1631ef14513107f44308c5daff51b</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001082</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>d38a1d3a857c13107f448282eb41ac35</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-11 18:39:30</sys_created_on>
+<sys_id>05e1271ef14513107f44308c5daff536</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.reporter</sys_updated_by>
+<sys_updated_on>2026-12-11 18:39:30</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>3044</duration_ms>
+<fraud_case>7d1cdbdef10513107f44308c5daff50e</fraud_case>
+<masked_count>0</masked_count>
+<message>Narrative: 4 sentence(s), 0 without a valid evidence tag</message>
+<number>AI0001081</number>
+<prompt_template>reg_report_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>regulatory_report</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-11 18:33:38</sys_created_on>
+<sys_id>d780a75af14513107f44308c5daff502</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-11 18:33:38</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>1849</duration_ms>
+<fraud_case>7d1cdbdef10513107f44308c5daff50e</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001080</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-11 18:31:48</sys_created_on>
+<sys_id>18206b1af14513107f44308c5daff591</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-11 18:31:48</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>3106</duration_ms>
+<fraud_case>7d1cdbdef10513107f44308c5daff50e</fraud_case>
+<masked_count>0</masked_count>
+<message>4 sentence(s), 0 without a valid evidence tag</message>
+<number>AI0001079</number>
+<prompt_template>case_brief_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>case_brief</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-11 18:25:28</sys_created_on>
+<sys_id>a7ae5f16f14513107f44308c5daff5b4</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-11 18:25:28</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2400</duration_ms>
+<fraud_case>7d1cdbdef10513107f44308c5daff50e</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001078</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-11 18:24:48</sys_created_on>
+<sys_id>658e5b16f14513107f44308c5daff54e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-11 18:24:48</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>3781</duration_ms>
+<fraud_case>174f2f900d4553107f44f6128aab7ac6</fraud_case>
+<masked_count>1</masked_count>
+<message>Narrative: 6 sentence(s), 0 without a valid evidence tag</message>
+<number>AI0001077</number>
+<prompt_template>reg_report_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>regulatory_report</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-11 18:19:43</sys_created_on>
+<sys_id>975d5792f14513107f44308c5daff598</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-11 18:19:43</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2323</duration_ms>
+<fraud_case>7d1cdbdef10513107f44308c5daff50e</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001076</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-11 18:14:33</sys_created_on>
+<sys_id>eb2c5fdef10513107f44308c5daff5d8</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-11 18:14:33</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2618</duration_ms>
+<fraud_case>5e1b9b5ef10513107f44308c5daff505</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001075</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-11 18:10:16</sys_created_on>
+<sys_id>303b5f5ef10513107f44308c5daff596</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-11 18:10:16</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>3558</duration_ms>
+<fraud_case>174f2f900d4553107f44f6128aab7ac6</fraud_case>
+<masked_count>4</masked_count>
+<message>Narrative: 7 sentence(s), 0 without a valid evidence tag</message>
+<number>AI0001074</number>
+<prompt_template>reg_report_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>regulatory_report</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-11 17:56:33</sys_created_on>
+<sys_id>0c1813d6f10513107f44308c5daff5b8</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-11 17:56:33</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>4648</duration_ms>
+<fraud_case>174f2f900d4553107f44f6128aab7ac6</fraud_case>
+<masked_count>4</masked_count>
+<message>Narrative: 7 sentence(s), 0 without a valid evidence tag</message>
+<number>AI0001073</number>
+<prompt_template>reg_report_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>regulatory_report</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-11 17:53:06</sys_created_on>
+<sys_id>51475b56f10513107f44308c5daff53c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-11 17:53:06</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2446</duration_ms>
+<fraud_case>534343def14113107f44308c5daff52b</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001072</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-11 16:28:15</sys_created_on>
+<sys_id>2ed34712f18113107f44308c5daff512</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-11 16:28:15</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>3597</duration_ms>
+<fraud_case>534343def14113107f44308c5daff52b</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001071</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-11 16:28:15</sys_created_on>
+<sys_id>5ad34712f18113107f44308c5daff5a3</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-11 16:28:15</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2497</duration_ms>
+<fraud_case>534343def14113107f44308c5daff52b</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001070</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-11 16:28:14</sys_created_on>
+<sys_id>5ad34712f18113107f44308c5daff574</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-11 16:28:14</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>3650</duration_ms>
+<fraud_case>534343def14113107f44308c5daff52b</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001069</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-11 16:28:14</sys_created_on>
+<sys_id>ded34712f18113107f44308c5daff57b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-11 16:28:14</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2763</duration_ms>
+<fraud_case>534343def14113107f44308c5daff52b</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001068</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-11 16:28:14</sys_created_on>
+<sys_id>42d34712f18113107f44308c5daff543</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-11 16:28:14</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>3039</duration_ms>
+<fraud_case>534343def14113107f44308c5daff52b</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001067</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-11 16:28:13</sys_created_on>
+<sys_id>ced34712f18113107f44308c5daff54a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-11 16:28:13</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>7349</duration_ms>
+<fraud_case>534343def14113107f44308c5daff52b</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001066</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>d38a1d3a857c13107f448282eb41ac35</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-11 16:26:20</sys_created_on>
+<sys_id>ae6347def14113107f44308c5daff511</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.reporter</sys_updated_by>
+<sys_updated_on>2026-12-11 16:26:20</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>3797</duration_ms>
+<fraud_case>b021f26da84513107f4466951a39027f</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001065</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>d38a1d3a857c13107f448282eb41ac35</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-09 07:11:43</sys_created_on>
+<sys_id>6e413a6da84513107f4466951a3902bd</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.reporter</sys_updated_by>
+<sys_updated_on>2026-12-09 07:11:43</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>10704</duration_ms>
+<fraud_case>2ae9e364b48913107f44f976e20fb4e7</fraud_case>
+<masked_count>1</masked_count>
+<message>Narrative: 8 sentence(s), 0 without a valid evidence tag</message>
+<number>AI0001064</number>
+<prompt_template>reg_report_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>regulatory_report</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-09 03:58:30</sys_created_on>
+<sys_id>20150229a80113107f4466951a3902b8</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-09 03:58:30</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2845</duration_ms>
+<fraud_case>eb43d79bf87413107f44828bec429c73</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001063</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 17:04:40</sys_created_on>
+<sys_id>766f2bd5c04153107f4474980180184a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 17:04:40</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>3418</duration_ms>
+<fraud_case>eb43d79bf87413107f44828bec429c73</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001062</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 17:04:39</sys_created_on>
+<sys_id>a66f2bd5c04153107f44749801801830</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 17:04:39</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2141</duration_ms>
+<fraud_case>eb43d79bf87413107f44828bec429c73</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001061</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 17:04:39</sys_created_on>
+<sys_id>6a6f2bd5c04153107f44749801801862</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 17:04:39</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2712</duration_ms>
+<fraud_case>eb43d79bf87413107f44828bec429c73</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001060</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 17:04:39</sys_created_on>
+<sys_id>e66fe7d5c04153107f447498018018b7</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 17:04:39</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>3142</duration_ms>
+<fraud_case>eb43d79bf87413107f44828bec429c73</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001059</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 17:04:39</sys_created_on>
+<sys_id>e26f2bd5c04153107f4474980180183a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 17:04:39</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>3135</duration_ms>
+<fraud_case>eb43d79bf87413107f44828bec429c73</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001058</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 17:04:39</sys_created_on>
+<sys_id>2e6f2bd5c04153107f44749801801822</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 17:04:39</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2039</duration_ms>
+<fraud_case>eb43d79bf87413107f44828bec429c73</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001057</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 17:01:37</sys_created_on>
+<sys_id>42be2395c04153107f447498018018dd</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 17:01:37</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>3990</duration_ms>
+<fraud_case>f65dd791c0cd13107f44749801801871</fraud_case>
+<masked_count>2</masked_count>
+<message>Narrative: 7 sentence(s), 0 without a valid evidence tag</message>
+<number>AI0001056</number>
+<prompt_template>reg_report_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>regulatory_report</purpose>
+<requested_by>1904e5ba85bc13107f448282eb41ac19</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.compliance</sys_created_by>
+<sys_created_on>2026-12-08 16:07:20</sys_created_on>
+<sys_id>3e42e75dc0cd13107f447498018018e6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.compliance</sys_updated_by>
+<sys_updated_on>2026-12-08 16:07:20</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2218</duration_ms>
+<fraud_case>f65dd791c0cd13107f44749801801871</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001055</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-08 16:04:17</sys_created_on>
+<sys_id>1e91afd9c0cd13107f44749801801839</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-08 16:04:17</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>3397</duration_ms>
+<fraud_case>f65dd791c0cd13107f44749801801871</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001054</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-08 16:04:17</sys_created_on>
+<sys_id>92916fd9c0cd13107f447498018018b3</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-08 16:04:17</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2221</duration_ms>
+<fraud_case>f65dd791c0cd13107f44749801801871</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001053</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-08 16:04:17</sys_created_on>
+<sys_id>1691afd9c0cd13107f44749801801850</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-08 16:04:17</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2936</duration_ms>
+<fraud_case>f65dd791c0cd13107f44749801801871</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001052</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-08 16:04:17</sys_created_on>
+<sys_id>9a91afd9c0cd13107f4474980180183c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-08 16:04:17</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2377</duration_ms>
+<fraud_case>f65dd791c0cd13107f44749801801871</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001051</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-08 16:04:17</sys_created_on>
+<sys_id>0691afd9c0cd13107f44749801801824</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-08 16:04:17</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>13</duration_ms>
+<fraud_case>f65dd791c0cd13107f44749801801871</fraud_case>
+<masked_count>2</masked_count>
+<message>AI switched off. 6 sentence(s), 4 without a valid evidence tag</message>
+<number>AI0001050</number>
+<prompt_template>case_brief_v1</prompt_template>
+<provider/>
+<purpose>case_brief</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>fallback_used</result_status>
+<source>fallback</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 16:00:23</sys_created_on>
+<sys_id>cdb06319c0cd13107f44749801801829</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 16:00:23</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>3210</duration_ms>
+<fraud_case>f65dd791c0cd13107f44749801801871</fraud_case>
+<masked_count>2</masked_count>
+<message>6 sentence(s), 0 without a valid evidence tag</message>
+<number>AI0001049</number>
+<prompt_template>case_brief_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>case_brief</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-08 15:52:14</sys_created_on>
+<sys_id>29de5f55c0cd13107f447498018018a7</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-08 15:52:14</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2034</duration_ms>
+<fraud_case>f65dd791c0cd13107f44749801801871</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001048</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-08 15:50:46</sys_created_on>
+<sys_id>0c8e9355c0cd13107f44749801801816</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-08 15:50:46</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>3218</duration_ms>
+<fraud_case>f65dd791c0cd13107f44749801801871</fraud_case>
+<masked_count>2</masked_count>
+<message/>
+<number>AI0001047</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>d38a1d3a857c13107f448282eb41ac35</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-08 15:46:27</sys_created_on>
+<sys_id>c98d5f91c0cd13107f44749801801869</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.reporter</sys_updated_by>
+<sys_updated_on>2026-12-08 15:46:27</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>7106</duration_ms>
+<fraud_case>7feea60708f053107f44bf5ada87c34f</fraud_case>
+<masked_count>0</masked_count>
+<message>5 sentence(s), 0 without a valid evidence tag</message>
+<number>AI0001046</number>
+<prompt_template>case_brief_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>case_brief</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 15:03:23</sys_created_on>
+<sys_id>46a35fddc04d13107f447498018018ee</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 15:03:23</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>4720</duration_ms>
+<fraud_case>2ae9e364b48913107f44f976e20fb4e7</fraud_case>
+<masked_count>1</masked_count>
+<message>7 sentence(s), 0 without a valid evidence tag</message>
+<number>AI0001045</number>
+<prompt_template>case_brief_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>case_brief</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 13:05:25</sys_created_on>
+<sys_id>2e75687cb40953107f44f976e20fb4c2</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 13:05:25</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>4849</duration_ms>
+<fraud_case>2ae9e364b48913107f44f976e20fb4e7</fraud_case>
+<masked_count>1</masked_count>
+<message>8 sentence(s), 0 without a valid evidence tag</message>
+<number>AI0001044</number>
+<prompt_template>case_brief_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>case_brief</purpose>
+<requested_by>6ce269f685bc13107f448282eb41ac0f</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-06 08:55:11</sys_created_on>
+<sys_id>893ca3e8b48913107f44f976e20fb477</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-06 08:55:11</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2542</duration_ms>
+<fraud_case>2ae9e364b48913107f44f976e20fb4e7</fraud_case>
+<masked_count>1</masked_count>
+<message/>
+<number>AI0001043</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>d38a1d3a857c13107f448282eb41ac35</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-06 08:45:49</sys_created_on>
+<sys_id>001aeb64b48913107f44f976e20fb457</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.reporter</sys_updated_by>
+<sys_updated_on>2026-12-06 08:45:49</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>4125</duration_ms>
+<fraud_case>082165f3d9f053107f4420aeb7aaa9ca</fraud_case>
+<masked_count>0</masked_count>
+<message>Narrative: 6 sentence(s), 0 without a valid evidence tag</message>
+<number>AI0001042</number>
+<prompt_template>reg_report_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>regulatory_report</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 08:05:10</sys_created_on>
+<sys_id>64c063e0b40913107f44f976e20fb418</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 08:05:10</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2081</duration_ms>
+<fraud_case>e75bb2cf083453107f44bf5ada87c33d</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001041</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 07:20:20</sys_created_on>
+<sys_id>23769fa4b44513107f44f976e20fb484</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 07:20:20</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>23</duration_ms>
+<fraud_case>0377fdb7d9b453107f4420aeb7aaa91d</fraud_case>
+<masked_count>0</masked_count>
+<message>No description or evidence to cite. Template sections only</message>
+<number>AI0001040</number>
+<prompt_template>reg_report_v1</prompt_template>
+<provider/>
+<purpose>regulatory_report</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>fallback_used</result_status>
+<source>fallback</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 07:19:14</sys_created_on>
+<sys_id>3b369f64b44513107f44f976e20fb46d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 07:19:14</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>45</duration_ms>
+<fraud_case>0377fdb7d9b453107f4420aeb7aaa91d</fraud_case>
+<masked_count>0</masked_count>
+<message>No description or evidence to cite. Template sections only</message>
+<number>AI0001039</number>
+<prompt_template>reg_report_v1</prompt_template>
+<provider/>
+<purpose>regulatory_report</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>fallback_used</result_status>
+<source>fallback</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 07:15:42</sys_created_on>
+<sys_id>b76553e0b44513107f44f976e20fb40e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 07:15:42</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2440</duration_ms>
+<fraud_case>d2378f2cb48113107f44f976e20fb4b9</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001038</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>d38a1d3a857c13107f448282eb41ac35</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-06 06:15:52</sys_created_on>
+<sys_id>53b747acb48113107f44f976e20fb4f8</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.reporter</sys_updated_by>
+<sys_updated_on>2026-12-06 06:15:52</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2817</duration_ms>
+<fraud_case>9b43d79bf87413107f44828bec429c6e</fraud_case>
+<masked_count>0</masked_count>
+<message>5 sentence(s), 0 without a valid evidence tag</message>
+<number>AI0001037</number>
+<prompt_template>case_brief_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>case_brief</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 05:59:44</sys_created_on>
+<sys_id>cf04c3a4b48113107f44f976e20fb414</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 05:59:44</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>3269</duration_ms>
+<fraud_case>9b43d79bf87413107f44828bec429c6e</fraud_case>
+<masked_count>0</masked_count>
+<message>Narrative: 5 sentence(s), 0 without a valid evidence tag</message>
+<number>AI0001036</number>
+<prompt_template>reg_report_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>regulatory_report</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 05:21:47</sys_created_on>
+<sys_id>875b36e0b44113107f44f976e20fb44e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 05:21:47</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2511</duration_ms>
+<fraud_case>9b43d79bf87413107f44828bec429c6e</fraud_case>
+<masked_count>0</masked_count>
+<message>6 sentence(s), 0 without a valid evidence tag</message>
+<number>AI0001035</number>
+<prompt_template>case_brief_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>case_brief</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 05:13:18</sys_created_on>
+<sys_id>f269faacb40113107f44f976e20fb4c2</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 05:13:18</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>3732</duration_ms>
+<fraud_case>9b43d79bf87413107f44828bec429c6e</fraud_case>
+<masked_count>0</masked_count>
+<message>6 sentence(s), 0 without a valid evidence tag</message>
+<number>AI0001034</number>
+<prompt_template>case_brief_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>case_brief</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 05:13:05</sys_created_on>
+<sys_id>6759baacb40113107f44f976e20fb47d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 05:13:05</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>3661</duration_ms>
+<fraud_case>9b43d79bf87413107f44828bec429c6e</fraud_case>
+<masked_count>0</masked_count>
+<message>1 sentence(s), 0 without a valid evidence tag</message>
+<number>AI0001033</number>
+<prompt_template>case_brief_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>case_brief</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 05:10:25</sys_created_on>
+<sys_id>2cc8b66cb40113107f44f976e20fb4f6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 05:10:25</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2037</duration_ms>
+<fraud_case>9b43d79bf87413107f44828bec429c6e</fraud_case>
+<masked_count>0</masked_count>
+<message>1 sentence(s), 1 without a valid evidence tag</message>
+<number>AI0001032</number>
+<prompt_template>case_brief_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>case_brief</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 05:04:28</sys_created_on>
+<sys_id>d1673aa8b40113107f44f976e20fb404</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 05:04:28</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>6515</duration_ms>
+<fraud_case>9b43d79bf87413107f44828bec429c6e</fraud_case>
+<masked_count>0</masked_count>
+<message>1 sentence(s), 1 without a valid evidence tag</message>
+<number>AI0001031</number>
+<prompt_template>case_brief_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>case_brief</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 05:00:01</sys_created_on>
+<sys_id>5c6672e4b40113107f44f976e20fb4b9</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 05:00:01</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2283</duration_ms>
+<fraud_case>df77bb900d8553107f44f6128aab7a8c</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001030</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 15:06:57</sys_created_on>
+<sys_id>01b7b3d00d8553107f44f6128aab7a49</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 15:06:57</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>8386</duration_ms>
+<fraud_case>174f2f900d4553107f44f6128aab7ac6</fraud_case>
+<masked_count>4</masked_count>
+<message/>
+<number>AI0001029</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 14:31:15</sys_created_on>
+<sys_id>468f67d00d4553107f44f6128aab7aa0</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 14:31:15</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2739</duration_ms>
+<fraud_case>9b43d79bf87413107f44828bec429c6e</fraud_case>
+<masked_count>0</masked_count>
+<message>1 sentence(s), 1 without a valid evidence tag</message>
+<number>AI0001028</number>
+<prompt_template>case_brief_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>case_brief</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-04 15:07:46</sys_created_on>
+<sys_id>1b4eea80058153107f446fcf72ae1e66</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-04 15:07:46</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>53</duration_ms>
+<fraud_case>9b43d79bf87413107f44828bec429c6e</fraud_case>
+<masked_count>0</masked_count>
+<message>AI error: No response. 1 sentence(s), 0 without a valid evidence tag</message>
+<number>AI0001027</number>
+<prompt_template>case_brief_v1</prompt_template>
+<provider/>
+<purpose>case_brief</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>fallback_used</result_status>
+<source>fallback</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-04 13:15:12</sys_created_on>
+<sys_id>6e841e0c058d13107f446fcf72ae1edb</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-04 13:15:12</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>7391</duration_ms>
+<fraud_case>5f79cdc0058113107f446fcf72ae1ee8</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001026</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>d38a1d3a857c13107f448282eb41ac35</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-04 07:48:23</sys_created_on>
+<sys_id>17b90904058113107f446fcf72ae1e0b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.reporter</sys_updated_by>
+<sys_updated_on>2026-12-04 07:48:23</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2159</duration_ms>
+<fraud_case>3d022d77d9f053107f4420aeb7aaa9f7</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001025</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 14:56:33</sys_created_on>
+<sys_id>912221b7d9f053107f4420aeb7aaa92e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 14:56:33</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2456</duration_ms>
+<fraud_case>182165f3d9f053107f4420aeb7aaa9fe</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001024</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 14:52:24</sys_created_on>
+<sys_id>183169f3d9f053107f4420aeb7aaa9dd</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 14:52:24</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2499</duration_ms>
+<fraud_case>dc21a5f3d9f053107f4420aeb7aaa935</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001023</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 14:52:24</sys_created_on>
+<sys_id>dc3169f3d9f053107f4420aeb7aaa9ce</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 14:52:24</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2279</duration_ms>
+<fraud_case>a821a5f3d9f053107f4420aeb7aaa966</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001022</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 14:52:23</sys_created_on>
+<sys_id>943169f3d9f053107f4420aeb7aaa903</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 14:52:23</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>13348</duration_ms>
+<fraud_case>842165f3d9f053107f4420aeb7aaa99e</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001021</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 14:52:20</sys_created_on>
+<sys_id>272129f3d9f053107f4420aeb7aaa95d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 14:52:20</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>12669</duration_ms>
+<fraud_case>442165f3d9f053107f4420aeb7aaa9d1</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001020</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 14:52:20</sys_created_on>
+<sys_id>ef2129f3d9f053107f4420aeb7aaa968</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 14:52:20</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>11917</duration_ms>
+<fraud_case>802165f3d9f053107f4420aeb7aaa9d8</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001019</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 14:52:20</sys_created_on>
+<sys_id>a32129f3d9f053107f4420aeb7aaa954</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 14:52:20</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>13442</duration_ms>
+<fraud_case>082165f3d9f053107f4420aeb7aaa9ca</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001018</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 14:52:20</sys_created_on>
+<sys_id>a72129f3d9f053107f4420aeb7aaa93d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 14:52:20</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>11235</duration_ms>
+<fraud_case>9821a5f3d9f053107f4420aeb7aaa93b</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001017</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 14:52:20</sys_created_on>
+<sys_id>ef2129f3d9f053107f4420aeb7aaa949</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 14:52:20</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>11764</duration_ms>
+<fraud_case>4c2165f3d9f053107f4420aeb7aaa9f7</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001016</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 14:52:20</sys_created_on>
+<sys_id>ef2129f3d9f053107f4420aeb7aaa973</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 14:52:20</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>14431</duration_ms>
+<fraud_case>fb1165f3d9f053107f4420aeb7aaa996</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001015</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 14:52:20</sys_created_on>
+<sys_id>e72129f3d9f053107f4420aeb7aaa925</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 14:52:20</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2374</duration_ms>
+<fraud_case>4206412ff8f453107f44828bec429c47</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001014</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>d38a1d3a857c13107f448282eb41ac35</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-02 18:15:54</sys_created_on>
+<sys_id>ff26452ff8f453107f44828bec429cfb</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.reporter</sys_updated_by>
+<sys_updated_on>2026-12-02 18:15:54</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>1885</duration_ms>
+<fraud_case>b9c9e64b08b053107f44bf5ada87c3e2</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001013</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 17:53:25</sys_created_on>
+<sys_id>da018d63f8f453107f44828bec429cce</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-02 17:53:25</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2128</duration_ms>
+<fraud_case>21306797f8b813107f44828bec429c2d</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001012</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 16:59:38</sys_created_on>
+<sys_id>66b4b46bf87453107f44828bec429c30</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-02 16:59:38</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2621</duration_ms>
+<fraud_case>21306797f8b813107f44828bec429c2d</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001011</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 16:54:35</sys_created_on>
+<sys_id>6093b0e7f87453107f44828bec429cba</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-02 16:54:35</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2652</duration_ms>
+<fraud_case>b9c9e64b08b053107f44bf5ada87c3e2</fraud_case>
+<masked_count>0</masked_count>
+<message>1 value(s) removed: not found in the report</message>
+<number>AI0001010</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 15:56:39</sys_created_on>
+<sys_id>ff466c6bf8f053107f44828bec429c8d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-02 15:56:39</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2462</duration_ms>
+<fraud_case>b1e13f57f87c13107f44828bec429c0c</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001009</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>d38a1d3a857c13107f448282eb41ac35</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-02 12:09:12</sys_created_on>
+<sys_id>0842f797f87c13107f44828bec429c3b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.reporter</sys_updated_by>
+<sys_updated_on>2026-12-02 12:09:12</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2378</duration_ms>
+<fraud_case>c89323d7f8f813107f44828bec429c2b</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001008</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>d38a1d3a857c13107f448282eb41ac35</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-02 11:07:28</sys_created_on>
+<sys_id>7b14a31bf8f813107f44828bec429c94</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.reporter</sys_updated_by>
+<sys_updated_on>2026-12-02 11:07:28</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2565</duration_ms>
+<fraud_case>8480631bf8b813107f44828bec429c8b</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001007</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 10:52:15</sys_created_on>
+<sys_id>78a0235bf8b813107f44828bec429c14</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-02 10:52:15</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>8495</duration_ms>
+<fraud_case>21306797f8b813107f44828bec429c2d</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001006</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 10:51:33</sys_created_on>
+<sys_id>6a70efd7f8b813107f44828bec429cb5</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-02 10:51:33</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>4</duration_ms>
+<fraud_case/>
+<masked_count>0</masked_count>
+<message>Case not found or no access</message>
+<number>AI0001005</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider/>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>denied</result_status>
+<source>none</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 15:18:30</sys_created_on>
+<sys_id>4bf31bcf08f453107f44bf5ada87c30b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 15:18:30</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>1</duration_ms>
+<fraud_case/>
+<masked_count>0</masked_count>
+<message>Purpose not allowed</message>
+<number>AI0001004</number>
+<prompt_template/>
+<provider/>
+<purpose>write_a_poem</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>denied</result_status>
+<source>none</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 15:18:30</sys_created_on>
+<sys_id>87f31bcf08f453107f44bf5ada87c30a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 15:18:30</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2211</duration_ms>
+<fraud_case>b9c9e64b08b053107f44bf5ada87c3e2</fraud_case>
+<masked_count>4</masked_count>
+<message/>
+<number>AI0001003</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 15:16:17</sys_created_on>
+<sys_id>e2731bcf08f453107f44bf5ada87c391</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 15:16:17</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>5</duration_ms>
+<fraud_case>b9c9e64b08b053107f44bf5ada87c3e2</fraud_case>
+<masked_count>0</masked_count>
+<message>AI switched off</message>
+<number>AI0001002</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider/>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>fallback_used</result_status>
+<source>fallback</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 15:14:16</sys_created_on>
+<sys_id>99031b8f08f453107f44bf5ada87c3be</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 15:14:16</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+<x_snc_financial_0_ai_audit_log>
+<duration_ms>2399</duration_ms>
+<fraud_case>b9c9e64b08b053107f44bf5ada87c3e2</fraud_case>
+<masked_count>0</masked_count>
+<message/>
+<number>AI0001001</number>
+<prompt_template>entity_extraction_v1</prompt_template>
+<provider>Azure OpenAI</provider>
+<purpose>entity_extraction</purpose>
+<requested_by>6816f79cc0a8016401c5a33be04be441</requested_by>
+<result_status>success</result_status>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 13:03:49</sys_created_on>
+<sys_id>de25fa43083453107f44bf5ada87c335</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 13:03:49</sys_updated_on>
+</x_snc_financial_0_ai_audit_log>
+</xml>

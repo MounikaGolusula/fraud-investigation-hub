@@ -1,0 +1,2397 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xml>
+<x_snc_financial_0_evidence>
+<attachment>d2d3d311c08d13107f4474980180182e</attachment>
+<checklist_item/>
+<collected_on>2026-12-08 15:04:14</collected_on>
+<file_name>sha256-test-modified.txt</file_name>
+<fraud_case>7feea60708f053107f44bf5ada87c34f</fraud_case>
+<integrity_status>mismatch</integrity_status>
+<last_checked>2026-12-18 05:57:12</last_checked>
+<locked>false</locked>
+<sha256>6c7131da145e6c3de5a40c992db30156dca1dc3482929dc3b06b3cb199b4844c</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 09:45:43</sys_created_on>
+<sys_id>da61df57f87413107f44828bec429c59</sys_id>
+<sys_mod_count>19</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:12</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>9672b6dc0d8513107f44f6128aab7aca</attachment>
+<checklist_item>1cb19b97f87413107f44828bec429c82</checklist_item>
+<collected_on>2026-12-05 10:04:31</collected_on>
+<file_name>sms_phishing_message.txt</file_name>
+<fraud_case>082165f3d9f053107f4420aeb7aaa9ca</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:12</last_checked>
+<locked>false</locked>
+<sha256>36ae7f10744503e3b9f5d19918618b34efbae3e2ef95f2a3c6364a4c12674b73</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:31</sys_created_on>
+<sys_id>3672f6dc0d8513107f44f6128aab7ab9</sys_id>
+<sys_mod_count>15</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:12</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>1b723adc0d8513107f44f6128aab7abe</attachment>
+<checklist_item>adb1db97f87413107f44828bec429c10</checklist_item>
+<collected_on>2026-12-05 10:04:38</collected_on>
+<file_name>device_ip_details.csv</file_name>
+<fraud_case>182165f3d9f053107f4420aeb7aaa9fe</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:12</last_checked>
+<locked>false</locked>
+<sha256>ba22db2a53280eb8e2696bfdb6a56cadebbf95e2fb706a0421f2f5f965f9bc49</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:38</sys_created_on>
+<sys_id>e882fadc0d8513107f44f6128aab7a1c</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:12</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>27727adc0d8513107f44f6128aab7a0e</attachment>
+<checklist_item>c1b1db97f87413107f44828bec429c0b</checklist_item>
+<collected_on>2026-12-05 10:04:39</collected_on>
+<file_name>upi_transaction_record.csv</file_name>
+<fraud_case>9821a5f3d9f053107f4420aeb7aaa93b</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:12</last_checked>
+<locked>false</locked>
+<sha256>98e0b68aeb4db1253d3aa98f347499569484b9723e272faa3ab3b6c6b5458483</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:39</sys_created_on>
+<sys_id>3882fadc0d8513107f44f6128aab7a70</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:12</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>2a72f6dc0d8513107f44f6128aab7a60</attachment>
+<checklist_item>7cb1db97f87413107f44828bec429c07</checklist_item>
+<collected_on>2026-12-05 10:04:34</collected_on>
+<file_name>device_ip_details.csv</file_name>
+<fraud_case>442165f3d9f053107f4420aeb7aaa9d1</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:13</last_checked>
+<locked>false</locked>
+<sha256>2e6c055b5c2da428a8c56776fbc1470095df0e6c6b0fa8e8102127ebb993480a</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:34</sys_created_on>
+<sys_id>6b723adc0d8513107f44f6128aab7a53</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:13</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>93723adc0d8513107f44f6128aab7aa2</attachment>
+<checklist_item>e5b1db97f87413107f44828bec429c0f</checklist_item>
+<collected_on>2026-12-05 10:04:37</collected_on>
+<file_name>beneficiary_account_details.txt</file_name>
+<fraud_case>182165f3d9f053107f4420aeb7aaa9fe</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:13</last_checked>
+<locked>false</locked>
+<sha256>eaa5eb4b590804ba1d97e2a9f45ace46a9dd11fcfe03502556ecb113f5dbbefb</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:37</sys_created_on>
+<sys_id>5c82badc0d8513107f44f6128aab7a61</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:13</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>d7723adc0d8513107f44f6128aab7a88</attachment>
+<checklist_item>e5b1db97f87413107f44828bec429c0f</checklist_item>
+<collected_on>2026-12-05 10:04:38</collected_on>
+<file_name>beneficiary_account_details.txt</file_name>
+<fraud_case>182165f3d9f053107f4420aeb7aaa9fe</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:13</last_checked>
+<locked>false</locked>
+<sha256>eaa5eb4b590804ba1d97e2a9f45ace46a9dd11fcfe03502556ecb113f5dbbefb</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:38</sys_created_on>
+<sys_id>a482fadc0d8513107f44f6128aab7a16</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:13</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>fe72f6dc0d8513107f44f6128aab7ade</attachment>
+<checklist_item>74b1db97f87413107f44828bec429c09</checklist_item>
+<collected_on>2026-12-05 10:04:35</collected_on>
+<file_name>reporter_statement.txt</file_name>
+<fraud_case>4c2165f3d9f053107f4420aeb7aaa9f7</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:15</last_checked>
+<locked>false</locked>
+<sha256>fada7095711e845cdc6022d55839d1a43ae8ceccf14bf5624dff6ff0f2029b8d</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:35</sys_created_on>
+<sys_id>37727adc0d8513107f44f6128aab7a64</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:15</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>3a72f6dc0d8513107f44f6128aab7a77</attachment>
+<checklist_item>7cb1db97f87413107f44828bec429c07</checklist_item>
+<collected_on>2026-12-05 10:04:36</collected_on>
+<file_name>device_ip_details.csv</file_name>
+<fraud_case>802165f3d9f053107f4420aeb7aaa9d8</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:13</last_checked>
+<locked>false</locked>
+<sha256>04fb12852e2b5533f728e0ff3d3a0edbb48e43acafcef3c7efb5a68b00da20d9</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:36</sys_created_on>
+<sys_id>cc827adc0d8513107f44f6128aab7ab2</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:13</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>c7723adc0d8513107f44f6128aab7a41</attachment>
+<checklist_item>91b1db97f87413107f44828bec429c0e</checklist_item>
+<collected_on>2026-12-05 10:04:37</collected_on>
+<file_name>login_logs.csv</file_name>
+<fraud_case>4c2165f3d9f053107f4420aeb7aaa9f7</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:14</last_checked>
+<locked>false</locked>
+<sha256>f7f86de5cdb458cf8ce52047bc791d07dc36bf2494f075f2dc84c6823eaf122b</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:37</sys_created_on>
+<sys_id>d082badc0d8513107f44f6128aab7a43</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:14</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>e272b6dc0d8513107f44f6128aab7afa</attachment>
+<checklist_item>d4b19b97f87413107f44828bec429c85</checklist_item>
+<collected_on>2026-12-05 10:04:34</collected_on>
+<file_name>reporter_statement.txt</file_name>
+<fraud_case>442165f3d9f053107f4420aeb7aaa9d1</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:14</last_checked>
+<locked>false</locked>
+<sha256>f6c3978060fd7224ff795da182ad5e91672f6c0aa79e6c7eedb3d4be7f174926</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:34</sys_created_on>
+<sys_id>e3723adc0d8513107f44f6128aab7a3a</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:14</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>be72f6dc0d8513107f44f6128aab7a6f</attachment>
+<checklist_item>e4b19b97f87413107f44828bec429c88</checklist_item>
+<collected_on>2026-12-05 10:04:35</collected_on>
+<file_name>login_logs.csv</file_name>
+<fraud_case>802165f3d9f053107f4420aeb7aaa9d8</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:15</last_checked>
+<locked>false</locked>
+<sha256>b9757bcbed09691ebfc965a0fe80bea37089257a3ea37e43f0eec7d751a8235b</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:35</sys_created_on>
+<sys_id>7f727adc0d8513107f44f6128aab7a1b</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:15</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>fa72f6dc0d8513107f44f6128aab7a73</attachment>
+<checklist_item>64b1db97f87413107f44828bec429c06</checklist_item>
+<collected_on>2026-12-05 10:04:35</collected_on>
+<file_name>phishing_link_sender_details.txt</file_name>
+<fraud_case>802165f3d9f053107f4420aeb7aaa9d8</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:15</last_checked>
+<locked>false</locked>
+<sha256>3510cd140137f18e8c8f0c340fee62e5d8b4ca1ae495436bb1e36d4905ff62c6</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:35</sys_created_on>
+<sys_id>7b727adc0d8513107f44f6128aab7aac</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:15</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>63727adc0d8513107f44f6128aab7a58</attachment>
+<checklist_item>adb1db97f87413107f44828bec429c10</checklist_item>
+<collected_on>2026-12-05 10:04:38</collected_on>
+<file_name>device_ip_details.csv</file_name>
+<fraud_case>9821a5f3d9f053107f4420aeb7aaa93b</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:17</last_checked>
+<locked>false</locked>
+<sha256>61f499ef727c347ff56405bd198baa90b3d8ab56a966b6ce4774a88d198ac6df</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:38</sys_created_on>
+<sys_id>6482fadc0d8513107f44f6128aab7a5d</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:17</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>af727adc0d8513107f44f6128aab7a26</attachment>
+<checklist_item>74b1db97f87413107f44828bec429c09</checklist_item>
+<collected_on>2026-12-05 10:04:38</collected_on>
+<file_name>reporter_statement.txt</file_name>
+<fraud_case>a821a5f3d9f053107f4420aeb7aaa966</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:16</last_checked>
+<locked>false</locked>
+<sha256>818a0d1fe9913f4759d81c1e13a9217725f8e5cf0c4d8596fd1b4d1daa7d5e05</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:38</sys_created_on>
+<sys_id>6c82fadc0d8513107f44f6128aab7a64</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:16</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>27727adc0d8513107f44f6128aab7a4d</attachment>
+<checklist_item>d9b1db97f87413107f44828bec429c0c</checklist_item>
+<collected_on>2026-12-05 10:04:39</collected_on>
+<file_name>bank_statement.csv</file_name>
+<fraud_case>a821a5f3d9f053107f4420aeb7aaa966</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:16</last_checked>
+<locked>false</locked>
+<sha256>1918111118c33ea15294db6e92bcec27708ce740eda7c1ae2c3ed8677ffa38b3</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:39</sys_created_on>
+<sys_id>b482fadc0d8513107f44f6128aab7ac4</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:16</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>3e72f6dc0d8513107f44f6128aab7ae2</attachment>
+<checklist_item>c1b1db97f87413107f44828bec429c0b</checklist_item>
+<collected_on>2026-12-05 10:04:36</collected_on>
+<file_name>upi_transaction_record.csv</file_name>
+<fraud_case>4c2165f3d9f053107f4420aeb7aaa9f7</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:16</last_checked>
+<locked>false</locked>
+<sha256>e10b2d8c601333ddb5f1fb402cdd79c63ee7b9f8ce1d3e8084ce647527728474</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:36</sys_created_on>
+<sys_id>08827adc0d8513107f44f6128aab7ad5</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:16</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>87723adc0d8513107f44f6128aab7a9d</attachment>
+<checklist_item>d9b1db97f87413107f44828bec429c0c</checklist_item>
+<collected_on>2026-12-05 10:04:37</collected_on>
+<file_name>bank_statement.csv</file_name>
+<fraud_case>182165f3d9f053107f4420aeb7aaa9fe</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:17</last_checked>
+<locked>false</locked>
+<sha256>98ab4c502cdb6b37a83baa50dd85d797f34360274769842ababf18f15310ad38</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:37</sys_created_on>
+<sys_id>9082badc0d8513107f44f6128aab7a4e</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:17</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>07723adc0d8513107f44f6128aab7a45</attachment>
+<checklist_item>e5b1db97f87413107f44828bec429c0f</checklist_item>
+<collected_on>2026-12-05 10:04:37</collected_on>
+<file_name>beneficiary_account_details.txt</file_name>
+<fraud_case>4c2165f3d9f053107f4420aeb7aaa9f7</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:17</last_checked>
+<locked>false</locked>
+<sha256>66ead5f1463622b2c3e36145af4b2f9013bff1b664d4b08cc80a85e29d1670dc</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:37</sys_created_on>
+<sys_id>9482badc0d8513107f44f6128aab7a52</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:17</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>57723adc0d8513107f44f6128aab7af1</attachment>
+<checklist_item>74b1db97f87413107f44828bec429c09</checklist_item>
+<collected_on>2026-12-05 10:04:37</collected_on>
+<file_name>reporter_statement.txt</file_name>
+<fraud_case>9821a5f3d9f053107f4420aeb7aaa93b</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:17</last_checked>
+<locked>false</locked>
+<sha256>1a8b70214779754b2d763641306a378795e1d2fc48eebad0a8eb0e856014afc7</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:37</sys_created_on>
+<sys_id>9482badc0d8513107f44f6128aab7af8</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:17</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>d3723adc0d8513107f44f6128aab7ab7</attachment>
+<checklist_item>c1b1db97f87413107f44828bec429c0b</checklist_item>
+<collected_on>2026-12-05 10:04:38</collected_on>
+<file_name>upi_transaction_record.csv</file_name>
+<fraud_case>dc21a5f3d9f053107f4420aeb7aaa935</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:17</last_checked>
+<locked>false</locked>
+<sha256>065004e0ab613546f4aa09652b9ef70f99eb7d3c171e1eb719995b2622a6e09c</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:38</sys_created_on>
+<sys_id>2c82badc0d8513107f44f6128aab7afd</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:17</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>43723adc0d8513107f44f6128aab7a49</attachment>
+<checklist_item>adb1db97f87413107f44828bec429c10</checklist_item>
+<collected_on>2026-12-05 10:04:36</collected_on>
+<file_name>device_ip_details.csv</file_name>
+<fraud_case>4c2165f3d9f053107f4420aeb7aaa9f7</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:17</last_checked>
+<locked>false</locked>
+<sha256>3109bf3644af750b63b5d1510246ae9e8ac54f778f3f45144fd49bc01850ee87</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:36</sys_created_on>
+<sys_id>c4827adc0d8513107f44f6128aab7af7</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:17</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>8f723adc0d8513107f44f6128aab7a83</attachment>
+<checklist_item>91b1db97f87413107f44828bec429c0e</checklist_item>
+<collected_on>2026-12-05 10:04:37</collected_on>
+<file_name>login_logs.csv</file_name>
+<fraud_case>182165f3d9f053107f4420aeb7aaa9fe</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:18</last_checked>
+<locked>false</locked>
+<sha256>0406b00ba18f886bc02ea168d9974a246831996a07be48492048e77528501b2e</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:37</sys_created_on>
+<sys_id>90827adc0d8513107f44f6128aab7afe</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:18</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>17723adc0d8513107f44f6128aab7abb</attachment>
+<checklist_item>91b1db97f87413107f44828bec429c0e</checklist_item>
+<collected_on>2026-12-05 10:04:38</collected_on>
+<file_name>login_logs.csv</file_name>
+<fraud_case>dc21a5f3d9f053107f4420aeb7aaa935</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:18</last_checked>
+<locked>false</locked>
+<sha256>f8ba7b0d42107e99899c7e963e1f6d400ede5db4d1530c721afef5ad70de8526</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:38</sys_created_on>
+<sys_id>ac82badc0d8513107f44f6128aab7af0</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:18</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>2b727adc0d8513107f44f6128aab7a12</attachment>
+<checklist_item>91b1db97f87413107f44828bec429c0e</checklist_item>
+<collected_on>2026-11-25 10:08:07</collected_on>
+<file_name>login_logs.csv</file_name>
+<fraud_case>9821a5f3d9f053107f4420aeb7aaa93b</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:18</last_checked>
+<locked>false</locked>
+<sha256>61ba029e32507acac8eea5ed3938a929b5b56691c9f457e8e6489a1deb672cb6</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:39</sys_created_on>
+<sys_id>f882fadc0d8513107f44f6128aab7a79</sys_id>
+<sys_mod_count>15</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:18</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>d672b6dc0d8513107f44f6128aab7a92</attachment>
+<checklist_item>ecb19b97f87413107f44828bec429c86</checklist_item>
+<collected_on>2026-12-05 10:04:31</collected_on>
+<file_name>bank_statement.csv</file_name>
+<fraud_case>842165f3d9f053107f4420aeb7aaa99e</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:18</last_checked>
+<locked>false</locked>
+<sha256>a4a6bc8fce423f60667493b31e6780b01ee89ebb245c80ac8758b240645d9e2a</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:31</sys_created_on>
+<sys_id>8772f6dc0d8513107f44f6128aab7aa6</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:18</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>4b72f6dc0d8513107f44f6128aab7ae6</attachment>
+<checklist_item>d9b1db97f87413107f44828bec429c0c</checklist_item>
+<collected_on>2026-12-05 10:04:36</collected_on>
+<file_name>bank_statement.csv</file_name>
+<fraud_case>4c2165f3d9f053107f4420aeb7aaa9f7</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:18</last_checked>
+<locked>false</locked>
+<sha256>5883b1081a7b93ee0304310d353e247d241c259981764113d42a04440b692f0a</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:36</sys_created_on>
+<sys_id>84827adc0d8513107f44f6128aab7acc</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:18</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>8b723adc0d8513107f44f6128aab7a98</attachment>
+<checklist_item>74b1db97f87413107f44828bec429c09</checklist_item>
+<collected_on>2026-12-05 10:04:37</collected_on>
+<file_name>reporter_statement.txt</file_name>
+<fraud_case>182165f3d9f053107f4420aeb7aaa9fe</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:18</last_checked>
+<locked>false</locked>
+<sha256>53c1e4b261dbe145c09fd17cc25a7b9d3e0788932d9abddcb25b7e923a2c89a4</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:37</sys_created_on>
+<sys_id>9082badc0d8513107f44f6128aab7a66</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:18</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>6b723adc0d8513107f44f6128aab7af5</attachment>
+<checklist_item>d9b1db97f87413107f44828bec429c0c</checklist_item>
+<collected_on>2026-12-05 10:04:38</collected_on>
+<file_name>bank_statement.csv</file_name>
+<fraud_case>9821a5f3d9f053107f4420aeb7aaa93b</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:19</last_checked>
+<locked>false</locked>
+<sha256>0e7d2c0837da73aac47b71e5b53b9c818612aa044c3099a2bb2e298d5c95159b</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:38</sys_created_on>
+<sys_id>2082fadc0d8513107f44f6128aab7a4a</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:19</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>a7727adc0d8513107f44f6128aab7a5c</attachment>
+<checklist_item>c1b1db97f87413107f44828bec429c0b</checklist_item>
+<collected_on>2026-12-05 10:04:39</collected_on>
+<file_name>upi_transaction_record.csv</file_name>
+<fraud_case>a821a5f3d9f053107f4420aeb7aaa966</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:19</last_checked>
+<locked>false</locked>
+<sha256>39e5e4c833b51c3c7db866c5dc1e5f080a75ea0e4cd2cebeaefc460e56e0fc09</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:39</sys_created_on>
+<sys_id>3482fadc0d8513107f44f6128aab7a4e</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:19</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>d272b6dc0d8513107f44f6128aab7ab9</attachment>
+<checklist_item>7cb1db97f87413107f44828bec429c07</checklist_item>
+<collected_on>2026-12-05 10:04:31</collected_on>
+<file_name>device_ip_details.csv</file_name>
+<fraud_case>842165f3d9f053107f4420aeb7aaa99e</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:19</last_checked>
+<locked>false</locked>
+<sha256>8103614c73fb417e0c80a9ad5c9c1bfb26c3b2637573fdeb11a3fa6041d2c52e</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:31</sys_created_on>
+<sys_id>cf72f6dc0d8513107f44f6128aab7abd</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:19</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>9e72b6dc0d8513107f44f6128aab7ad3</attachment>
+<checklist_item>e4b19b97f87413107f44828bec429c88</checklist_item>
+<collected_on>2026-12-05 10:04:31</collected_on>
+<file_name>login_logs.csv</file_name>
+<fraud_case>082165f3d9f053107f4420aeb7aaa9ca</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:19</last_checked>
+<locked>false</locked>
+<sha256>543f069a95d901871365d644133862cfbec3c8e33a6b9746aa5c73f93827e82c</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:31</sys_created_on>
+<sys_id>f672f6dc0d8513107f44f6128aab7a7b</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:19</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>5e72b6dc0d8513107f44f6128aab7a8d</attachment>
+<checklist_item>d4b19b97f87413107f44828bec429c85</checklist_item>
+<collected_on>2026-12-05 10:04:30</collected_on>
+<file_name>reporter_statement.txt</file_name>
+<fraud_case>842165f3d9f053107f4420aeb7aaa99e</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:19</last_checked>
+<locked>false</locked>
+<sha256>68a522aacb01f3ddd3b37c36a0606ca2d469bbd0661aa89e6a11c7484a7d2722</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:30</sys_created_on>
+<sys_id>2272f6dc0d8513107f44f6128aab7a3c</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:19</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>1eafa6540d8513107f44f6128aab7a4c</attachment>
+<checklist_item/>
+<collected_on>2026-12-05 09:52:12</collected_on>
+<file_name>SYN-001_E02.txt</file_name>
+<fraud_case>fb1165f3d9f053107f4420aeb7aaa996</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:21</last_checked>
+<locked>false</locked>
+<sha256>f1e53eb4a9d74913e2759b1b4cc90acd5490b2846c018dd2ddec8d73627ef871</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 09:52:12</sys_created_on>
+<sys_id>a6afa6540d8513107f44f6128aab7a75</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:21</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>1e72b6dc0d8513107f44f6128aab7a78</attachment>
+<checklist_item>64b1db97f87413107f44828bec429c06</checklist_item>
+<collected_on>2026-12-05 10:04:29</collected_on>
+<file_name>phishing_link_sender_details.txt</file_name>
+<fraud_case>fb1165f3d9f053107f4420aeb7aaa996</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:19</last_checked>
+<locked>false</locked>
+<sha256>f1a77e1a7fa2f4d93dabe573842936d815c9a6b70123dbfe26adf946baaf72a9</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:29</sys_created_on>
+<sys_id>6a7236dc0d8513107f44f6128aab7ab0</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:19</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>14031f28b40513107f44f976e20fb489</attachment>
+<checklist_item>ecb19b97f87413107f44828bec429c86</checklist_item>
+<collected_on>2026-12-06 07:00:25</collected_on>
+<file_name>bank_statement_day4_test.txt</file_name>
+<fraud_case>df77bb900d8553107f44f6128aab7a8c</fraud_case>
+<integrity_status>mismatch</integrity_status>
+<last_checked>2026-12-18 05:57:20</last_checked>
+<locked>true</locked>
+<sha256>fb433890ac90535eb84367903f04631f5a18abc1c1a5459b42bf1d8b548a36ff</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 07:00:25</sys_created_on>
+<sys_id>44f11724b40513107f44f976e20fb4fe</sys_id>
+<sys_mod_count>21</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:20</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>e6761fa4b44513107f44f976e20fb4bc</attachment>
+<checklist_item/>
+<collected_on>2026-12-06 07:20:16</collected_on>
+<file_name>sms.txt</file_name>
+<fraud_case>e75bb2cf083453107f44bf5ada87c33d</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:20</last_checked>
+<locked>false</locked>
+<sha256>e36cadd32efc6d1e55dcb1561af5ae8b9680fe4ae42d7b7a61cb8da1c37ddf95</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 07:20:16</sys_created_on>
+<sys_id>b2761fa4b44513107f44f976e20fb4ef</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:20</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>6272f6dc0d8513107f44f6128aab7a55</attachment>
+<checklist_item>ecb19b97f87413107f44828bec429c86</checklist_item>
+<collected_on>2026-12-05 10:04:32</collected_on>
+<file_name>bank_statement.csv</file_name>
+<fraud_case>442165f3d9f053107f4420aeb7aaa9d1</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:20</last_checked>
+<locked>false</locked>
+<sha256>2c98634039c4cb17c1cdfb5ec559e11102988a18545fb30b9e947cf9dc21fc8f</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:32</sys_created_on>
+<sys_id>cf72f6dc0d8513107f44f6128aab7a9a</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:20</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>6672b6dc0d8513107f44f6128aab7af6</attachment>
+<checklist_item>1cb19b97f87413107f44828bec429c82</checklist_item>
+<collected_on>2026-12-05 10:04:32</collected_on>
+<file_name>sms_phishing_message.txt</file_name>
+<fraud_case>442165f3d9f053107f4420aeb7aaa9d1</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:20</last_checked>
+<locked>false</locked>
+<sha256>e15940ffb36627b9fa92d6f3ae595d5a51cc9b56be847eb6deab9d57999dd105</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:32</sys_created_on>
+<sys_id>cf723adc0d8513107f44f6128aab7a58</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:20</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>ae72f6dc0d8513107f44f6128aab7a58</attachment>
+<checklist_item>e4b19b97f87413107f44828bec429c88</checklist_item>
+<collected_on>2026-12-05 10:04:33</collected_on>
+<file_name>login_logs.csv</file_name>
+<fraud_case>442165f3d9f053107f4420aeb7aaa9d1</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:20</last_checked>
+<locked>false</locked>
+<sha256>608cd168a4f8fb26741d0683922dbc29a11868bc17416f7724b5319c07bae883</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:33</sys_created_on>
+<sys_id>df723adc0d8513107f44f6128aab7a0b</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:20</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>1430b6940d8513107f44f6128aab7a96</attachment>
+<checklist_item>e4b19b97f87413107f44828bec429c88</checklist_item>
+<collected_on>2026-12-05 09:54:32</collected_on>
+<file_name>login_logs.csv</file_name>
+<fraud_case>fb1165f3d9f053107f4420aeb7aaa996</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:20</last_checked>
+<locked>false</locked>
+<sha256>25874e1831fa918aa282b231d7bd3762a9aa3cf32638c2f265e68547bf3eedad</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 09:54:32</sys_created_on>
+<sys_id>2c30b6940d8513107f44f6128aab7abb</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:20</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>5a72b6dc0d8513107f44f6128aab7ab4</attachment>
+<checklist_item>64b1db97f87413107f44828bec429c06</checklist_item>
+<collected_on>2026-12-05 10:04:30</collected_on>
+<file_name>phishing_link_sender_details.txt</file_name>
+<fraud_case>842165f3d9f053107f4420aeb7aaa99e</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:21</last_checked>
+<locked>false</locked>
+<sha256>37528c2c6b56dbcb1185c3468aa933ec302a8a684f191aa20f44e02c5eba1cab</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:30</sys_created_on>
+<sys_id>2a72f6dc0d8513107f44f6128aab7a0f</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:21</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>9a72b6dc0d8513107f44f6128aab7af1</attachment>
+<checklist_item>7cb1db97f87413107f44828bec429c07</checklist_item>
+<collected_on>2026-12-05 10:04:31</collected_on>
+<file_name>device_ip_details.csv</file_name>
+<fraud_case>082165f3d9f053107f4420aeb7aaa9ca</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:21</last_checked>
+<locked>false</locked>
+<sha256>ba5abe39481c775714313eb7c0af401fb0e2502c22c32ed3a0f26dc2296744d1</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:31</sys_created_on>
+<sys_id>3272f6dc0d8513107f44f6128aab7a93</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:21</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>0e7236dc0d8513107f44f6128aab7a2f</attachment>
+<checklist_item>1cb19b97f87413107f44828bec429c82</checklist_item>
+<collected_on>2026-12-05 10:04:29</collected_on>
+<file_name>sms_phishing_message.txt</file_name>
+<fraud_case>fb1165f3d9f053107f4420aeb7aaa996</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:21</last_checked>
+<locked>false</locked>
+<sha256>2823060057312099a679aa00fc861423e94c2f71e8c42f8d06c2af9ffca22e83</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:29</sys_created_on>
+<sys_id>e67236dc0d8513107f44f6128aab7a8d</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:21</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>8e7236dc0d8513107f44f6128aab7a33</attachment>
+<checklist_item>d4b19b97f87413107f44828bec429c85</checklist_item>
+<collected_on>2026-12-05 10:04:29</collected_on>
+<file_name>reporter_statement.txt</file_name>
+<fraud_case>fb1165f3d9f053107f4420aeb7aaa996</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:21</last_checked>
+<locked>false</locked>
+<sha256>ced1cd1141ff11aa696f873b924a581b9ef2af75ea3627ba546e363763c94538</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:29</sys_created_on>
+<sys_id>a27276dc0d8513107f44f6128aab7a9a</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:21</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>9272b6dc0d8513107f44f6128aab7a74</attachment>
+<checklist_item>ecb19b97f87413107f44828bec429c86</checklist_item>
+<collected_on>2026-12-05 10:04:29</collected_on>
+<file_name>bank_statement.csv</file_name>
+<fraud_case>fb1165f3d9f053107f4420aeb7aaa996</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:22</last_checked>
+<locked>false</locked>
+<sha256>db83a25c6fb410618bb6ba025e279a950a9478d05567dfeb2c96be9986277075</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:29</sys_created_on>
+<sys_id>6a72f6dc0d8513107f44f6128aab7a0a</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:22</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>9e72b6dc0d8513107f44f6128aab7a7c</attachment>
+<checklist_item>7cb1db97f87413107f44828bec429c07</checklist_item>
+<collected_on>2026-12-05 10:04:29</collected_on>
+<file_name>device_ip_details.csv</file_name>
+<fraud_case>fb1165f3d9f053107f4420aeb7aaa996</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:22</last_checked>
+<locked>false</locked>
+<sha256>94ddf6925e6976e6fcc69cc3807660fe14abe93659445b7f889254afe9293108</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:29</sys_created_on>
+<sys_id>6e72b6dc0d8513107f44f6128aab7a5e</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:22</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>1672b6dc0d8513107f44f6128aab7acf</attachment>
+<checklist_item>ecb19b97f87413107f44828bec429c86</checklist_item>
+<collected_on>2026-12-05 10:04:30</collected_on>
+<file_name>bank_statement.csv</file_name>
+<fraud_case>082165f3d9f053107f4420aeb7aaa9ca</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:21</last_checked>
+<locked>false</locked>
+<sha256>3c33dfaf506fdc3f4cf620e78cb0eb3e3e7db8650a8f97ce12df9e8b3cdd30e1</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:30</sys_created_on>
+<sys_id>a672f6dc0d8513107f44f6128aab7a27</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:21</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>e672f6dc0d8513107f44f6128aab7a64</attachment>
+<checklist_item>1cb19b97f87413107f44828bec429c82</checklist_item>
+<collected_on>2026-12-05 10:04:33</collected_on>
+<file_name>sms_phishing_message.txt</file_name>
+<fraud_case>802165f3d9f053107f4420aeb7aaa9d8</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:22</last_checked>
+<locked>false</locked>
+<sha256>5c8d0d3171781957b22adb3df81c038c798a8ad207c47d19cb86f9c3e69b5e2c</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:33</sys_created_on>
+<sys_id>53723adc0d8513107f44f6128aab7a4f</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:22</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>ea72f6dc0d8513107f44f6128aab7a5c</attachment>
+<checklist_item>64b1db97f87413107f44828bec429c06</checklist_item>
+<collected_on>2026-12-05 10:04:33</collected_on>
+<file_name>phishing_link_sender_details.txt</file_name>
+<fraud_case>442165f3d9f053107f4420aeb7aaa9d1</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:22</last_checked>
+<locked>false</locked>
+<sha256>370592d16e54d576f7ae891f3fa27d55c009f600da37368f9533afae3e8e7983</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:33</sys_created_on>
+<sys_id>5f723adc0d8513107f44f6128aab7a60</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:22</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>2672f6dc0d8513107f44f6128aab7a68</attachment>
+<checklist_item>d4b19b97f87413107f44828bec429c85</checklist_item>
+<collected_on>2026-12-05 10:04:34</collected_on>
+<file_name>reporter_statement.txt</file_name>
+<fraud_case>802165f3d9f053107f4420aeb7aaa9d8</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:22</last_checked>
+<locked>false</locked>
+<sha256>737fb45fe1232b11544ee53bccbd8e6d180cc3323eef40ed1944dc6c4661ad06</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:34</sys_created_on>
+<sys_id>a3723adc0d8513107f44f6128aab7a6b</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:22</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment/>
+<checklist_item/>
+<collected_on/>
+<file_name>DEF-01_integrity_test.txt</file_name>
+<fraud_case/>
+<integrity_status>mismatch</integrity_status>
+<last_checked>2026-12-18 05:57:22</last_checked>
+<locked>false</locked>
+<sha256>a3e847f2c59fdf733c9ccb94d914df27a12b6b1af2d6e88e6a1b911d27a9adb4</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 14:02:53</sys_created_on>
+<sys_id>3a48e7140d0553107f44f6128aab7a33</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:22</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>df727adc0d8513107f44f6128aab7a09</attachment>
+<checklist_item>adb1db97f87413107f44828bec429c10</checklist_item>
+<collected_on>2026-12-05 10:04:38</collected_on>
+<file_name>device_ip_details.csv</file_name>
+<fraud_case>dc21a5f3d9f053107f4420aeb7aaa935</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:23</last_checked>
+<locked>false</locked>
+<sha256>76e0b0760c1427962220159a9d4b2e1ff3b910509959d99f080448408de0cba0</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:38</sys_created_on>
+<sys_id>6882fadc0d8513107f44f6128aab7a39</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:23</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>d7723adc0d8513107f44f6128aab7ac7</attachment>
+<checklist_item>91b1db97f87413107f44828bec429c0e</checklist_item>
+<collected_on>2026-12-05 10:04:38</collected_on>
+<file_name>login_logs.csv</file_name>
+<fraud_case>dc21a5f3d9f053107f4420aeb7aaa935</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:23</last_checked>
+<locked>false</locked>
+<sha256>f8ba7b0d42107e99899c7e963e1f6d400ede5db4d1530c721afef5ad70de8526</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:38</sys_created_on>
+<sys_id>e482fadc0d8513107f44f6128aab7a55</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:23</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>97723adc0d8513107f44f6128aab7ac3</attachment>
+<checklist_item>c1b1db97f87413107f44828bec429c0b</checklist_item>
+<collected_on>2026-12-05 10:04:37</collected_on>
+<file_name>upi_transaction_record.csv</file_name>
+<fraud_case>dc21a5f3d9f053107f4420aeb7aaa935</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:23</last_checked>
+<locked>false</locked>
+<sha256>065004e0ab613546f4aa09652b9ef70f99eb7d3c171e1eb719995b2622a6e09c</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:38</sys_created_on>
+<sys_id>5882badc0d8513107f44f6128aab7a3c</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:23</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>5272b6dc0d8513107f44f6128aab7a97</attachment>
+<checklist_item>e4b19b97f87413107f44828bec429c88</checklist_item>
+<collected_on>2026-12-05 10:04:31</collected_on>
+<file_name>login_logs.csv</file_name>
+<fraud_case>842165f3d9f053107f4420aeb7aaa99e</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:23</last_checked>
+<locked>false</locked>
+<sha256>398a6dab3c0f2ea8776a10d169d156f5cddb39201340a638ccceb5a0e87427f2</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:31</sys_created_on>
+<sys_id>c3723adc0d8513107f44f6128aab7a03</sys_id>
+<sys_mod_count>15</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:23</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>2e77b90405c913107f446fcf72ae1e82</attachment>
+<checklist_item>1cb19b97f87413107f44828bec429c82</checklist_item>
+<collected_on>2026-12-03 15:38:01</collected_on>
+<file_name>bank_statement_day4_test.txt</file_name>
+<fraud_case>9b43d79bf87413107f44828bec429c6e</fraud_case>
+<integrity_status>mismatch</integrity_status>
+<last_checked>2026-12-18 05:57:23</last_checked>
+<locked>false</locked>
+<sha256>fb433890ac90535eb84367903f04631f5a18abc1c1a5459b42bf1d8b548a36ff</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 15:38:01</sys_created_on>
+<sys_id>b0aba97fd93453107f4420aeb7aaa950</sys_id>
+<sys_mod_count>24</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:23</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>cb723adc0d8513107f44f6128aab7a7e</attachment>
+<checklist_item>74b1db97f87413107f44828bec429c09</checklist_item>
+<collected_on>2026-12-05 10:04:37</collected_on>
+<file_name>reporter_statement.txt</file_name>
+<fraud_case>182165f3d9f053107f4420aeb7aaa9fe</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:23</last_checked>
+<locked>false</locked>
+<sha256>53c1e4b261dbe145c09fd17cc25a7b9d3e0788932d9abddcb25b7e923a2c89a4</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:37</sys_created_on>
+<sys_id>9082badc0d8513107f44f6128aab7a71</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:23</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>97723adc0d8513107f44f6128aab7ab3</attachment>
+<checklist_item>74b1db97f87413107f44828bec429c09</checklist_item>
+<collected_on>2026-12-05 10:04:37</collected_on>
+<file_name>reporter_statement.txt</file_name>
+<fraud_case>dc21a5f3d9f053107f4420aeb7aaa935</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:23</last_checked>
+<locked>false</locked>
+<sha256>47ef0452bad03ec53b6457c0689fbe659e403f0a476c0474cade0cc52c0d83bf</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:37</sys_created_on>
+<sys_id>5882badc0d8513107f44f6128aab7a78</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:23</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>8d91ebd9c0cd13107f447498018018b4</attachment>
+<checklist_item>64b1db97f87413107f44828bec429c06</checklist_item>
+<collected_on>2026-12-08 16:04:13</collected_on>
+<file_name>phishing_link_sender_details.txt</file_name>
+<fraud_case>f65dd791c0cd13107f44749801801871</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:23</last_checked>
+<locked>true</locked>
+<sha256>07273d2554eb51a215f0b824c0af10667e86438065a7de447248765b1983c963</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-08 16:04:13</sys_created_on>
+<sys_id>d1912fd9c0cd13107f4474980180189c</sys_id>
+<sys_mod_count>16</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:23</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>8191ebd9c0cd13107f447498018018af</attachment>
+<checklist_item>7cb1db97f87413107f44828bec429c07</checklist_item>
+<collected_on>2026-12-08 16:04:13</collected_on>
+<file_name>device_ip_details.csv</file_name>
+<fraud_case>f65dd791c0cd13107f44749801801871</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:24</last_checked>
+<locked>true</locked>
+<sha256>f8510afa50f3588a2457c84f9baaa66a15ae541ecb3ead77bd7e3d3f4ef991a3</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-08 16:04:13</sys_created_on>
+<sys_id>d5912fd9c0cd13107f4474980180186f</sys_id>
+<sys_mod_count>16</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:24</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>c1beab15c04153107f447498018018cc</attachment>
+<checklist_item/>
+<collected_on>2026-12-08 17:01:34</collected_on>
+<file_name>system_path_test.txt</file_name>
+<fraud_case>eb43d79bf87413107f44828bec429c73</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:24</last_checked>
+<locked>true</locked>
+<sha256>4306c9eea492bdfc20563875b19d574aaaf87b9161d2bfad6155f3385625c557</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 17:01:34</sys_created_on>
+<sys_id>9dbeef55c04153107f447498018018fe</sys_id>
+<sys_mod_count>13</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:24</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>196fe7d5c04153107f44749801801802</attachment>
+<checklist_item>d4b19b97f87413107f44828bec429c85</checklist_item>
+<collected_on>2026-12-08 17:04:35</collected_on>
+<file_name>reporter_statement.txt</file_name>
+<fraud_case>eb43d79bf87413107f44828bec429c73</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:24</last_checked>
+<locked>true</locked>
+<sha256>058281f57c8f5a70102f269fd4ee3452e63f46b51a2f4d5eaca12efe83a8fc3f</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 17:04:35</sys_created_on>
+<sys_id>e56fa7d5c04153107f447498018018d2</sys_id>
+<sys_mod_count>12</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:24</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>9d6fe7d5c04153107f44749801801804</attachment>
+<checklist_item>1cb19b97f87413107f44828bec429c82</checklist_item>
+<collected_on>2026-12-08 17:04:35</collected_on>
+<file_name>sms_phishing_message.txt</file_name>
+<fraud_case>eb43d79bf87413107f44828bec429c73</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:24</last_checked>
+<locked>true</locked>
+<sha256>4bbc753df57db32e6c9fd524a43162aa4de8fcea8474e43763cad23f49c0fe7f</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 17:04:35</sys_created_on>
+<sys_id>a16fa7d5c04153107f447498018018f7</sys_id>
+<sys_mod_count>12</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:24</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>89912fd9c0cd13107f447498018018e4</attachment>
+<checklist_item>1cb19b97f87413107f44828bec429c82</checklist_item>
+<collected_on>2026-12-08 16:04:13</collected_on>
+<file_name>sms_phishing_message.txt</file_name>
+<fraud_case>f65dd791c0cd13107f44749801801871</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:24</last_checked>
+<locked>true</locked>
+<sha256>4bbc753df57db32e6c9fd524a43162aa4de8fcea8474e43763cad23f49c0fe7f</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-08 16:04:13</sys_created_on>
+<sys_id>55912fd9c0cd13107f447498018018ef</sys_id>
+<sys_mod_count>16</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:24</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>262c9311c0cd13107f4474980180181f</attachment>
+<checklist_item/>
+<collected_on>2026-12-08 15:40:33</collected_on>
+<file_name>evidence_direct_test.txt</file_name>
+<fraud_case>eb43d79bf87413107f44828bec429c73</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:25</last_checked>
+<locked>true</locked>
+<sha256>8cb27943b95d80b371d28ac781d81976d8c2bcb91fc8adea4bb27f398a52543c</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 15:39:57</sys_created_on>
+<sys_id>e0eb97ddc08d13107f447498018018c8</sys_id>
+<sys_mod_count>17</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:25</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>b7727adc0d8513107f44f6128aab7a86</attachment>
+<checklist_item>e5b1db97f87413107f44828bec429c0f</checklist_item>
+<collected_on>2026-12-05 10:04:41</collected_on>
+<file_name>beneficiary_account_details.txt</file_name>
+<fraud_case>a821a5f3d9f053107f4420aeb7aaa966</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:25</last_checked>
+<locked>false</locked>
+<sha256>a73732892edea2c133d634046f88fc8f539ab4ee7037ef411e54b84e860b5c3f</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:41</sys_created_on>
+<sys_id>1182fadc0d8513107f44f6128aab7a98</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:25</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>d96f27d5c04153107f44749801801804</attachment>
+<checklist_item>7cb1db97f87413107f44828bec429c07</checklist_item>
+<collected_on>2026-12-08 17:04:35</collected_on>
+<file_name>device_ip_details.csv</file_name>
+<fraud_case>eb43d79bf87413107f44828bec429c73</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:24</last_checked>
+<locked>true</locked>
+<sha256>f8510afa50f3588a2457c84f9baaa66a15ae541ecb3ead77bd7e3d3f4ef991a3</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 17:04:35</sys_created_on>
+<sys_id>ad6fa7d5c04153107f447498018018bc</sys_id>
+<sys_mod_count>12</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:24</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>556f27d5c04153107f44749801801802</attachment>
+<checklist_item>ecb19b97f87413107f44828bec429c86</checklist_item>
+<collected_on>2026-12-08 17:04:35</collected_on>
+<file_name>bank_statement_day4_test.txt</file_name>
+<fraud_case>eb43d79bf87413107f44828bec429c73</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:24</last_checked>
+<locked>true</locked>
+<sha256>fb433890ac90535eb84367903f04631f5a18abc1c1a5459b42bf1d8b548a36ff</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 17:04:35</sys_created_on>
+<sys_id>e96fe7d5c04153107f44749801801822</sys_id>
+<sys_mod_count>12</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:24</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>916fe7d5c04153107f44749801801800</attachment>
+<checklist_item>64b1db97f87413107f44828bec429c06</checklist_item>
+<collected_on>2026-12-08 17:04:35</collected_on>
+<file_name>phishing_link_sender_details.txt</file_name>
+<fraud_case>eb43d79bf87413107f44828bec429c73</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:24</last_checked>
+<locked>true</locked>
+<sha256>07273d2554eb51a215f0b824c0af10667e86438065a7de447248765b1983c963</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 17:04:35</sys_created_on>
+<sys_id>ad6fa7d5c04153107f447498018018ad</sys_id>
+<sys_mod_count>12</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:24</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>1d6fa7d5c04153107f447498018018fd</attachment>
+<checklist_item>e4b19b97f87413107f44828bec429c88</checklist_item>
+<collected_on>2026-12-08 17:04:35</collected_on>
+<file_name>login_logs.csv</file_name>
+<fraud_case>eb43d79bf87413107f44828bec429c73</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:25</last_checked>
+<locked>true</locked>
+<sha256>3dee8eadf136b6bceef61d490b4d6877192483a1a1ee8ea558335bc820e51a2d</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 17:04:35</sys_created_on>
+<sys_id>616fe7d5c04153107f44749801801817</sys_id>
+<sys_mod_count>12</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:25</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>27727adc0d8513107f44f6128aab7a54</attachment>
+<checklist_item>e5b1db97f87413107f44828bec429c0f</checklist_item>
+<collected_on>2026-12-05 10:04:39</collected_on>
+<file_name>beneficiary_account_details.txt</file_name>
+<fraud_case>9821a5f3d9f053107f4420aeb7aaa93b</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:25</last_checked>
+<locked>false</locked>
+<sha256>f266518fa7ed054eb1eef60cff77fb27c25979a1269bf52cd6d21d7ab4e06e91</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:39</sys_created_on>
+<sys_id>3c82fadc0d8513107f44f6128aab7a9c</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:25</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>23727adc0d8513107f44f6128aab7a49</attachment>
+<checklist_item>74b1db97f87413107f44828bec429c09</checklist_item>
+<collected_on>2026-12-05 10:04:39</collected_on>
+<file_name>reporter_statement.txt</file_name>
+<fraud_case>a821a5f3d9f053107f4420aeb7aaa966</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:25</last_checked>
+<locked>false</locked>
+<sha256>818a0d1fe9913f4759d81c1e13a9217725f8e5cf0c4d8596fd1b4d1daa7d5e05</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:39</sys_created_on>
+<sys_id>f882fadc0d8513107f44f6128aab7aa9</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:25</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>fb727adc0d8513107f44f6128aab7a9b</attachment>
+<checklist_item>91b1db97f87413107f44828bec429c0e</checklist_item>
+<collected_on>2026-12-05 10:04:41</collected_on>
+<file_name>login_logs.csv</file_name>
+<fraud_case>a821a5f3d9f053107f4420aeb7aaa966</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:26</last_checked>
+<locked>false</locked>
+<sha256>07805d4c49b239406d5dbdacbc5b3d38e79e63e28c4627b52eb4b5ddf6512b87</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:41</sys_created_on>
+<sys_id>51823edc0d8513107f44f6128aab7a95</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:26</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>f7727adc0d8513107f44f6128aab7ab5</attachment>
+<checklist_item>adb1db97f87413107f44828bec429c10</checklist_item>
+<collected_on>2026-12-05 10:04:41</collected_on>
+<file_name>device_ip_details.csv</file_name>
+<fraud_case>a821a5f3d9f053107f4420aeb7aaa966</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:26</last_checked>
+<locked>false</locked>
+<sha256>b5a1ee82bef6908082042666f15b536ba7d9cd6f522792a769749f94aa910936</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:41</sys_created_on>
+<sys_id>5182fadc0d8513107f44f6128aab7aaf</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:26</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>f3727adc0d8513107f44f6128aab7a8a</attachment>
+<checklist_item>adb1db97f87413107f44828bec429c10</checklist_item>
+<collected_on>2026-12-05 10:04:41</collected_on>
+<file_name>device_ip_details.csv</file_name>
+<fraud_case>a821a5f3d9f053107f4420aeb7aaa966</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:26</last_checked>
+<locked>false</locked>
+<sha256>b5a1ee82bef6908082042666f15b536ba7d9cd6f522792a769749f94aa910936</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:41</sys_created_on>
+<sys_id>5982fadc0d8513107f44f6128aab7aa2</sys_id>
+<sys_mod_count>14</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:26</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>a7723adc0d8513107f44f6128aab7af9</attachment>
+<checklist_item>91b1db97f87413107f44828bec429c0e</checklist_item>
+<collected_on>2026-11-25 10:08:07</collected_on>
+<file_name>login_logs.csv</file_name>
+<fraud_case>9821a5f3d9f053107f4420aeb7aaa93b</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:26</last_checked>
+<locked>false</locked>
+<sha256>61ba029e32507acac8eea5ed3938a929b5b56691c9f457e8e6489a1deb672cb6</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:39</sys_created_on>
+<sys_id>bc82fadc0d8513107f44f6128aab7a41</sys_id>
+<sys_mod_count>15</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:26</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>6272f6dc0d8513107f44f6128aab7a6c</attachment>
+<checklist_item>ecb19b97f87413107f44828bec429c86</checklist_item>
+<collected_on>2026-11-25 10:06:16</collected_on>
+<file_name>bank_statement.csv</file_name>
+<fraud_case>802165f3d9f053107f4420aeb7aaa9d8</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:26</last_checked>
+<locked>false</locked>
+<sha256>247c222fa4b3400c0a684c8f87d3ae775a68758f734c6880bc12b9ad57838ef4</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 10:04:32</sys_created_on>
+<sys_id>c7723adc0d8513107f44f6128aab7a07</sys_id>
+<sys_mod_count>15</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:26</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>4f7e1f15c0cd13107f4474980180184c</attachment>
+<checklist_item>ecb19b97f87413107f44828bec429c86</checklist_item>
+<collected_on>2026-12-08 15:50:42</collected_on>
+<file_name>bank_statement_day4_test.txt</file_name>
+<fraud_case>f65dd791c0cd13107f44749801801871</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:26</last_checked>
+<locked>true</locked>
+<sha256>fb433890ac90535eb84367903f04631f5a18abc1c1a5459b42bf1d8b548a36ff</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-08 15:50:42</sys_created_on>
+<sys_id>137e1355c0cd13107f447498018018c6</sys_id>
+<sys_mod_count>16</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:26</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>01912fd9c0cd13107f447498018018e2</attachment>
+<checklist_item>d4b19b97f87413107f44828bec429c85</checklist_item>
+<collected_on>2026-12-08 16:04:13</collected_on>
+<file_name>reporter_statement.txt</file_name>
+<fraud_case>f65dd791c0cd13107f44749801801871</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:27</last_checked>
+<locked>true</locked>
+<sha256>058281f57c8f5a70102f269fd4ee3452e63f46b51a2f4d5eaca12efe83a8fc3f</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-08 16:04:13</sys_created_on>
+<sys_id>0d912fd9c0cd13107f447498018018ca</sys_id>
+<sys_mod_count>16</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:27</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>0591ebd9c0cd13107f447498018018b2</attachment>
+<checklist_item>e4b19b97f87413107f44828bec429c88</checklist_item>
+<collected_on>2026-12-08 16:04:12</collected_on>
+<file_name>login_logs.csv</file_name>
+<fraud_case>f65dd791c0cd13107f44749801801871</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:27</last_checked>
+<locked>true</locked>
+<sha256>3dee8eadf136b6bceef61d490b4d6877192483a1a1ee8ea558335bc820e51a2d</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-08 16:04:13</sys_created_on>
+<sys_id>c591ebd9c0cd13107f447498018018cd</sys_id>
+<sys_mod_count>16</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:27</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>Original test evidence-TC12</attachment>
+<checklist_item>e4b19b97f87413107f44828bec429c88</checklist_item>
+<collected_on/>
+<file_name>TC12_TAMPER_TEST.txt</file_name>
+<fraud_case>842165f3d9f053107f4420aeb7aaa99e</fraud_case>
+<integrity_status>mismatch</integrity_status>
+<last_checked>2026-12-18 05:57:27</last_checked>
+<locked>false</locked>
+<sha256>608cd168a4f8fb26741d0683922dbc29a11868bc17416f7724b5319c07bae8</sha256>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 12:46:18</sys_created_on>
+<sys_id>f966d3500d8153107f44f6128aab7ab6</sys_id>
+<sys_mod_count>19</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:27</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>09d3c312f18113107f44308c5daff59b</attachment>
+<checklist_item>1cb19b97f87413107f44828bec429c82</checklist_item>
+<collected_on>2026-12-11 16:28:10</collected_on>
+<file_name>sms_phishing_message.txt</file_name>
+<fraud_case>534343def14113107f44308c5daff52b</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:27</last_checked>
+<locked>true</locked>
+<sha256>4bbc753df57db32e6c9fd524a43162aa4de8fcea8474e43763cad23f49c0fe7f</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-11 16:28:10</sys_created_on>
+<sys_id>11d3c312f18113107f44308c5daff5be</sys_id>
+<sys_mod_count>9</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:27</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>c1d3c312f18113107f44308c5daff596</attachment>
+<checklist_item>64b1db97f87413107f44828bec429c06</checklist_item>
+<collected_on>2026-12-11 16:28:10</collected_on>
+<file_name>phishing_link_sender_details.txt</file_name>
+<fraud_case>534343def14113107f44308c5daff52b</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:27</last_checked>
+<locked>true</locked>
+<sha256>07273d2554eb51a215f0b824c0af10667e86438065a7de447248765b1983c963</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-11 16:28:10</sys_created_on>
+<sys_id>41d3c312f18113107f44308c5daff546</sys_id>
+<sys_mod_count>9</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:27</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>f4d5cbe214c913107f443b2c52e23cc2</attachment>
+<checklist_item>ecb19b97f87413107f44828bec429c86</checklist_item>
+<collected_on>2026-12-12 11:15:22</collected_on>
+<file_name>bank_statement.xlsx</file_name>
+<fraud_case>e5dbfea614c513107f443b2c52e23cb0</fraud_case>
+<integrity_status>mismatch</integrity_status>
+<last_checked>2026-12-18 05:57:27</last_checked>
+<locked>false</locked>
+<sha256>f212dc3580ea94157c0539f0f60a23711920fab5245f23e3f024f4e3094b3cd4</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-12 11:15:22</sys_created_on>
+<sys_id>8dd5032614c913107f443b2c52e23c75</sys_id>
+<sys_mod_count>7</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:27</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>c5c547a214c913107f443b2c52e23c6c</attachment>
+<checklist_item>d4b19b97f87413107f44828bec429c85</checklist_item>
+<collected_on>2026-12-12 11:15:06</collected_on>
+<file_name>Reporter statement.txt</file_name>
+<fraud_case>e5dbfea614c513107f443b2c52e23cb0</fraud_case>
+<integrity_status>mismatch</integrity_status>
+<last_checked>2026-12-18 05:57:27</last_checked>
+<locked>false</locked>
+<sha256>e5a245ca12d0a60ed7485fb0f6272dd4ae5026ea3b204d8561f2fed119b89d97</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-12 11:15:06</sys_created_on>
+<sys_id>81c54be214c913107f443b2c52e23c8b</sys_id>
+<sys_mod_count>9</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:27</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>788ed316f14513107f44308c5daff5cf</attachment>
+<checklist_item>ecb19b97f87413107f44828bec429c86</checklist_item>
+<collected_on>2026-12-11 18:24:44</collected_on>
+<file_name>card 4111 1111 1111 1111 bank statement.txt</file_name>
+<fraud_case>7d1cdbdef10513107f44308c5daff50e</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:27</last_checked>
+<locked>false</locked>
+<sha256>97c1e836ee485b238adc39bcd0acc37723526dd00ff70887f8e685c4b9df0d61</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-11 18:24:44</sys_created_on>
+<sys_id>708e1b16f14513107f44308c5daff5bc</sys_id>
+<sys_mod_count>7</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:27</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>1710e31af14513107f44308c5daff5c8</attachment>
+<checklist_item>e4b19b97f87413107f44828bec429c88</checklist_item>
+<collected_on>2026-12-11 18:31:45</collected_on>
+<file_name>login_logs.csv</file_name>
+<fraud_case>7d1cdbdef10513107f44308c5daff50e</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:28</last_checked>
+<locked>false</locked>
+<sha256>3dee8eadf136b6bceef61d490b4d6877192483a1a1ee8ea558335bc820e51a2d</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-11 18:31:45</sys_created_on>
+<sys_id>ef106b1af14513107f44308c5daff502</sys_id>
+<sys_mod_count>7</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:28</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>eaad0fa6148d13107f443b2c52e23c1f</attachment>
+<checklist_item>d4b19b97f87413107f44828bec429c85</checklist_item>
+<collected_on>2026-12-12 11:49:37</collected_on>
+<file_name>Reporter statement.txt</file_name>
+<fraud_case>da0ccfea144d13107f443b2c52e23c81</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:28</last_checked>
+<locked>false</locked>
+<sha256>e5a245ca12d0a60ed7485fb0f6272dd4ae5026ea3b204d8561f2fed119b89d97</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-12 11:49:37</sys_created_on>
+<sys_id>f6adcfa6148d13107f443b2c52e23ca4</sys_id>
+<sys_mod_count>10</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:28</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>f0ed432a148d13107f443b2c52e23c19</attachment>
+<checklist_item>ecb19b97f87413107f44828bec429c86</checklist_item>
+<collected_on>2026-12-12 11:50:36</collected_on>
+<file_name>bank_statement.xlsx</file_name>
+<fraud_case>da0ccfea144d13107f443b2c52e23c81</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:28</last_checked>
+<locked>false</locked>
+<sha256>f212dc3580ea94157c0539f0f60a23711920fab5245f23e3f024f4e3094b3cd4</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-12 11:50:36</sys_created_on>
+<sys_id>45edc72a148d13107f443b2c52e23c76</sys_id>
+<sys_mod_count>10</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:28</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>c9d34312f18113107f44308c5daff56d</attachment>
+<checklist_item>7cb1db97f87413107f44828bec429c07</checklist_item>
+<collected_on>2026-12-11 16:28:10</collected_on>
+<file_name>device_ip_details.csv</file_name>
+<fraud_case>534343def14113107f44308c5daff52b</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:28</last_checked>
+<locked>true</locked>
+<sha256>f8510afa50f3588a2457c84f9baaa66a15ae541ecb3ead77bd7e3d3f4ef991a3</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-11 16:28:10</sys_created_on>
+<sys_id>85d3c312f18113107f44308c5daff5a3</sys_id>
+<sys_mod_count>9</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:28</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>49d3c312f18113107f44308c5daff593</attachment>
+<checklist_item>e4b19b97f87413107f44828bec429c88</checklist_item>
+<collected_on>2026-12-11 16:28:09</collected_on>
+<file_name>login_logs.csv</file_name>
+<fraud_case>534343def14113107f44308c5daff52b</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:28</last_checked>
+<locked>true</locked>
+<sha256>3dee8eadf136b6bceef61d490b4d6877192483a1a1ee8ea558335bc820e51a2d</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-11 16:28:09</sys_created_on>
+<sys_id>01d3c312f18113107f44308c5daff550</sys_id>
+<sys_mod_count>9</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:28</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>89d34312f18113107f44308c5daff567</attachment>
+<checklist_item>ecb19b97f87413107f44828bec429c86</checklist_item>
+<collected_on>2026-12-11 16:28:10</collected_on>
+<file_name>bank_statement_day4_test.txt</file_name>
+<fraud_case>534343def14113107f44308c5daff52b</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:27</last_checked>
+<locked>true</locked>
+<sha256>fb433890ac90535eb84367903f04631f5a18abc1c1a5459b42bf1d8b548a36ff</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-11 16:28:10</sys_created_on>
+<sys_id>89d3c312f18113107f44308c5daff5b8</sys_id>
+<sys_mod_count>9</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:27</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>cdd3c312f18113107f44308c5daff598</attachment>
+<checklist_item>d4b19b97f87413107f44828bec429c85</checklist_item>
+<collected_on>2026-12-11 16:28:10</collected_on>
+<file_name>reporter_statement.txt</file_name>
+<fraud_case>534343def14113107f44308c5daff52b</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:27</last_checked>
+<locked>true</locked>
+<sha256>058281f57c8f5a70102f269fd4ee3452e63f46b51a2f4d5eaca12efe83a8fc3f</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-11 16:28:10</sys_created_on>
+<sys_id>99d3c312f18113107f44308c5daff575</sys_id>
+<sys_mod_count>9</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:27</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>dd9dbfe2144553107f443b2c52e23cae</attachment>
+<checklist_item>1cb19b97f87413107f44828bec429c82</checklist_item>
+<collected_on>2026-12-12 15:15:30</collected_on>
+<file_name>sms_phishing_message.txt</file_name>
+<fraud_case>b6db7722144553107f443b2c52e23c88</fraud_case>
+<integrity_status>mismatch</integrity_status>
+<last_checked>2026-12-18 05:57:28</last_checked>
+<locked>false</locked>
+<sha256>adef7fb2413636eb9c15d3ec6d6db69bef893b6946b75fa8c3c7c9a3d3e68ade</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 15:15:30</sys_created_on>
+<sys_id>e6cc77a2144553107f443b2c52e23c6a</sys_id>
+<sys_mod_count>9</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:28</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>919d3fe2144553107f443b2c52e23c64</attachment>
+<checklist_item>ecb19b97f87413107f44828bec429c86</checklist_item>
+<collected_on>2026-12-12 15:15:31</collected_on>
+<file_name>bank_statement.csv</file_name>
+<fraud_case>b6db7722144553107f443b2c52e23c88</fraud_case>
+<integrity_status>mismatch</integrity_status>
+<last_checked>2026-12-18 05:57:28</last_checked>
+<locked>false</locked>
+<sha256>74c70d60b66e4937cc7e16d0063a27f72de4413cefd7b89b74bf056d0425ff3e</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 15:15:31</sys_created_on>
+<sys_id>fecc77a2144553107f443b2c52e23c9e</sys_id>
+<sys_mod_count>9</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:28</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>959dbfe2144553107f443b2c52e23cab</attachment>
+<checklist_item>e4b19b97f87413107f44828bec429c88</checklist_item>
+<collected_on>2026-12-12 15:15:30</collected_on>
+<file_name>login_logs.csv</file_name>
+<fraud_case>b6db7722144553107f443b2c52e23c88</fraud_case>
+<integrity_status>mismatch</integrity_status>
+<last_checked>2026-12-18 05:57:28</last_checked>
+<locked>false</locked>
+<sha256>2e52186cd2ffd7bec85732dd777196a9786ecfe91fc4a37c6fc522811f07bfc2</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 15:15:30</sys_created_on>
+<sys_id>a2cc77a2144553107f443b2c52e23c55</sys_id>
+<sys_mod_count>10</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:28</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>159dbfe2144553107f443b2c52e23ca4</attachment>
+<checklist_item>d4b19b97f87413107f44828bec429c85</checklist_item>
+<collected_on>2026-12-12 15:15:30</collected_on>
+<file_name>reporter_statement.txt</file_name>
+<fraud_case>b6db7722144553107f443b2c52e23c88</fraud_case>
+<integrity_status>mismatch</integrity_status>
+<last_checked>2026-12-18 05:57:29</last_checked>
+<locked>false</locked>
+<sha256>8e22030e14fd1c250bc814c5014f71ef8bd0fc6b53fda1dddcefa7eee99b4645</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 15:15:30</sys_created_on>
+<sys_id>eecc37a2144553107f443b2c52e23cbb</sys_id>
+<sys_mod_count>9</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:29</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>5d9dbfe2144553107f443b2c52e23ca7</attachment>
+<checklist_item>7cb1db97f87413107f44828bec429c07</checklist_item>
+<collected_on>2026-12-12 15:15:30</collected_on>
+<file_name>device_ip_details.csv</file_name>
+<fraud_case>b6db7722144553107f443b2c52e23c88</fraud_case>
+<integrity_status>mismatch</integrity_status>
+<last_checked>2026-12-18 05:57:29</last_checked>
+<locked>false</locked>
+<sha256>6823a9c5136aa6def822f0b60063e466e0be7cd0e40b17f5b2074cf7927f7918</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 15:15:30</sys_created_on>
+<sys_id>2ecc77a2144553107f443b2c52e23c6e</sys_id>
+<sys_mod_count>9</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:29</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>60cf4dcf104113107f44055e6f939117</attachment>
+<checklist_item>ecb19b97f87413107f44828bec429c86</checklist_item>
+<collected_on>2026-12-13 15:56:29</collected_on>
+<file_name>bank_statement.txt</file_name>
+<fraud_case>7fee054f104113107f44055e6f939196</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:29</last_checked>
+<locked>true</locked>
+<sha256>6bf19c040dddce14cfe0db38dccc9b3c6673c8ce673e67a8acdfd63d4633d414</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-13 15:56:29</sys_created_on>
+<sys_id>f4cf0103108113107f44055e6f9391ea</sys_id>
+<sys_mod_count>7</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:29</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>a4cf4103108113107f44055e6f939102</attachment>
+<checklist_item>1cb19b97f87413107f44828bec429c82</checklist_item>
+<collected_on>2026-12-13 15:56:29</collected_on>
+<file_name>sms_phishing.txt</file_name>
+<fraud_case>7fee054f104113107f44055e6f939196</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:29</last_checked>
+<locked>true</locked>
+<sha256>a75ae00ac9bee406d7102c31f9f53db27aeb9cdc6369baff2eb49e42fba05502</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-13 15:56:29</sys_created_on>
+<sys_id>f4cf0103108113107f44055e6f939176</sys_id>
+<sys_mod_count>7</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:29</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>3d66dd4f108113107f44055e6f9391b5</attachment>
+<checklist_item>7cb1db97f87413107f44828bec429c07</checklist_item>
+<collected_on>2026-12-13 16:25:31</collected_on>
+<file_name>device_ip_details.csv</file_name>
+<fraud_case>7fee054f104113107f44055e6f939196</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:29</last_checked>
+<locked>true</locked>
+<sha256>41536821f40e6d26b1f44582cb79b042d59bf52933d491af58b4972a353a5f3f</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-13 16:25:31</sys_created_on>
+<sys_id>0a66dd4f108113107f44055e6f939188</sys_id>
+<sys_mod_count>7</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:29</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>6676118f108113107f44055e6f939168</attachment>
+<checklist_item>e4b19b97f87413107f44828bec429c88</checklist_item>
+<collected_on>2026-12-13 16:25:51</collected_on>
+<file_name>login_logs.csv</file_name>
+<fraud_case>7fee054f104113107f44055e6f939196</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:29</last_checked>
+<locked>true</locked>
+<sha256>9ebe1192ce58694c974439f454800da20d0ffb3616c13d5a7934562f1d662848</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-13 16:25:51</sys_created_on>
+<sys_id>ba76518f108113107f44055e6f9391d6</sys_id>
+<sys_mod_count>7</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:29</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>47279d8f108113107f44055e6f939176</attachment>
+<checklist_item>d4b19b97f87413107f44828bec429c85</checklist_item>
+<collected_on>2026-12-13 16:28:53</collected_on>
+<file_name>reporter_statement.txt</file_name>
+<fraud_case>7fee054f104113107f44055e6f939196</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:29</last_checked>
+<locked>true</locked>
+<sha256>cbe39eb697cdcc2721a08a017f3ec126e4ac994ee7af015fcf9ddafb12f79228</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-13 16:28:53</sys_created_on>
+<sys_id>5f27d9cf108113107f44055e6f939112</sys_id>
+<sys_mod_count>7</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:29</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>9147d9cf108113107f44055e6f9391a9</attachment>
+<checklist_item>64b1db97f87413107f44828bec429c06</checklist_item>
+<collected_on>2026-12-13 16:29:18</collected_on>
+<file_name>phishing_link_sender_details.txt</file_name>
+<fraud_case>7fee054f104113107f44055e6f939196</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:29</last_checked>
+<locked>true</locked>
+<sha256>873b42f917cd7a6f6a23fdc41dfa199c6a9a0d215da126708e908915395db12e</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-13 16:29:18</sys_created_on>
+<sys_id>11475dcf108113107f44055e6f9391c0</sys_id>
+<sys_mod_count>7</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:29</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>6925310b10c513107f44055e6f939183</attachment>
+<checklist_item>7cb1db97f87413107f44828bec429c07</checklist_item>
+<collected_on>2026-12-13 18:39:51</collected_on>
+<file_name>device_ip_details.csv</file_name>
+<fraud_case>aff5a507104513107f44055e6f9391b2</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:29</last_checked>
+<locked>true</locked>
+<sha256>41536821f40e6d26b1f44582cb79b042d59bf52933d491af58b4972a353a5f3f</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-13 18:39:51</sys_created_on>
+<sys_id>b925710b10c513107f44055e6f9391b3</sys_id>
+<sys_mod_count>7</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:29</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>7725f10b10c513107f44055e6f93910e</attachment>
+<checklist_item>e4b19b97f87413107f44828bec429c88</checklist_item>
+<collected_on>2026-12-13 18:40:00</collected_on>
+<file_name>login_logs.csv</file_name>
+<fraud_case>aff5a507104513107f44055e6f9391b2</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:30</last_checked>
+<locked>true</locked>
+<sha256>9ebe1192ce58694c974439f454800da20d0ffb3616c13d5a7934562f1d662848</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-13 18:40:00</sys_created_on>
+<sys_id>0435b10b10c513107f44055e6f9391d6</sys_id>
+<sys_mod_count>7</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:30</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>f135350b10c513107f44055e6f939108</attachment>
+<checklist_item>d4b19b97f87413107f44828bec429c85</checklist_item>
+<collected_on>2026-12-13 18:40:08</collected_on>
+<file_name>reporter_statement.txt</file_name>
+<fraud_case>aff5a507104513107f44055e6f9391b2</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:30</last_checked>
+<locked>true</locked>
+<sha256>cbe39eb697cdcc2721a08a017f3ec126e4ac994ee7af015fcf9ddafb12f79228</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-13 18:40:08</sys_created_on>
+<sys_id>4a35f10b10c513107f44055e6f9391c6</sys_id>
+<sys_mod_count>7</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:30</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>f335350b10c513107f44055e6f9391f9</attachment>
+<checklist_item>64b1db97f87413107f44828bec429c06</checklist_item>
+<collected_on>2026-12-13 18:40:16</collected_on>
+<file_name>phishing_link_sender_details.txt</file_name>
+<fraud_case>aff5a507104513107f44055e6f9391b2</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:30</last_checked>
+<locked>true</locked>
+<sha256>873b42f917cd7a6f6a23fdc41dfa199c6a9a0d215da126708e908915395db12e</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-13 18:40:16</sys_created_on>
+<sys_id>7f35350b10c513107f44055e6f9391d8</sys_id>
+<sys_mod_count>7</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:30</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>acd7fa538dc113107f44ecf1974f73aa</attachment>
+<checklist_item>1cb19b97f87413107f44828bec429c82</checklist_item>
+<collected_on>2026-12-14 18:09:37</collected_on>
+<file_name>sms_phishing_message__sms_phishing.png</file_name>
+<fraud_case>668d2a578d4113107f44ecf1974f73ef</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:30</last_checked>
+<locked>true</locked>
+<sha256>10166bbe8dce1e2f4e4b14a5df1a52eafecbb5b473f5536742efcab1f0af5d9f</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-14 18:09:37</sys_created_on>
+<sys_id>34d7be538dc113107f44ecf1974f736f</sys_id>
+<sys_mod_count>6</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:30</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>87287a938dc113107f44ecf1974f73fc</attachment>
+<checklist_item/>
+<collected_on>2026-12-14 18:11:10</collected_on>
+<file_name>FraudHub demo case files.zip</file_name>
+<fraud_case>668d2a578d4113107f44ecf1974f73ef</fraud_case>
+<integrity_status>mismatch</integrity_status>
+<last_checked>2026-12-18 05:57:30</last_checked>
+<locked>true</locked>
+<sha256>a2149bd1aa164952ecd53b5d9a711094d86bdd312429823b59143f26c8a0c2a9</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-14 18:11:10</sys_created_on>
+<sys_id>ab28fa938dc113107f44ecf1974f73b8</sys_id>
+<sys_mod_count>7</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:30</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>2dd832178dc113107f44ecf1974f73f0</attachment>
+<checklist_item>d4b19b97f87413107f44828bec429c85</checklist_item>
+<collected_on>2026-12-14 18:14:04</collected_on>
+<file_name>reporter_statement.txt</file_name>
+<fraud_case>668d2a578d4113107f44ecf1974f73ef</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:30</last_checked>
+<locked>true</locked>
+<sha256>80cef17c299ff509f7d03d98273cf5d971228353be74f51d319c61aaaf9b2997</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-14 18:14:04</sys_created_on>
+<sys_id>b5d872178dc113107f44ecf1974f736e</sys_id>
+<sys_mod_count>6</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:30</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>ba053dc710c513107f44055e6f9391a7</attachment>
+<checklist_item>1cb19b97f87413107f44828bec429c82</checklist_item>
+<collected_on>2026-12-13 18:39:23</collected_on>
+<file_name>sms_phishing.txt</file_name>
+<fraud_case>aff5a507104513107f44055e6f9391b2</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:30</last_checked>
+<locked>true</locked>
+<sha256>a75ae00ac9bee406d7102c31f9f53db27aeb9cdc6369baff2eb49e42fba05502</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-13 18:39:23</sys_created_on>
+<sys_id>cf05bdc710c513107f44055e6f939129</sys_id>
+<sys_mod_count>7</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:30</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>d615bdc710c513107f44055e6f9391e3</attachment>
+<checklist_item>ecb19b97f87413107f44828bec429c86</checklist_item>
+<collected_on>2026-12-13 18:39:37</collected_on>
+<file_name>bank_statement.csv</file_name>
+<fraud_case>aff5a507104513107f44055e6f9391b2</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:30</last_checked>
+<locked>true</locked>
+<sha256>6db3c2f8e257fb3d29cc256acabdaaab56c33523d1b431d2778b2a96eee77b8c</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-13 18:39:37</sys_created_on>
+<sys_id>5215fdc710c513107f44055e6f9391e0</sys_id>
+<sys_mod_count>7</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:30</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>1ba876d38dc113107f44ecf1974f736f</attachment>
+<checklist_item>ecb19b97f87413107f44828bec429c86</checklist_item>
+<collected_on>2026-12-14 18:13:21</collected_on>
+<file_name>bank_statement.txt</file_name>
+<fraud_case>668d2a578d4113107f44ecf1974f73ef</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:30</last_checked>
+<locked>true</locked>
+<sha256>636128e8cf5e9b52acdc8e6936e55b006525481c50b0736b2ce85559ff30dc34</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-14 18:13:21</sys_created_on>
+<sys_id>9fa8fad38dc113107f44ecf1974f7318</sys_id>
+<sys_mod_count>6</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:30</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>b6b83ed38dc113107f44ecf1974f73b5</attachment>
+<checklist_item>7cb1db97f87413107f44828bec429c07</checklist_item>
+<collected_on>2026-12-14 18:13:36</collected_on>
+<file_name>device_ip_details.csv</file_name>
+<fraud_case>668d2a578d4113107f44ecf1974f73ef</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:30</last_checked>
+<locked>true</locked>
+<sha256>1cae6dbfe3cd4aea0cb64988cc8c32500e18e802b475fd99aae36ede7a9adfd1</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-14 18:13:36</sys_created_on>
+<sys_id>47b83ed38dc113107f44ecf1974f73d4</sys_id>
+<sys_mod_count>6</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:30</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>3ec8fed38dc113107f44ecf1974f7316</attachment>
+<checklist_item>e4b19b97f87413107f44828bec429c88</checklist_item>
+<collected_on>2026-12-14 18:13:52</collected_on>
+<file_name>login_logs.csv</file_name>
+<fraud_case>668d2a578d4113107f44ecf1974f73ef</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:31</last_checked>
+<locked>true</locked>
+<sha256>cb70a8765d0d799fbe82008135993b99271e3c1b5281e08f303db0453443dd25</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-14 18:13:52</sys_created_on>
+<sys_id>fac8fed38dc113107f44ecf1974f73e0</sys_id>
+<sys_mod_count>6</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:31</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>db5a6a938d4113107f44ecf1974f739f</attachment>
+<checklist_item>1cb19b97f87413107f44828bec429c82</checklist_item>
+<collected_on>2026-12-14 17:10:50</collected_on>
+<file_name>sms_phishing_message__sms_phishing.png</file_name>
+<fraud_case>bc4e1d03100513107f44055e6f939185</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:30</last_checked>
+<locked>false</locked>
+<sha256>10166bbe8dce1e2f4e4b14a5df1a52eafecbb5b473f5536742efcab1f0af5d9f</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-14 17:10:50</sys_created_on>
+<sys_id>a35a6e938d4113107f44ecf1974f7370</sys_id>
+<sys_mod_count>4</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:30</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>1fd8b2178dc113107f44ecf1974f7335</attachment>
+<checklist_item>64b1db97f87413107f44828bec429c06</checklist_item>
+<collected_on>2026-12-14 18:14:11</collected_on>
+<file_name>phishing_link_sender_details.txt</file_name>
+<fraud_case>668d2a578d4113107f44ecf1974f73ef</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:31</last_checked>
+<locked>true</locked>
+<sha256>9f69693d5dafee78c6d6471534d50ef26c256147ce426522b341ac6b0435ee30</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-14 18:14:11</sys_created_on>
+<sys_id>63d8b2178dc113107f44ecf1974f735e</sys_id>
+<sys_mod_count>6</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:31</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>b6604b578d0513107f44ecf1974f7308</attachment>
+<checklist_item/>
+<collected_on>2026-12-14 18:47:12</collected_on>
+<file_name>FraudHub demo case files.zip</file_name>
+<fraud_case>a20685df314113107f44bb9e4e7f7bfd</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:31</last_checked>
+<locked>false</locked>
+<sha256>a2149bd1aa164952ecd53b5d9a711094d86bdd312429823b59143f26c8a0c2a9</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-14 18:47:12</sys_created_on>
+<sys_id>0b608b578d0513107f44ecf1974f73d1</sys_id>
+<sys_mod_count>5</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:31</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>55a328c8805113107f4443f8a947bfb1</attachment>
+<checklist_item>1cb19b97f87413107f44828bec429c82</checklist_item>
+<collected_on>2026-12-16 15:17:41</collected_on>
+<file_name>sms_phishing_message__reporter_statement.txt</file_name>
+<fraud_case>d4622400805113107f4443f8a947bfa6</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:31</last_checked>
+<locked>true</locked>
+<sha256>042b5a982de96985d9582e347244b208966e2d8dc4790f01cf063c9c4ebe2088</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-16 15:17:41</sys_created_on>
+<sys_id>a5a3244c805113107f4443f8a947bf38</sys_id>
+<sys_mod_count>4</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:31</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>48b3244c805113107f4443f8a947bf62</attachment>
+<checklist_item>ecb19b97f87413107f44828bec429c86</checklist_item>
+<collected_on>2026-12-16 15:17:52</collected_on>
+<file_name>bank_statement__bank_statement.csv</file_name>
+<fraud_case>d4622400805113107f4443f8a947bfa6</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:31</last_checked>
+<locked>true</locked>
+<sha256>3ada43314e55de0b76d94bfa30268087f83f045d7a8ab14dfac6620ba77a865f</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-16 15:17:52</sys_created_on>
+<sys_id>d8b3e44c805113107f4443f8a947bffe</sys_id>
+<sys_mod_count>4</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:31</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>6ab3e44c805113107f4443f8a947bfc8</attachment>
+<checklist_item>64b1db97f87413107f44828bec429c06</checklist_item>
+<collected_on>2026-12-16 15:18:01</collected_on>
+<file_name>phishing_link_sender_details__phishing_link_sender_details.txt</file_name>
+<fraud_case>d4622400805113107f4443f8a947bfa6</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:31</last_checked>
+<locked>true</locked>
+<sha256>200f200ca583fb7a4fb4b781786c40af9f84b6479c7d5fcb0a7b6d7cfecd491c</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-16 15:18:01</sys_created_on>
+<sys_id>2eb3a84c805113107f4443f8a947bfa1</sys_id>
+<sys_mod_count>4</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:31</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>24c3e84c805113107f4443f8a947bf5d</attachment>
+<checklist_item>7cb1db97f87413107f44828bec429c07</checklist_item>
+<collected_on>2026-12-16 15:18:10</collected_on>
+<file_name>device_ip_details.csv</file_name>
+<fraud_case>d4622400805113107f4443f8a947bfa6</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:31</last_checked>
+<locked>true</locked>
+<sha256>91724bf8b508b6e582168f87a5fc45f3ebdeeefd07562cea216bf1e47ade677c</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-16 15:18:10</sys_created_on>
+<sys_id>b8c36c4c805113107f4443f8a947bf77</sys_id>
+<sys_mod_count>4</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:31</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>7a3d2408805513107f4443f8a947bfd9</attachment>
+<checklist_item>e4b19b97f87413107f44828bec429c88</checklist_item>
+<collected_on>2026-12-16 15:59:33</collected_on>
+<file_name>login_logs.csv</file_name>
+<fraud_case>d4622400805113107f4443f8a947bfa6</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:31</last_checked>
+<locked>true</locked>
+<sha256>927024085825d3e79dcae060baacd1a26dd718b9a519fe7817638b17b43ac7fe</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-16 15:59:33</sys_created_on>
+<sys_id>0f3d6888805513107f4443f8a947bff9</sys_id>
+<sys_mod_count>4</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:31</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>0f4d2c48805513107f4443f8a947bf16</attachment>
+<checklist_item>d4b19b97f87413107f44828bec429c85</checklist_item>
+<collected_on>2026-12-16 15:59:51</collected_on>
+<file_name>reporter_statement.txt</file_name>
+<fraud_case>d4622400805113107f4443f8a947bfa6</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:31</last_checked>
+<locked>true</locked>
+<sha256>042b5a982de96985d9582e347244b208966e2d8dc4790f01cf063c9c4ebe2088</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-16 15:59:51</sys_created_on>
+<sys_id>9f4d20c8805513107f4443f8a947bfe4</sys_id>
+<sys_mod_count>4</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:31</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>b53c5c10e19113107f4467b41ed3a5f0</attachment>
+<checklist_item>1cb19b97f87413107f44828bec429c82</checklist_item>
+<collected_on>2026-12-17 09:23:42</collected_on>
+<file_name>sms_phishing_message__sms_phishing.png</file_name>
+<fraud_case>6d0b5c9ce15113107f4467b41ed3a507</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:31</last_checked>
+<locked>false</locked>
+<sha256>d3b3ee0363ca29ea4bfb149f6663694d85d9517b0841b6ab475f1942ca6ac6cf</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-17 09:23:42</sys_created_on>
+<sys_id>823c1050e19113107f4467b41ed3a5ed</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:31</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>54ddd8d0e19113107f4467b41ed3a5fa</attachment>
+<checklist_item>1cb19b97f87413107f44828bec429c82</checklist_item>
+<collected_on>2026-12-17 09:30:41</collected_on>
+<file_name>sms_phishing_message__sms_phishing.png</file_name>
+<fraud_case>479d14d0e19113107f4467b41ed3a5ec</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:32</last_checked>
+<locked>true</locked>
+<sha256>d3b3ee0363ca29ea4bfb149f6663694d85d9517b0841b6ab475f1942ca6ac6cf</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.reporter</sys_created_by>
+<sys_created_on>2026-12-17 09:30:41</sys_created_on>
+<sys_id>dcdd9014e19113107f4467b41ed3a521</sys_id>
+<sys_mod_count>3</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:32</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>1c51ec98e19113107f4467b41ed3a558</attachment>
+<checklist_item>ecb19b97f87413107f44828bec429c86</checklist_item>
+<collected_on>2026-12-17 09:45:59</collected_on>
+<file_name>bank_statement.txt</file_name>
+<fraud_case>479d14d0e19113107f4467b41ed3a5ec</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:32</last_checked>
+<locked>true</locked>
+<sha256>35928288775c29e8aa3fbe91441ad66c1e0d608ec4455e2820740261649d6efd</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-17 09:45:59</sys_created_on>
+<sys_id>2851e0d8e19113107f4467b41ed3a5d7</sys_id>
+<sys_mod_count>3</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:32</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>1051e0d8e19113107f4467b41ed3a5a5</attachment>
+<checklist_item>d4b19b97f87413107f44828bec429c85</checklist_item>
+<collected_on>2026-12-17 09:45:59</collected_on>
+<file_name>reporter_statement.txt</file_name>
+<fraud_case>479d14d0e19113107f4467b41ed3a5ec</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:32</last_checked>
+<locked>true</locked>
+<sha256>592a2f34b8784d0623af97323ac8b5067b99afe226dd53d73730fc696ddb9c3c</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-17 09:45:59</sys_created_on>
+<sys_id>6851e0d8e19113107f4467b41ed3a519</sys_id>
+<sys_mod_count>3</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:32</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>9851ec98e19113107f4467b41ed3a55d</attachment>
+<checklist_item>7cb1db97f87413107f44828bec429c07</checklist_item>
+<collected_on>2026-12-17 09:45:59</collected_on>
+<file_name>device_ip_details.csv</file_name>
+<fraud_case>479d14d0e19113107f4467b41ed3a5ec</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:32</last_checked>
+<locked>true</locked>
+<sha256>13773eb09380c9e8dafcf62f6dadbf1ca04cf2a779600c85361f7449fe884fa6</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-17 09:45:59</sys_created_on>
+<sys_id>6051e0d8e19113107f4467b41ed3a5df</sys_id>
+<sys_mod_count>3</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:32</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>5851e0d8e19113107f4467b41ed3a5a0</attachment>
+<checklist_item>64b1db97f87413107f44828bec429c06</checklist_item>
+<collected_on>2026-12-17 09:45:59</collected_on>
+<file_name>phishing_link_sender_details.txt</file_name>
+<fraud_case>479d14d0e19113107f4467b41ed3a5ec</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:32</last_checked>
+<locked>true</locked>
+<sha256>d03ca686bce54271bc6d67fdb10c5f23590e2074786be35739e1750efd7a5ac6</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-17 09:45:59</sys_created_on>
+<sys_id>2451e0d8e19113107f4467b41ed3a5e4</sys_id>
+<sys_mod_count>3</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:32</sys_updated_on>
+</x_snc_financial_0_evidence>
+<x_snc_financial_0_evidence>
+<attachment>9051e0d8e19113107f4467b41ed3a59c</attachment>
+<checklist_item>e4b19b97f87413107f44828bec429c88</checklist_item>
+<collected_on>2026-12-17 09:45:59</collected_on>
+<file_name>login_logs.csv</file_name>
+<fraud_case>479d14d0e19113107f4467b41ed3a5ec</fraud_case>
+<integrity_status>verified</integrity_status>
+<last_checked>2026-12-18 05:57:32</last_checked>
+<locked>true</locked>
+<sha256>e5bb308d8e9ca74b617c1c6b0b936b51c8e0a56dc1ee4ef37f63d06d5bdf8241</sha256>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-17 09:45:59</sys_created_on>
+<sys_id>a051e0d8e19113107f4467b41ed3a53f</sys_id>
+<sys_mod_count>3</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-18 05:57:32</sys_updated_on>
+</x_snc_financial_0_evidence>
+</xml>

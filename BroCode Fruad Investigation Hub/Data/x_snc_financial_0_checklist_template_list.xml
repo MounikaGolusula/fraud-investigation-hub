@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xml>
+<x_snc_financial_0_checklist_template>
+<active>true</active>
+<critical>true</critical>
+<fraud_type>phishing</fraud_type>
+<item_name>SMS / phishing message</item_name>
+<max_age_days/>
+<order>100</order>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 09:46:57</sys_created_on>
+<sys_id>1cb19b97f87413107f44828bec429c82</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-02 09:46:57</sys_updated_on>
+</x_snc_financial_0_checklist_template>
+<x_snc_financial_0_checklist_template>
+<active>true</active>
+<critical>true</critical>
+<fraud_type>account_takeover</fraud_type>
+<item_name>Reporter statement</item_name>
+<max_age_days/>
+<order>100</order>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 09:46:59</sys_created_on>
+<sys_id>74b1db97f87413107f44828bec429c09</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-02 09:46:59</sys_updated_on>
+</x_snc_financial_0_checklist_template>
+<x_snc_financial_0_checklist_template>
+<active>true</active>
+<critical>true</critical>
+<fraud_type>phishing</fraud_type>
+<item_name>Reporter statement</item_name>
+<max_age_days/>
+<order>200</order>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 09:46:57</sys_created_on>
+<sys_id>d4b19b97f87413107f44828bec429c85</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-02 09:46:57</sys_updated_on>
+</x_snc_financial_0_checklist_template>
+<x_snc_financial_0_checklist_template>
+<active>true</active>
+<critical>true</critical>
+<fraud_type>account_takeover</fraud_type>
+<item_name>UPI transaction record</item_name>
+<max_age_days/>
+<order>200</order>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 09:47:00</sys_created_on>
+<sys_id>c1b1db97f87413107f44828bec429c0b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-02 09:47:00</sys_updated_on>
+</x_snc_financial_0_checklist_template>
+<x_snc_financial_0_checklist_template>
+<active>true</active>
+<critical>true</critical>
+<fraud_type>phishing</fraud_type>
+<item_name>Bank statement</item_name>
+<max_age_days>7</max_age_days>
+<order>300</order>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 09:46:58</sys_created_on>
+<sys_id>ecb19b97f87413107f44828bec429c86</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-02 09:46:58</sys_updated_on>
+</x_snc_financial_0_checklist_template>
+<x_snc_financial_0_checklist_template>
+<active>true</active>
+<critical>true</critical>
+<fraud_type>account_takeover</fraud_type>
+<item_name>Bank statement</item_name>
+<max_age_days>7</max_age_days>
+<order>300</order>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 09:47:01</sys_created_on>
+<sys_id>d9b1db97f87413107f44828bec429c0c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-02 09:47:01</sys_updated_on>
+</x_snc_financial_0_checklist_template>
+<x_snc_financial_0_checklist_template>
+<active>true</active>
+<critical>true</critical>
+<fraud_type>phishing</fraud_type>
+<item_name>Login / access logs</item_name>
+<max_age_days>7</max_age_days>
+<order>400</order>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 09:46:58</sys_created_on>
+<sys_id>e4b19b97f87413107f44828bec429c88</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-02 09:46:58</sys_updated_on>
+</x_snc_financial_0_checklist_template>
+<x_snc_financial_0_checklist_template>
+<active>true</active>
+<critical>true</critical>
+<fraud_type>account_takeover</fraud_type>
+<item_name>Login / access logs</item_name>
+<max_age_days>7</max_age_days>
+<order>400</order>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 09:47:01</sys_created_on>
+<sys_id>91b1db97f87413107f44828bec429c0e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-02 09:47:01</sys_updated_on>
+</x_snc_financial_0_checklist_template>
+<x_snc_financial_0_checklist_template>
+<active>true</active>
+<critical>false</critical>
+<fraud_type>phishing</fraud_type>
+<item_name>Phishing link / sender details</item_name>
+<max_age_days/>
+<order>500</order>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 09:46:58</sys_created_on>
+<sys_id>64b1db97f87413107f44828bec429c06</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-02 09:46:58</sys_updated_on>
+</x_snc_financial_0_checklist_template>
+<x_snc_financial_0_checklist_template>
+<active>true</active>
+<critical>false</critical>
+<fraud_type>account_takeover</fraud_type>
+<item_name>Beneficiary account details</item_name>
+<max_age_days/>
+<order>500</order>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 09:47:02</sys_created_on>
+<sys_id>e5b1db97f87413107f44828bec429c0f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-02 09:47:02</sys_updated_on>
+</x_snc_financial_0_checklist_template>
+<x_snc_financial_0_checklist_template>
+<active>true</active>
+<critical>false</critical>
+<fraud_type>phishing</fraud_type>
+<item_name>Device / IP details</item_name>
+<max_age_days>7</max_age_days>
+<order>600</order>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 09:46:59</sys_created_on>
+<sys_id>7cb1db97f87413107f44828bec429c07</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-02 09:46:59</sys_updated_on>
+</x_snc_financial_0_checklist_template>
+<x_snc_financial_0_checklist_template>
+<active>true</active>
+<critical>false</critical>
+<fraud_type>account_takeover</fraud_type>
+<item_name>Device / IP details</item_name>
+<max_age_days>7</max_age_days>
+<order>600</order>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-02 09:47:02</sys_created_on>
+<sys_id>adb1db97f87413107f44828bec429c10</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-02 09:47:02</sys_updated_on>
+</x_snc_financial_0_checklist_template>
+</xml>

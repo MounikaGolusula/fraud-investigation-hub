@@ -1,0 +1,963 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xml>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>f73a80f7d97413107f4420aeb7aaa9f4</entity>
+<fraud_case>7feea60708f053107f44bf5ada87c34f</fraud_case>
+<matched_case/>
+<relationship_state>none</relationship_state>
+<source>manual</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 08:32:31</sys_created_on>
+<sys_id>373a80f7d97413107f4420aeb7aaa9f5</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 08:32:31</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>ff3a80f7d97413107f4420aeb7aaa9f5</entity>
+<fraud_case>7feea60708f053107f44bf5ada87c34f</fraud_case>
+<matched_case/>
+<relationship_state>none</relationship_state>
+<source>manual</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 08:32:31</sys_created_on>
+<sys_id>bb3a80f7d97413107f4420aeb7aaa9f6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 08:32:31</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>333a80f7d97413107f4420aeb7aaa9f2</entity>
+<fraud_case>7feea60708f053107f44bf5ada87c34f</fraud_case>
+<matched_case>e75bb2cf083453107f44bf5ada87c33d</matched_case>
+<relationship_state>possible</relationship_state>
+<source>manual</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 08:32:31</sys_created_on>
+<sys_id>773a80f7d97413107f4420aeb7aaa9f3</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 08:32:31</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>ff3a80f7d97413107f4420aeb7aaa9f5</entity>
+<fraud_case>e75bb2cf083453107f44bf5ada87c33d</fraud_case>
+<matched_case/>
+<relationship_state>none</relationship_state>
+<source>manual</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 08:32:31</sys_created_on>
+<sys_id>bb3a80f7d97413107f4420aeb7aaa9f9</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 08:32:31</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>333a80f7d97413107f4420aeb7aaa9f2</entity>
+<fraud_case>b9c9e64b08b053107f44bf5ada87c3e2</fraud_case>
+<matched_case>7feea60708f053107f44bf5ada87c34f</matched_case>
+<relationship_state>possible</relationship_state>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 14:52:01</sys_created_on>
+<sys_id>be1125f3d9f053107f4420aeb7aaa975</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 14:52:01</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>321125f3d9f053107f4420aeb7aaa979</entity>
+<fraud_case>b9c9e64b08b053107f44bf5ada87c3e2</fraud_case>
+<matched_case/>
+<relationship_state>none</relationship_state>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 14:52:01</sys_created_on>
+<sys_id>f61125f3d9f053107f4420aeb7aaa979</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 14:52:01</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>b21125f3d9f053107f4420aeb7aaa977</entity>
+<fraud_case>b9c9e64b08b053107f44bf5ada87c3e2</fraud_case>
+<matched_case>3d022d77d9f053107f4420aeb7aaa9f7</matched_case>
+<relationship_state>possible</relationship_state>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 14:52:01</sys_created_on>
+<sys_id>7a1125f3d9f053107f4420aeb7aaa978</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 14:59:57</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>c3e2adf7d9f053107f4420aeb7aaa937</entity>
+<fraud_case>3d022d77d9f053107f4420aeb7aaa9f7</fraud_case>
+<matched_case/>
+<relationship_state>none</relationship_state>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 14:59:57</sys_created_on>
+<sys_id>8fe2adf7d9f053107f4420aeb7aaa937</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 14:59:57</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by>6816f79cc0a8016401c5a33be04be441</decided_by>
+<decided_on>2026-12-05 10:25:25</decided_on>
+<entity>267e4240058d13107f446fcf72ae1ec2</entity>
+<fraud_case>842165f3d9f053107f4420aeb7aaa99e</fraud_case>
+<matched_case>182165f3d9f053107f4420aeb7aaa9fe</matched_case>
+<relationship_state>confirmed</relationship_state>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-04 12:48:43</sys_created_on>
+<sys_id>ea7e4240058d13107f446fcf72ae1ec3</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 10:25:25</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by>6816f79cc0a8016401c5a33be04be441</decided_by>
+<decided_on>2026-12-05 10:29:13</decided_on>
+<entity>267e4240058d13107f446fcf72ae1ec2</entity>
+<fraud_case>182165f3d9f053107f4420aeb7aaa9fe</fraud_case>
+<matched_case>842165f3d9f053107f4420aeb7aaa99e</matched_case>
+<relationship_state>rejected</relationship_state>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-04 12:50:47</sys_created_on>
+<sys_id>b0fe8680058d13107f446fcf72ae1e61</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 10:29:13</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>b428ffd00d8553107f44f6128aab7a19</entity>
+<fraud_case>174f2f900d4553107f44f6128aab7ac6</fraud_case>
+<matched_case/>
+<relationship_state>none</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-05 15:08:51</sys_created_on>
+<sys_id>f428ffd00d8553107f44f6128aab7a1a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-05 15:08:51</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>382873140d8553107f44f6128aab7a1c</entity>
+<fraud_case>174f2f900d4553107f44f6128aab7ac6</fraud_case>
+<matched_case/>
+<relationship_state>none</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-05 15:08:51</sys_created_on>
+<sys_id>302873140d8553107f44f6128aab7a1d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-05 15:08:51</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>a23837140d8553107f44f6128aab7a77</entity>
+<fraud_case>df77bb900d8553107f44f6128aab7a8c</fraud_case>
+<matched_case/>
+<relationship_state>none</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-05 15:09:15</sys_created_on>
+<sys_id>aa3837140d8553107f44f6128aab7a77</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-05 15:09:15</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by>6ce269f685bc13107f448282eb41ac0f</decided_by>
+<decided_on>2026-12-05 15:10:41</decided_on>
+<entity>702873140d8553107f44f6128aab7a1b</entity>
+<fraud_case>174f2f900d4553107f44f6128aab7ac6</fraud_case>
+<matched_case>df77bb900d8553107f44f6128aab7a8c</matched_case>
+<relationship_state>confirmed</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-05 15:08:51</sys_created_on>
+<sys_id>f82873140d8553107f44f6128aab7a1b</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-05 15:10:41</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by>6816f79cc0a8016401c5a33be04be441</decided_by>
+<decided_on>2026-12-05 15:15:38</decided_on>
+<entity>a5097f540d8553107f44f6128aab7a07</entity>
+<fraud_case>7feea60708f053107f44bf5ada87c34f</fraud_case>
+<matched_case>e75bb2cf083453107f44bf5ada87c33d</matched_case>
+<relationship_state>confirmed</relationship_state>
+<source>manual</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 15:13:49</sys_created_on>
+<sys_id>4029ff540d8553107f44f6128aab7a80</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 15:15:38</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by>6816f79cc0a8016401c5a33be04be441</decided_by>
+<decided_on>2026-12-05 15:17:27</decided_on>
+<entity>a5097f540d8553107f44f6128aab7a07</entity>
+<fraud_case>e75bb2cf083453107f44bf5ada87c33d</fraud_case>
+<matched_case>7feea60708f053107f44bf5ada87c34f</matched_case>
+<relationship_state>confirmed</relationship_state>
+<source>manual</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 15:14:18</sys_created_on>
+<sys_id>41597f540d8553107f44f6128aab7a11</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 15:17:27</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by>6816f79cc0a8016401c5a33be04be441</decided_by>
+<decided_on>2026-12-05 15:17:27</decided_on>
+<entity>a5097f540d8553107f44f6128aab7a07</entity>
+<fraud_case>7feea60708f053107f44bf5ada87c34f</fraud_case>
+<matched_case>e75bb2cf083453107f44bf5ada87c33d</matched_case>
+<relationship_state>confirmed</relationship_state>
+<source>manual</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 15:17:27</sys_created_on>
+<sys_id>ba1a73180d8553107f44f6128aab7ada</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 15:17:27</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>0f28db2cb44513107f44f976e20fb4a4</entity>
+<fraud_case>e75bb2cf083453107f44bf5ada87c33d</fraud_case>
+<matched_case/>
+<relationship_state>none</relationship_state>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 07:27:40</sys_created_on>
+<sys_id>8328db2cb44513107f44f976e20fb4a6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 07:27:40</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>4b28db2cb44513107f44f976e20fb4a7</entity>
+<fraud_case>e75bb2cf083453107f44bf5ada87c33d</fraud_case>
+<matched_case/>
+<relationship_state>none</relationship_state>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 07:27:40</sys_created_on>
+<sys_id>8328db2cb44513107f44f976e20fb4a8</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 07:27:40</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>4f285f2cb44513107f44f976e20fb4a6</entity>
+<fraud_case>e75bb2cf083453107f44bf5ada87c33d</fraud_case>
+<matched_case/>
+<relationship_state>none</relationship_state>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 07:27:40</sys_created_on>
+<sys_id>07285f2cb44513107f44f976e20fb4a7</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 07:27:40</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by>6816f79cc0a8016401c5a33be04be441</decided_by>
+<decided_on>2026-12-06 07:34:41</decided_on>
+<entity>333a80f7d97413107f4420aeb7aaa9f2</entity>
+<fraud_case>e75bb2cf083453107f44bf5ada87c33d</fraud_case>
+<matched_case>7feea60708f053107f44bf5ada87c34f</matched_case>
+<relationship_state>confirmed</relationship_state>
+<source>manual</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 08:32:31</sys_created_on>
+<sys_id>7f3a80f7d97413107f4420aeb7aaa9f8</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 07:34:41</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by>6816f79cc0a8016401c5a33be04be441</decided_by>
+<decided_on>2026-12-06 07:34:41</decided_on>
+<entity>333a80f7d97413107f4420aeb7aaa9f2</entity>
+<fraud_case>7feea60708f053107f44bf5ada87c34f</fraud_case>
+<matched_case>e75bb2cf083453107f44bf5ada87c33d</matched_case>
+<relationship_state>confirmed</relationship_state>
+<source>manual</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 07:34:41</sys_created_on>
+<sys_id>8ac913a0b48513107f44f976e20fb485</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 07:34:41</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>f40ca7a8b48913107f44f976e20fb46d</entity>
+<fraud_case>2ae9e364b48913107f44f976e20fb4e7</fraud_case>
+<matched_case/>
+<relationship_state>none</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-06 08:54:21</sys_created_on>
+<sys_id>380ca7a8b48913107f44f976e20fb46e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-06 08:54:21</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>780ca7a8b48913107f44f976e20fb46f</entity>
+<fraud_case>2ae9e364b48913107f44f976e20fb4e7</fraud_case>
+<matched_case/>
+<relationship_state>none</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-06 08:54:21</sys_created_on>
+<sys_id>b40c2fa8b48913107f44f976e20fb476</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-06 08:54:21</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>b00c2fa8b48913107f44f976e20fb477</entity>
+<fraud_case>2ae9e364b48913107f44f976e20fb4e7</fraud_case>
+<matched_case/>
+<relationship_state>none</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-06 08:54:21</sys_created_on>
+<sys_id>f80c2fa8b48913107f44f976e20fb477</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-06 08:54:21</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>f40c2fa8b48913107f44f976e20fb478</entity>
+<fraud_case>2ae9e364b48913107f44f976e20fb4e7</fraud_case>
+<matched_case/>
+<relationship_state>none</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-06 08:54:21</sys_created_on>
+<sys_id>300c2fa8b48913107f44f976e20fb479</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-06 08:54:21</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>3c0c2fa8b48913107f44f976e20fb479</entity>
+<fraud_case>2ae9e364b48913107f44f976e20fb4e7</fraud_case>
+<matched_case/>
+<relationship_state>none</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-06 08:54:21</sys_created_on>
+<sys_id>740c2fa8b48913107f44f976e20fb47a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-06 08:54:21</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>700c2fa8b48913107f44f976e20fb47b</entity>
+<fraud_case>2ae9e364b48913107f44f976e20fb4e7</fraud_case>
+<matched_case/>
+<relationship_state>none</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-06 08:54:21</sys_created_on>
+<sys_id>380c2fa8b48913107f44f976e20fb47b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-06 08:54:21</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>340c2fa8b48913107f44f976e20fb47c</entity>
+<fraud_case>2ae9e364b48913107f44f976e20fb4e7</fraud_case>
+<matched_case/>
+<relationship_state>none</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-06 08:54:21</sys_created_on>
+<sys_id>f80c2fa8b48913107f44f976e20fb47c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-06 08:54:21</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by>6ce269f685bc13107f448282eb41ac0f</decided_by>
+<decided_on>2026-12-10 10:38:56</decided_on>
+<entity>333a80f7d97413107f4420aeb7aaa9f2</entity>
+<fraud_case>3d022d77d9f053107f4420aeb7aaa9f7</fraud_case>
+<matched_case>7feea60708f053107f44bf5ada87c34f</matched_case>
+<relationship_state>confirmed</relationship_state>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 14:59:57</sys_created_on>
+<sys_id>43e2a9f7d9f053107f4420aeb7aaa977</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-10 10:38:56</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by>6816f79cc0a8016401c5a33be04be441</decided_by>
+<decided_on>2026-12-10 14:28:37</decided_on>
+<entity>b21125f3d9f053107f4420aeb7aaa977</entity>
+<fraud_case>3d022d77d9f053107f4420aeb7aaa9f7</fraud_case>
+<matched_case>b9c9e64b08b053107f44bf5ada87c3e2</matched_case>
+<relationship_state>rejected</relationship_state>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 14:59:57</sys_created_on>
+<sys_id>0fe2adf7d9f053107f4420aeb7aaa936</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 14:28:37</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by>6ce269f685bc13107f448282eb41ac0f</decided_by>
+<decided_on>2026-12-11 16:10:26</decided_on>
+<entity>702873140d8553107f44f6128aab7a1b</entity>
+<fraud_case>df77bb900d8553107f44f6128aab7a8c</fraud_case>
+<matched_case>174f2f900d4553107f44f6128aab7ac6</matched_case>
+<relationship_state>confirmed</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-05 15:09:15</sys_created_on>
+<sys_id>a63837140d8553107f44f6128aab7a76</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-11 16:10:26</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by>6816f79cc0a8016401c5a33be04be441</decided_by>
+<decided_on>2026-12-11 17:44:40</decided_on>
+<entity>f828ffd00d8553107f44f6128aab7a1b</entity>
+<fraud_case>df77bb900d8553107f44f6128aab7a8c</fraud_case>
+<matched_case>174f2f900d4553107f44f6128aab7ac6</matched_case>
+<relationship_state>confirmed</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-05 15:09:15</sys_created_on>
+<sys_id>66387fd00d8553107f44f6128aab7afd</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-11 17:44:40</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by>6816f79cc0a8016401c5a33be04be441</decided_by>
+<decided_on>2026-12-10 12:53:26</decided_on>
+<entity>702873140d8553107f44f6128aab7a1b</entity>
+<fraud_case>a821a5f3d9f053107f4420aeb7aaa966</fraud_case>
+<matched_case>9821a5f3d9f053107f4420aeb7aaa93b</matched_case>
+<relationship_state>confirmed</relationship_state>
+<source/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 12:27:36</sys_created_on>
+<sys_id>edf2014e89c913107f44f06b37d165a0</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 12:53:26</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by>6816f79cc0a8016401c5a33be04be441</decided_by>
+<decided_on>2026-12-10 14:28:37</decided_on>
+<entity>b21125f3d9f053107f4420aeb7aaa977</entity>
+<fraud_case>b9c9e64b08b053107f44bf5ada87c3e2</fraud_case>
+<matched_case>3d022d77d9f053107f4420aeb7aaa9f7</matched_case>
+<relationship_state>rejected</relationship_state>
+<source>ai</source>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 14:28:37</sys_created_on>
+<sys_id>18ee558289cd13107f44f06b37d165c1</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 14:28:37</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by>6816f79cc0a8016401c5a33be04be441</decided_by>
+<decided_on>2026-12-11 17:44:40</decided_on>
+<entity>f828ffd00d8553107f44f6128aab7a1b</entity>
+<fraud_case>174f2f900d4553107f44f6128aab7ac6</fraud_case>
+<matched_case>df77bb900d8553107f44f6128aab7a8c</matched_case>
+<relationship_state>confirmed</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-05 15:08:51</sys_created_on>
+<sys_id>7428ffd00d8553107f44f6128aab7a1c</sys_id>
+<sys_mod_count>3</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-11 17:44:40</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>321125f3d9f053107f4420aeb7aaa979</entity>
+<fraud_case>da0ccfea144d13107f443b2c52e23c81</fraud_case>
+<matched_case/>
+<relationship_state>none</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-12 13:09:13</sys_created_on>
+<sys_id>78efdbe6144153107f443b2c52e23c29</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-12 13:09:13</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by>6ce269f685bc13107f448282eb41ac0f</decided_by>
+<decided_on>2026-12-12 13:11:47</decided_on>
+<entity>b21125f3d9f053107f4420aeb7aaa977</entity>
+<fraud_case>da0ccfea144d13107f443b2c52e23c81</fraud_case>
+<matched_case>b9c9e64b08b053107f44bf5ada87c3e2</matched_case>
+<relationship_state>confirmed</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-12 13:09:13</sys_created_on>
+<sys_id>78efdbe6144153107f443b2c52e23c28</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-12 13:11:47</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>78efdbe6144153107f443b2c52e23c21</entity>
+<fraud_case>da0ccfea144d13107f443b2c52e23c81</fraud_case>
+<matched_case>7fee054f104113107f44055e6f939196</matched_case>
+<relationship_state>possible</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-12 13:09:13</sys_created_on>
+<sys_id>f4efdbe6144153107f443b2c52e23c23</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-13 15:55:19</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>78efdbe6144153107f443b2c52e23c21</entity>
+<fraud_case>7fee054f104113107f44055e6f939196</fraud_case>
+<matched_case>da0ccfea144d13107f443b2c52e23c81</matched_case>
+<relationship_state>possible</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-13 15:55:19</sys_created_on>
+<sys_id>ff7fc5cf104113107f44055e6f939112</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-13 15:55:19</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>78efdbe6144153107f443b2c52e23c25</entity>
+<fraud_case>da0ccfea144d13107f443b2c52e23c81</fraud_case>
+<matched_case>7fee054f104113107f44055e6f939196</matched_case>
+<relationship_state>possible</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-12 13:09:13</sys_created_on>
+<sys_id>b0efdbe6144153107f443b2c52e23c26</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-13 15:55:19</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>78efdbe6144153107f443b2c52e23c25</entity>
+<fraud_case>7fee054f104113107f44055e6f939196</fraud_case>
+<matched_case>da0ccfea144d13107f443b2c52e23c81</matched_case>
+<relationship_state>possible</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-13 15:55:19</sys_created_on>
+<sys_id>b77f09cf104113107f44055e6f939134</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-13 15:55:19</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>bcefdbe6144153107f443b2c52e23c26</entity>
+<fraud_case>da0ccfea144d13107f443b2c52e23c81</fraud_case>
+<matched_case>7fee054f104113107f44055e6f939196</matched_case>
+<relationship_state>possible</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-12 13:09:13</sys_created_on>
+<sys_id>f4efdbe6144153107f443b2c52e23c27</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-13 15:55:19</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>bcefdbe6144153107f443b2c52e23c26</entity>
+<fraud_case>7fee054f104113107f44055e6f939196</fraud_case>
+<matched_case>da0ccfea144d13107f443b2c52e23c81</matched_case>
+<relationship_state>possible</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-13 15:55:20</sys_created_on>
+<sys_id>f37f09cf104113107f44055e6f939137</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-13 15:55:20</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>b21125f3d9f053107f4420aeb7aaa977</entity>
+<fraud_case>7fee054f104113107f44055e6f939196</fraud_case>
+<matched_case>b9c9e64b08b053107f44bf5ada87c3e2</matched_case>
+<relationship_state>possible</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-13 15:55:20</sys_created_on>
+<sys_id>377f09cf104113107f44055e6f939138</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-13 15:55:20</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>340c2fa8b48913107f44f976e20fb47c</entity>
+<fraud_case>7fee054f104113107f44055e6f939196</fraud_case>
+<matched_case/>
+<relationship_state>none</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-13 15:55:20</sys_created_on>
+<sys_id>737f09cf104113107f44055e6f939139</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-13 15:55:20</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>bcefdbe6144153107f443b2c52e23c26</entity>
+<fraud_case>668d2a578d4113107f44ecf1974f73ef</fraud_case>
+<matched_case>da0ccfea144d13107f443b2c52e23c81</matched_case>
+<relationship_state>possible</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-14 18:15:43</sys_created_on>
+<sys_id>023972578dc113107f44ecf1974f7312</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-14 18:15:43</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>b21125f3d9f053107f4420aeb7aaa977</entity>
+<fraud_case>668d2a578d4113107f44ecf1974f73ef</fraud_case>
+<matched_case>b9c9e64b08b053107f44bf5ada87c3e2</matched_case>
+<relationship_state>possible</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-14 18:15:43</sys_created_on>
+<sys_id>4e3972578dc113107f44ecf1974f7313</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-14 18:15:43</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>f5c0b00080d513107f4443f8a947bf0f</entity>
+<fraud_case>d4622400805113107f4443f8a947bfa6</fraud_case>
+<matched_case/>
+<relationship_state>none</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-16 16:15:03</sys_created_on>
+<sys_id>35c0f00080d513107f4443f8a947bf6d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-16 16:15:03</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>bcefdbe6144153107f443b2c52e23c26</entity>
+<fraud_case>d4622400805113107f4443f8a947bfa6</fraud_case>
+<matched_case>da0ccfea144d13107f443b2c52e23c81</matched_case>
+<relationship_state>possible</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-16 16:15:03</sys_created_on>
+<sys_id>39c0f00080d513107f4443f8a947bf70</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-16 16:15:03</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>b21125f3d9f053107f4420aeb7aaa977</entity>
+<fraud_case>d4622400805113107f4443f8a947bfa6</fraud_case>
+<matched_case>b9c9e64b08b053107f44bf5ada87c3e2</matched_case>
+<relationship_state>possible</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-16 16:15:03</sys_created_on>
+<sys_id>b9c0f00080d513107f4443f8a947bf71</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-16 16:15:03</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>b5c0f00080d513107f4443f8a947bf72</entity>
+<fraud_case>d4622400805113107f4443f8a947bfa6</fraud_case>
+<matched_case/>
+<relationship_state>none</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-16 16:15:03</sys_created_on>
+<sys_id>7dc0f00080d513107f4443f8a947bf72</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-16 16:15:03</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by>6ce269f685bc13107f448282eb41ac0f</decided_by>
+<decided_on>2026-12-16 16:36:01</decided_on>
+<entity>78efdbe6144153107f443b2c52e23c25</entity>
+<fraud_case>d4622400805113107f4443f8a947bfa6</fraud_case>
+<matched_case>da0ccfea144d13107f443b2c52e23c81</matched_case>
+<relationship_state>confirmed</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-16 16:15:03</sys_created_on>
+<sys_id>35c0f00080d513107f4443f8a947bf6f</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-16 16:36:01</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>1402e81ce19113107f4467b41ed3a54f</entity>
+<fraud_case>479d14d0e19113107f4467b41ed3a5ec</fraud_case>
+<matched_case/>
+<relationship_state>none</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-17 09:48:58</sys_created_on>
+<sys_id>d802e81ce19113107f4467b41ed3a550</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-17 09:48:58</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>78efdbe6144153107f443b2c52e23c25</entity>
+<fraud_case>479d14d0e19113107f4467b41ed3a5ec</fraud_case>
+<matched_case>da0ccfea144d13107f443b2c52e23c81</matched_case>
+<relationship_state>possible</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-17 09:48:58</sys_created_on>
+<sys_id>d802e81ce19113107f4467b41ed3a552</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-17 09:48:58</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>b21125f3d9f053107f4420aeb7aaa977</entity>
+<fraud_case>479d14d0e19113107f4467b41ed3a5ec</fraud_case>
+<matched_case>b9c9e64b08b053107f44bf5ada87c3e2</matched_case>
+<relationship_state>possible</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-17 09:48:58</sys_created_on>
+<sys_id>5002e81ce19113107f4467b41ed3a555</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-17 09:48:58</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>5c02e81ce19113107f4467b41ed3a555</entity>
+<fraud_case>479d14d0e19113107f4467b41ed3a5ec</fraud_case>
+<matched_case/>
+<relationship_state>none</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-17 09:48:58</sys_created_on>
+<sys_id>1402e81ce19113107f4467b41ed3a556</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-17 09:48:58</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by>6ce269f685bc13107f448282eb41ac0f</decided_by>
+<decided_on>2026-12-17 09:54:04</decided_on>
+<entity>bcefdbe6144153107f443b2c52e23c26</entity>
+<fraud_case>479d14d0e19113107f4467b41ed3a5ec</fraud_case>
+<matched_case>da0ccfea144d13107f443b2c52e23c81</matched_case>
+<relationship_state>confirmed</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-17 09:48:58</sys_created_on>
+<sys_id>dc02e81ce19113107f4467b41ed3a553</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-17 09:54:04</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>f7486058e11513107f4467b41ed3a555</entity>
+<fraud_case>479d14d0e19113107f4467b41ed3a5ec</fraud_case>
+<matched_case/>
+<relationship_state>none</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-17 10:16:31</sys_created_on>
+<sys_id>37486058e11513107f4467b41ed3a556</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-17 10:16:31</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>77486058e11513107f4467b41ed3a557</entity>
+<fraud_case>479d14d0e19113107f4467b41ed3a5ec</fraud_case>
+<matched_case/>
+<relationship_state>none</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-17 10:16:32</sys_created_on>
+<sys_id>bf486058e11513107f4467b41ed3a557</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-17 10:16:32</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>a258a458e11513107f4467b41ed3a5ad</entity>
+<fraud_case>479d14d0e19113107f4467b41ed3a5ec</fraud_case>
+<matched_case/>
+<relationship_state>none</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-17 10:16:43</sys_created_on>
+<sys_id>ea58a458e11513107f4467b41ed3a5ad</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-17 10:16:43</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>2e58a458e11513107f4467b41ed3a5ae</entity>
+<fraud_case>479d14d0e19113107f4467b41ed3a5ec</fraud_case>
+<matched_case/>
+<relationship_state>none</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-17 10:16:43</sys_created_on>
+<sys_id>e258a458e11513107f4467b41ed3a5af</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-17 10:16:43</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>9c686858e11513107f4467b41ed3a57e</entity>
+<fraud_case>479d14d0e19113107f4467b41ed3a5ec</fraud_case>
+<matched_case/>
+<relationship_state>none</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-17 10:16:50</sys_created_on>
+<sys_id>94686858e11513107f4467b41ed3a57f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-17 10:16:50</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+<x_snc_financial_0_case_entity_link>
+<decided_by/>
+<decided_on/>
+<entity>50686858e11513107f4467b41ed3a580</entity>
+<fraud_case>479d14d0e19113107f4467b41ed3a5ec</fraud_case>
+<matched_case/>
+<relationship_state>none</relationship_state>
+<source>ai</source>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-17 10:16:50</sys_created_on>
+<sys_id>58686858e11513107f4467b41ed3a580</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-17 10:16:50</sys_updated_on>
+</x_snc_financial_0_case_entity_link>
+</xml>

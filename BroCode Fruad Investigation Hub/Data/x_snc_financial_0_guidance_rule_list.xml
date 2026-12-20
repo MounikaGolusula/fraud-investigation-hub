@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xml>
+<x_snc_financial_0_guidance_rule>
+<action_text>Investigate evidence tampering</action_text>
+<active>true</active>
+<reason_text>A file's SHA-256 digest no longer matches the one saved at upload, so it may have been changed</reason_text>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 14:56:57</sys_created_on>
+<sys_id>db32e1b7d9f053107f4420aeb7aaa9f1</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 13:18:43</sys_updated_on>
+<trigger>integrity_alert</trigger>
+<weight>100</weight>
+</x_snc_financial_0_guidance_rule>
+<x_snc_financial_0_guidance_rule>
+<action_text>Review custody history and preserve original evidence</action_text>
+<active>true</active>
+<reason_text>A file failed its integrity check. Check who handled it before the case relies on it. Click Update.</reason_text>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 14:56:57</sys_created_on>
+<sys_id>5332e1b7d9f053107f4420aeb7aaa9f3</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 13:19:45</sys_updated_on>
+<trigger>integrity_alert</trigger>
+<weight>95</weight>
+</x_snc_financial_0_guidance_rule>
+<x_snc_financial_0_guidance_rule>
+<action_text>Collect missing critical evidence</action_text>
+<active>true</active>
+<reason_text>Required evidence is still missing, so the case can't go for approval until it is added.</reason_text>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 14:56:57</sys_created_on>
+<sys_id>1332e1b7d9f053107f4420aeb7aaa9f4</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 13:20:03</sys_updated_on>
+<trigger>critical_missing</trigger>
+<weight>90</weight>
+</x_snc_financial_0_guidance_rule>
+<x_snc_financial_0_guidance_rule>
+<action_text>Review pending tasks and escalate if required</action_text>
+<active>true</active>
+<reason_text>The deadline is within 24 hours or has passed, and tasks are still open.</reason_text>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 14:56:57</sys_created_on>
+<sys_id>df32e1b7d9f053107f4420aeb7aaa9f4</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 13:20:55</sys_updated_on>
+<trigger>deadline_near</trigger>
+<weight>85</weight>
+</x_snc_financial_0_guidance_rule>
+<x_snc_financial_0_guidance_rule>
+<action_text>Prioritize the investigation</action_text>
+<active>true</active>
+<reason_text>Severity is High or Critical, so this case should be worked first</reason_text>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 14:56:57</sys_created_on>
+<sys_id>9f32e1b7d9f053107f4420aeb7aaa9f5</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 13:21:12</sys_updated_on>
+<trigger>high_severity</trigger>
+<weight>80</weight>
+</x_snc_financial_0_guidance_rule>
+<x_snc_financial_0_guidance_rule>
+<action_text>Review the related fraud case</action_text>
+<active>true</active>
+<reason_text>The same phone, email or account appears in another case. Confirm or reject the link.</reason_text>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 14:56:57</sys_created_on>
+<sys_id>5f32e1b7d9f053107f4420aeb7aaa9f6</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 13:22:23</sys_updated_on>
+<trigger>possible_relationship</trigger>
+<weight>75</weight>
+</x_snc_financial_0_guidance_rule>
+<x_snc_financial_0_guidance_rule>
+<action_text>Contact reporter for additional evidence</action_text>
+<active>true</active>
+<reason_text>The reporter may hold the missing documents, so ask them to upload them.</reason_text>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 14:56:57</sys_created_on>
+<sys_id>1f32e1b7d9f053107f4420aeb7aaa9f7</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 13:22:40</sys_updated_on>
+<trigger>critical_missing</trigger>
+<weight>70</weight>
+</x_snc_financial_0_guidance_rule>
+<x_snc_financial_0_guidance_rule>
+<action_text>Notify the investigation lead</action_text>
+<active>true</active>
+<reason_text>High-severity cases need the investigation lead's oversight.</reason_text>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 14:56:57</sys_created_on>
+<sys_id>d73225b7d9f053107f4420aeb7aaa92a</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 13:24:35</sys_updated_on>
+<trigger>high_severity</trigger>
+<weight>65</weight>
+</x_snc_financial_0_guidance_rule>
+</xml>

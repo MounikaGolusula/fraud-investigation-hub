@@ -1,0 +1,435 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xml>
+<x_snc_financial_0_entity>
+<raw_value>502100334471</raw_value>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-16 16:15:02</sys_created_on>
+<sys_id>f5c0b00080d513107f4443f8a947bf0f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-16 16:15:02</sys_updated_on>
+<type>account</type>
+<value>502100334471</value>
+</x_snc_financial_0_entity>
+<x_snc_financial_0_entity>
+<raw_value>Rs 48500</raw_value>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-16 16:15:03</sys_created_on>
+<sys_id>b5c0f00080d513107f4443f8a947bf72</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-16 16:15:03</sys_updated_on>
+<type>amount</type>
+<value>48500</value>
+</x_snc_financial_0_entity>
+<x_snc_financial_0_entity>
+<raw_value>502100346071</raw_value>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-17 09:48:58</sys_created_on>
+<sys_id>1402e81ce19113107f4467b41ed3a54f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-17 09:48:58</sys_updated_on>
+<type>account</type>
+<value>502100346071</value>
+</x_snc_financial_0_entity>
+<x_snc_financial_0_entity>
+<raw_value>Rs 36750</raw_value>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-17 09:48:58</sys_created_on>
+<sys_id>5c02e81ce19113107f4467b41ed3a555</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-17 09:48:58</sys_updated_on>
+<type>amount</type>
+<value>36750</value>
+</x_snc_financial_0_entity>
+<x_snc_financial_0_entity>
+<raw_value>203.0.113.25</raw_value>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-17 10:16:31</sys_created_on>
+<sys_id>f7486058e11513107f4467b41ed3a555</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-17 10:16:31</sys_updated_on>
+<type>ip</type>
+<value>203.0.113.25</value>
+</x_snc_financial_0_entity>
+<x_snc_financial_0_entity>
+<raw_value>198.51.100.77</raw_value>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-17 10:16:32</sys_created_on>
+<sys_id>77486058e11513107f4467b41ed3a557</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-17 10:16:32</sys_updated_on>
+<type>ip</type>
+<value>198.51.100.77</value>
+</x_snc_financial_0_entity>
+<x_snc_financial_0_entity>
+<raw_value>502100918264</raw_value>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-17 10:16:43</sys_created_on>
+<sys_id>a258a458e11513107f4467b41ed3a5ad</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-17 10:16:43</sys_updated_on>
+<type>account</type>
+<value>502100918264</value>
+</x_snc_financial_0_entity>
+<x_snc_financial_0_entity>
+<raw_value> 48500.00</raw_value>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-17 10:16:43</sys_created_on>
+<sys_id>2e58a458e11513107f4467b41ed3a5ae</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-17 10:16:43</sys_updated_on>
+<type>amount</type>
+<value>48500.00</value>
+</x_snc_financial_0_entity>
+<x_snc_financial_0_entity>
+<raw_value>Android phone</raw_value>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-17 10:16:50</sys_created_on>
+<sys_id>9c686858e11513107f4467b41ed3a57e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-17 10:16:50</sys_updated_on>
+<type>device</type>
+<value>android phone</value>
+</x_snc_financial_0_entity>
+<x_snc_financial_0_entity>
+<raw_value>Unknown device</raw_value>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-17 10:16:50</sys_created_on>
+<sys_id>50686858e11513107f4467b41ed3a580</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-17 10:16:50</sys_updated_on>
+<type>device</type>
+<value>unknown device</value>
+</x_snc_financial_0_entity>
+<x_snc_financial_0_entity>
+<raw_value>Rs 25000</raw_value>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 14:52:01</sys_created_on>
+<sys_id>321125f3d9f053107f4420aeb7aaa979</sys_id>
+<sys_mod_count>3</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 13:57:38</sys_updated_on>
+<type>amount</type>
+<value>25000</value>
+</x_snc_financial_0_entity>
+<x_snc_financial_0_entity>
+<raw_value>Support@KYC-Alerts.example.com</raw_value>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 08:32:31</sys_created_on>
+<sys_id>f73a80f7d97413107f4420aeb7aaa9f4</sys_id>
+<sys_mod_count>3</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 13:57:38</sys_updated_on>
+<type>email</type>
+<value>support@kyc-alerts.example.com</value>
+</x_snc_financial_0_entity>
+<x_snc_financial_0_entity>
+<raw_value>Rs 45,000</raw_value>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 08:32:31</sys_created_on>
+<sys_id>ff3a80f7d97413107f4420aeb7aaa9f5</sys_id>
+<sys_mod_count>3</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 13:57:38</sys_updated_on>
+<type>amount</type>
+<value>45000</value>
+</x_snc_financial_0_entity>
+<x_snc_financial_0_entity>
+<raw_value>kyc-update-bank.example</raw_value>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 14:52:01</sys_created_on>
+<sys_id>b21125f3d9f053107f4420aeb7aaa977</sys_id>
+<sys_mod_count>3</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 13:57:38</sys_updated_on>
+<type>domain</type>
+<value>kyc-update-bank.example</value>
+</x_snc_financial_0_entity>
+<x_snc_financial_0_entity>
+<raw_value>shared-sender@example.invalid</raw_value>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-04 12:48:43</sys_created_on>
+<sys_id>267e4240058d13107f446fcf72ae1ec2</sys_id>
+<sys_mod_count>3</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 13:57:38</sys_updated_on>
+<type>email</type>
+<value>shared-sender@example.invalid</value>
+</x_snc_financial_0_entity>
+<x_snc_financial_0_entity>
+<raw_value>Rs 5000</raw_value>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 14:59:57</sys_created_on>
+<sys_id>c3e2adf7d9f053107f4420aeb7aaa937</sys_id>
+<sys_mod_count>3</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 13:57:38</sys_updated_on>
+<type>amount</type>
+<value>5000</value>
+</x_snc_financial_0_entity>
+<x_snc_financial_0_entity>
+<raw_value>+91 98765 43210</raw_value>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 08:32:31</sys_created_on>
+<sys_id>333a80f7d97413107f4420aeb7aaa9f2</sys_id>
+<sys_mod_count>3</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 13:57:38</sys_updated_on>
+<type>phone</type>
+<value>9876543210</value>
+</x_snc_financial_0_entity>
+<x_snc_financial_0_entity>
+<raw_value>123456789012</raw_value>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-05 15:08:51</sys_created_on>
+<sys_id>b428ffd00d8553107f44f6128aab7a19</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-05 15:08:51</sys_updated_on>
+<type>account</type>
+<value>123456789012</value>
+</x_snc_financial_0_entity>
+<x_snc_financial_0_entity>
+<raw_value>fraudster@okbank</raw_value>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-05 15:08:51</sys_created_on>
+<sys_id>f828ffd00d8553107f44f6128aab7a1b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-05 15:08:51</sys_updated_on>
+<type>account</type>
+<value>fraudster@okbank</value>
+</x_snc_financial_0_entity>
+<x_snc_financial_0_entity>
+<raw_value>9876500011</raw_value>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-05 15:08:51</sys_created_on>
+<sys_id>702873140d8553107f44f6128aab7a1b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-05 15:08:51</sys_updated_on>
+<type>phone</type>
+<value>9876500011</value>
+</x_snc_financial_0_entity>
+<x_snc_financial_0_entity>
+<raw_value>Rs. 5000</raw_value>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-05 15:08:51</sys_created_on>
+<sys_id>382873140d8553107f44f6128aab7a1c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-05 15:08:51</sys_updated_on>
+<type>amount</type>
+<value>.5000</value>
+</x_snc_financial_0_entity>
+<x_snc_financial_0_entity>
+<raw_value>Rs. 2000</raw_value>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-05 15:09:15</sys_created_on>
+<sys_id>a23837140d8553107f44f6128aab7a77</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-05 15:09:15</sys_updated_on>
+<type>amount</type>
+<value>.2000</value>
+</x_snc_financial_0_entity>
+<x_snc_financial_0_entity>
+<raw_value>1234567890</raw_value>
+<synthetic>true</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 15:13:06</sys_created_on>
+<sys_id>a5097f540d8553107f44f6128aab7a07</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 15:13:06</sys_updated_on>
+<type>phone</type>
+<value>1234567890</value>
+</x_snc_financial_0_entity>
+<x_snc_financial_0_entity>
+<raw_value>+91 97000 11223</raw_value>
+<synthetic>false</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 07:27:40</sys_created_on>
+<sys_id>0f28db2cb44513107f44f976e20fb4a4</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 07:27:40</sys_updated_on>
+<type>phone</type>
+<value>9700011223</value>
+</x_snc_financial_0_entity>
+<x_snc_financial_0_entity>
+<raw_value>parcel-hold-pay.example</raw_value>
+<synthetic>false</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 07:27:40</sys_created_on>
+<sys_id>4b28db2cb44513107f44f976e20fb4a7</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 07:27:40</sys_updated_on>
+<type>domain</type>
+<value>parcel-hold-pay.example</value>
+</x_snc_financial_0_entity>
+<x_snc_financial_0_entity>
+<raw_value>Rs 2499</raw_value>
+<synthetic>false</synthetic>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 07:27:40</sys_created_on>
+<sys_id>4f285f2cb44513107f44f976e20fb4a6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 07:27:40</sys_updated_on>
+<type>amount</type>
+<value>2499</value>
+</x_snc_financial_0_entity>
+<x_snc_financial_0_entity>
+<raw_value>502100334455</raw_value>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-06 08:54:21</sys_created_on>
+<sys_id>f40ca7a8b48913107f44f976e20fb46d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-06 08:54:21</sys_updated_on>
+<type>account</type>
+<value>502100334455</value>
+</x_snc_financial_0_entity>
+<x_snc_financial_0_entity>
+<raw_value>billdesk.help@okbank</raw_value>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-06 08:54:21</sys_created_on>
+<sys_id>780ca7a8b48913107f44f976e20fb46f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-06 08:54:21</sys_updated_on>
+<type>account</type>
+<value>billdesk.help@okbank</value>
+</x_snc_financial_0_entity>
+<x_snc_financial_0_entity>
+<raw_value>support@power-bill-update.example</raw_value>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-06 08:54:21</sys_created_on>
+<sys_id>b00c2fa8b48913107f44f976e20fb477</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-06 08:54:21</sys_updated_on>
+<type>email</type>
+<value>support@power-bill-update.example</value>
+</x_snc_financial_0_entity>
+<x_snc_financial_0_entity>
+<raw_value>+91 98480 22117</raw_value>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-06 08:54:21</sys_created_on>
+<sys_id>f40c2fa8b48913107f44f976e20fb478</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-06 08:54:21</sys_updated_on>
+<type>phone</type>
+<value>9848022117</value>
+</x_snc_financial_0_entity>
+<x_snc_financial_0_entity>
+<raw_value>power-bill-update.example</raw_value>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-06 08:54:21</sys_created_on>
+<sys_id>3c0c2fa8b48913107f44f976e20fb479</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-06 08:54:21</sys_updated_on>
+<type>domain</type>
+<value>power-bill-update.example</value>
+</x_snc_financial_0_entity>
+<x_snc_financial_0_entity>
+<raw_value>Rs 3750</raw_value>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-06 08:54:21</sys_created_on>
+<sys_id>700c2fa8b48913107f44f976e20fb47b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-06 08:54:21</sys_updated_on>
+<type>amount</type>
+<value>3750</value>
+</x_snc_financial_0_entity>
+<x_snc_financial_0_entity>
+<raw_value>Rs 18000</raw_value>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-06 08:54:21</sys_created_on>
+<sys_id>340c2fa8b48913107f44f976e20fb47c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-06 08:54:21</sys_updated_on>
+<type>amount</type>
+<value>18000</value>
+</x_snc_financial_0_entity>
+<x_snc_financial_0_entity>
+<raw_value>502100778899</raw_value>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-12 13:09:13</sys_created_on>
+<sys_id>78efdbe6144153107f443b2c52e23c21</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-12 13:09:13</sys_updated_on>
+<type>account</type>
+<value>502100778899</value>
+</x_snc_financial_0_entity>
+<x_snc_financial_0_entity>
+<raw_value>kyc.verify@okbank</raw_value>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-12 13:09:13</sys_created_on>
+<sys_id>78efdbe6144153107f443b2c52e23c25</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-12 13:09:13</sys_updated_on>
+<type>account</type>
+<value>kyc.verify@okbank</value>
+</x_snc_financial_0_entity>
+<x_snc_financial_0_entity>
+<raw_value>+91 90000 55123</raw_value>
+<synthetic>false</synthetic>
+<sys_created_by>test.investigator</sys_created_by>
+<sys_created_on>2026-12-12 13:09:13</sys_created_on>
+<sys_id>bcefdbe6144153107f443b2c52e23c26</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>test.investigator</sys_updated_by>
+<sys_updated_on>2026-12-12 13:09:13</sys_updated_on>
+<type>phone</type>
+<value>9000055123</value>
+</x_snc_financial_0_entity>
+</xml>
